@@ -12,19 +12,15 @@ export function Navbar() {
   const { t, lang, setLang } = useLanguage();
 
   const navLinks = [
-    { href: "/",      label: t('nav_home') },
-    { href: "/menu",  label: t('nav_menu') },
-    { href: "/about", label: t('nav_story') },
-    { href: "/order", label: t('nav_catering') },
+    { href: "/",          label: t("nav_home") },
+    { href: "/menu",      label: t("nav_menu") },
+    { href: "/locations", label: t("nav_locations") },
+    { href: "/about",     label: t("nav_story") },
+    { href: "/order",     label: t("nav_catering") },
   ];
 
-  const toggleMenu = () => setIsOpen(prev => !prev);
+  React.useEffect(() => { setIsOpen(false); }, [location]);
 
-  React.useEffect(() => {
-    setIsOpen(false);
-  }, [location]);
-
-  // Close on Escape
   React.useEffect(() => {
     const handler = (e: KeyboardEvent) => { if (e.key === "Escape") setIsOpen(false); };
     window.addEventListener("keydown", handler);
@@ -33,23 +29,23 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto px-4 md:px-6 flex h-16 md:h-20 items-center justify-between">
+      <div className="container mx-auto px-4 md:px-6 flex h-16 md:h-18 items-center justify-between gap-4">
 
-        {/* Brand mark */}
+        {/* Brand */}
         <Link href="/" className="flex items-center gap-2.5 shrink-0" aria-label="Kanz Bakery home">
           <KanzLogo size={34} />
-          <span className="font-serif text-xl md:text-2xl text-foreground font-semibold tracking-tight leading-none">
+          <span className="font-serif text-xl text-foreground font-semibold tracking-tight leading-none">
             Kanz Bakery
           </span>
         </Link>
 
-        {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-6 lg:gap-8">
+        {/* Desktop nav */}
+        <nav className="hidden lg:flex items-center gap-6 xl:gap-8 flex-1 justify-center">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className={`text-sm font-medium transition-colors hover:text-primary ${
+              className={`text-sm font-medium transition-colors hover:text-primary whitespace-nowrap ${
                 location === link.href ? "text-primary" : "text-muted-foreground"
               }`}
             >
@@ -58,10 +54,10 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2 md:gap-4">
+        <div className="flex items-center gap-2 md:gap-3">
           {/* Language switcher — desktop */}
-          <div className="hidden md:flex items-center gap-1 bg-secondary/20 rounded-full p-1 border border-border/50">
-            <Globe className="h-4 w-4 text-muted-foreground mx-1 shrink-0" />
+          <div className="hidden md:flex items-center gap-1 bg-muted rounded-full p-1 border border-border/50">
+            <Globe className="h-4 w-4 text-muted-foreground ms-1.5 shrink-0" />
             {(["en", "fr", "ar"] as const).map((code) => (
               <button
                 key={code}
@@ -71,7 +67,6 @@ export function Navbar() {
                     ? "bg-primary text-primary-foreground"
                     : "text-muted-foreground hover:text-foreground"
                 }`}
-                aria-label={code === "ar" ? "العربية" : code === "fr" ? "Français" : "English"}
               >
                 {code === "ar" ? "عر" : code.toUpperCase()}
               </button>
@@ -79,7 +74,7 @@ export function Navbar() {
           </div>
 
           {/* Cart */}
-          <Link href="/cart" className="relative p-2" aria-label={t('nav_cart')}>
+          <Link href="/cart" className="relative p-2" aria-label={t("nav_cart")}>
             <ShoppingBag className="h-6 w-6 text-foreground hover:text-primary transition-colors" />
             {totalItems > 0 && (
               <span className="absolute top-0 end-0 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-primary-foreground">
@@ -88,11 +83,11 @@ export function Navbar() {
             )}
           </Link>
 
-          {/* Mobile hamburger */}
+          {/* Hamburger */}
           <button
-            className="md:hidden p-2 text-foreground rounded-lg hover:bg-secondary/30 transition-colors"
-            onClick={toggleMenu}
-            aria-label="Toggle navigation menu"
+            className="lg:hidden p-2 text-foreground rounded-lg hover:bg-muted transition-colors"
+            onClick={() => setIsOpen(p => !p)}
+            aria-label="Toggle menu"
             aria-expanded={isOpen}
           >
             {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -100,13 +95,13 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Nav drawer */}
+      {/* Mobile drawer */}
       {isOpen && (
-        <div className="md:hidden border-b bg-background/98 backdrop-blur">
+        <div className="lg:hidden border-b bg-background/98 backdrop-blur">
           <div className="container mx-auto px-4 py-5 flex flex-col gap-1">
 
-            {/* Language switcher row */}
-            <div className="flex items-center gap-3 pb-4 mb-1 border-b border-border/50">
+            {/* Lang row */}
+            <div className="flex items-center gap-3 pb-4 mb-2 border-b border-border/40">
               <Globe className="h-5 w-5 text-muted-foreground shrink-0" />
               <div className="flex gap-2">
                 {(["en", "fr", "ar"] as const).map((code) => (
@@ -116,7 +111,7 @@ export function Navbar() {
                     className={`px-4 py-1.5 text-sm font-medium rounded-full transition-colors ${
                       lang === code
                         ? "bg-primary text-primary-foreground"
-                        : "bg-secondary/30 text-foreground hover:bg-secondary/50"
+                        : "bg-muted text-foreground hover:bg-muted/80"
                     }`}
                   >
                     {code === "ar" ? "عربي" : code === "fr" ? "FR" : "EN"}
@@ -130,7 +125,7 @@ export function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`text-lg font-serif py-3 px-2 border-b border-border/30 transition-colors rounded-lg ${
+                className={`text-base font-medium py-3 px-2 rounded-xl border-b border-border/20 transition-colors ${
                   location === link.href
                     ? "text-primary"
                     : "text-foreground hover:text-primary hover:bg-primary/5"

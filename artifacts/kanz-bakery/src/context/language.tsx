@@ -15,6 +15,8 @@ const translations: Record<Language, Record<string, string>> = {
     nav_story: "Our Story",
     nav_catering: "Catering",
     nav_cart: "Cart",
+    nav_locations: "Find Us",
+
     home_badge: "Artisanal & Handcrafted",
     home_hero_title: "Golden mornings start here.",
     home_hero_subtitle: "Experience the warmth of our neighborhood bakery. Freshly milled flour, pure butter, and hours of patience in every bite.",
@@ -26,14 +28,20 @@ const translations: Record<Language, Record<string, string>> = {
     home_quality_desc: "We source organic stone-ground flour and European-style cultured butter.",
     home_artisan: "Artisan Technique",
     home_artisan_desc: "Slow fermentation and traditional methods for complex flavor and perfect crusts.",
-    home_from_oven: "From the Oven",
-    home_from_oven_desc: "Our seasonal favorites and beloved classics, crafted with care.",
+    home_oven_label: "Today's Bake",
+    home_oven_title: "Straight from Our Oven",
+    home_oven_subtitle: "Made before sunrise, ready for your morning.",
     home_view_menu: "View Full Menu",
     home_favorites: "Customer Favorites",
     home_favorites_desc: "Here are the pastries our community loves the most.",
     home_planning: "Planning an event?",
     home_planning_desc: "From morning meetings to wedding brunches, let us bring the warmth of Kanz Bakery to your table.",
     home_request_catering: "Request Catering",
+
+    /* kept for compatibility */
+    home_from_oven: "Straight from Our Oven",
+    home_from_oven_desc: "Our seasonal favorites and beloved classics, crafted with care.",
+
     menu_title: "Our Menu",
     menu_subtitle: "Browse our selection of artisan breads, delicate pastries, and seasonal treats. Everything made fresh daily.",
     menu_all: "All Items",
@@ -45,6 +53,7 @@ const translations: Record<Language, Record<string, string>> = {
     menu_featured: "Featured",
     menu_sold_out: "Sold Out",
     menu_add: "Add",
+
     item_add_to_cart: "Add to Cart",
     item_sold_out: "Currently Unavailable",
     item_ratings: "Customer Reviews",
@@ -55,6 +64,7 @@ const translations: Record<Language, Record<string, string>> = {
     item_submit_review: "Submit Review",
     item_review_thanks: "Thank you for your review!",
     item_category: "Category",
+
     cart_title: "Your Cart",
     cart_empty: "Your cart is empty",
     cart_empty_desc: "Add some delicious items from our menu.",
@@ -64,6 +74,7 @@ const translations: Record<Language, Record<string, string>> = {
     cart_remove: "Remove",
     cart_order_summary: "Order Summary",
     cart_estimated_total: "Estimated Total",
+
     order_title: "Place an Order",
     order_subtitle: "Schedule a bulk or catering order for your event.",
     order_type_bulk: "Bulk Order",
@@ -91,10 +102,12 @@ const translations: Record<Language, Record<string, string>> = {
     order_cart_empty_toast: "Your cart is empty. Please add items before placing an order.",
     order_success_toast: "Order request submitted successfully!",
     order_error_toast: "Failed to submit order. Please check your details and try again.",
+
     confirm_title: "Order Confirmed",
     confirm_subtitle: "We've received your order and will be in touch soon.",
     confirm_order_id: "Order",
     confirm_back_home: "Back to Home",
+
     about_title: "Our Story",
     about_subtitle: "Kanz Bakery began with a simple belief: that bread, crafted with patience and purpose, has the power to bring a community together.",
     about_chapter: "Time, Flour & Water",
@@ -105,31 +118,45 @@ const translations: Record<Language, Record<string, string>> = {
     about_team: "The Team",
     about_team_desc: "Led by Master Baker Elias Kanz, our team starts their day at 3:00 AM, bringing warmth to the neighborhood before sunrise.",
     about_visit: "Visit the Bakery",
-    about_visit_desc: "Follow the scent of toasted butter. We're in the heart of the historic district.",
+    about_visit_desc: "Follow the scent of toasted butter. We're in the heart of Riyadh.",
     about_see_baking: "See What's Baking",
     about_location: "Location",
     about_map_title: "Find Us",
-    about_map_subtitle: "We're in the heart of Hayes Valley, San Francisco. Come for the aroma, stay for the pastry.",
+    about_map_subtitle: "Three locations across Riyadh — come for the aroma, stay for the pastry.",
     about_open_maps: "Open in Maps",
-    footer_tagline: "Artisanal bread and pastries baked fresh daily with love, butter, and patience.",
+
+    locations_badge: "3 Branches · Riyadh",
+    locations_title: "Our Locations",
+    locations_subtitle: "Three branches across Riyadh, each crafted with the same warmth as our bread.",
+    locations_branch_1_name: "Al Olaya Branch",
+    locations_branch_2_name: "Al Nakheel Branch",
+    locations_branch_3_name: "Hittin Branch",
+    locations_get_directions: "Get Directions",
+
+    footer_tagline: "Artisanal bread and pastries baked fresh daily in Riyadh — with love, butter, and patience.",
     footer_explore: "Explore",
     footer_contact: "Contact",
     footer_hours: "Hours",
-    footer_weekdays: "Mon – Fri",
-    footer_weekends: "Sat – Sun",
+    footer_riyadh: "Riyadh, Saudi Arabia",
+    footer_weekdays: "Sat – Thu: 7 AM – 10 PM",
+    footer_weekends: "Fri: 1 PM – 11 PM",
     footer_rights: "All rights reserved.",
+
     loading: "Loading...",
     error: "Something went wrong.",
     back: "Back",
     stars: "stars",
     rating: "rating",
   },
+
   fr: {
     nav_home: "Accueil",
     nav_menu: "Menu",
     nav_story: "Notre Histoire",
     nav_catering: "Traiteur",
     nav_cart: "Panier",
+    nav_locations: "Nous Trouver",
+
     home_badge: "Artisanal & Fait Main",
     home_hero_title: "Les matins dorés commencent ici.",
     home_hero_subtitle: "Découvrez la chaleur de notre boulangerie de quartier. Farine fraîchement moulue, beurre pur et des heures de patience dans chaque bouchée.",
@@ -141,14 +168,18 @@ const translations: Record<Language, Record<string, string>> = {
     home_quality_desc: "Nous sélectionnons des farines biologiques moulues sur pierre et du beurre fermier européen.",
     home_artisan: "Technique Artisanale",
     home_artisan_desc: "Fermentation lente et méthodes traditionnelles pour des saveurs complexes et des croûtes parfaites.",
-    home_from_oven: "Sortis du Four",
-    home_from_oven_desc: "Nos incontournables de saison et classiques préférés, préparés avec soin.",
+    home_oven_label: "Fournée du Jour",
+    home_oven_title: "Tout Droit de Notre Four",
+    home_oven_subtitle: "Préparés avant l'aube, prêts pour votre matin.",
     home_view_menu: "Voir le Menu Complet",
     home_favorites: "Favoris des Clients",
     home_favorites_desc: "Voici les pâtisseries que notre communauté adore le plus.",
     home_planning: "Vous organisez un événement?",
     home_planning_desc: "Des réunions matinales aux brunchs de mariage, laissez-nous apporter la chaleur de Kanz Bakery à votre table.",
     home_request_catering: "Demander un Traiteur",
+    home_from_oven: "Tout Droit de Notre Four",
+    home_from_oven_desc: "Nos incontournables de saison et classiques préférés, préparés avec soin.",
+
     menu_title: "Notre Menu",
     menu_subtitle: "Parcourez notre sélection de pains artisanaux, pâtisseries délicates et spécialités de saison. Tout est préparé frais chaque jour.",
     menu_all: "Tous les Articles",
@@ -160,6 +191,7 @@ const translations: Record<Language, Record<string, string>> = {
     menu_featured: "En Vedette",
     menu_sold_out: "Épuisé",
     menu_add: "Ajouter",
+
     item_add_to_cart: "Ajouter au Panier",
     item_sold_out: "Actuellement Indisponible",
     item_ratings: "Avis des Clients",
@@ -170,6 +202,7 @@ const translations: Record<Language, Record<string, string>> = {
     item_submit_review: "Soumettre l'Avis",
     item_review_thanks: "Merci pour votre avis!",
     item_category: "Catégorie",
+
     cart_title: "Votre Panier",
     cart_empty: "Votre panier est vide",
     cart_empty_desc: "Ajoutez de délicieux articles depuis notre menu.",
@@ -179,6 +212,7 @@ const translations: Record<Language, Record<string, string>> = {
     cart_remove: "Supprimer",
     cart_order_summary: "Résumé de la Commande",
     cart_estimated_total: "Total Estimé",
+
     order_title: "Passer une Commande",
     order_subtitle: "Planifiez une commande en gros ou un service traiteur pour votre événement.",
     order_type_bulk: "Commande en Gros",
@@ -206,10 +240,12 @@ const translations: Record<Language, Record<string, string>> = {
     order_cart_empty_toast: "Votre panier est vide. Veuillez ajouter des articles avant de passer une commande.",
     order_success_toast: "Commande soumise avec succès !",
     order_error_toast: "Échec de la soumission de la commande. Veuillez vérifier vos informations et réessayer.",
+
     confirm_title: "Commande Confirmée",
     confirm_subtitle: "Nous avons reçu votre commande et vous contacterons bientôt.",
     confirm_order_id: "Commande",
     confirm_back_home: "Retour à l'Accueil",
+
     about_title: "Notre Histoire",
     about_subtitle: "Kanz Bakery a débuté avec une conviction simple: que le pain, fait avec patience et intention, a le pouvoir de rassembler une communauté.",
     about_chapter: "Temps, Farine et Eau",
@@ -220,31 +256,45 @@ const translations: Record<Language, Record<string, string>> = {
     about_team: "L'Équipe",
     about_team_desc: "Dirigée par le Maître Boulanger Elias Kanz, notre équipe commence sa journée à 3h00, apportant chaleur et lumière au quartier avant le lever du soleil.",
     about_visit: "Visitez la Boulangerie",
-    about_visit_desc: "Suivez le parfum du beurre grillé. Nous sommes au cœur du quartier historique.",
+    about_visit_desc: "Suivez le parfum du beurre grillé. Nous sommes au cœur de Riyad.",
     about_see_baking: "Voir ce qui Cuit",
     about_location: "Localisation",
     about_map_title: "Nous Trouver",
-    about_map_subtitle: "Nous sommes au cœur de Hayes Valley, San Francisco. Venez pour le parfum, restez pour la pâtisserie.",
+    about_map_subtitle: "Trois adresses à Riyad — venez pour le parfum, restez pour la pâtisserie.",
     about_open_maps: "Ouvrir dans Maps",
-    footer_tagline: "Pain artisanal et pâtisseries cuits frais chaque jour avec amour, beurre et patience.",
+
+    locations_badge: "3 Succursales · Riyad",
+    locations_title: "Nos Adresses",
+    locations_subtitle: "Trois succursales à Riyad, chacune préparée avec le même soin que notre pain.",
+    locations_branch_1_name: "Succursale Al Olaya",
+    locations_branch_2_name: "Succursale Al Nakheel",
+    locations_branch_3_name: "Succursale Hittin",
+    locations_get_directions: "Obtenir l'Itinéraire",
+
+    footer_tagline: "Pain artisanal et pâtisseries cuits frais chaque jour à Riyad — avec amour, beurre et patience.",
     footer_explore: "Explorer",
     footer_contact: "Contact",
     footer_hours: "Horaires",
-    footer_weekdays: "Lun – Ven",
-    footer_weekends: "Sam – Dim",
+    footer_riyadh: "Riyad, Arabie Saoudite",
+    footer_weekdays: "Sam – Jeu : 7h – 22h",
+    footer_weekends: "Ven : 13h – 23h",
     footer_rights: "Tous droits réservés.",
+
     loading: "Chargement...",
     error: "Une erreur s'est produite.",
     back: "Retour",
     stars: "étoiles",
     rating: "note",
   },
+
   ar: {
     nav_home: "الرئيسية",
     nav_menu: "القائمة",
     nav_story: "قصتنا",
     nav_catering: "التموين",
     nav_cart: "السلة",
+    nav_locations: "فروعنا",
+
     home_badge: "صنع يدوي وحرفي",
     home_hero_title: "الصباحات الذهبية تبدأ هنا.",
     home_hero_subtitle: "اكتشف دفء مخبزنا في الحي. دقيق طازج مطحون، زبدة نقية، وساعات من الصبر في كل قضمة.",
@@ -256,14 +306,18 @@ const translations: Record<Language, Record<string, string>> = {
     home_quality_desc: "نختار الدقيق العضوي المطحون على الحجر والزبدة الأوروبية الطازجة.",
     home_artisan: "تقنية حرفية",
     home_artisan_desc: "تخمير بطيء وأساليب تقليدية لنكهات غنية وقشرات مثالية.",
-    home_from_oven: "من الفرن مباشرة",
-    home_from_oven_desc: "مفضلاتنا الموسمية والكلاسيكيات المحبوبة، مُعدّة بعناية.",
+    home_oven_label: "خبز اليوم",
+    home_oven_title: "مباشرةً من فرننا",
+    home_oven_subtitle: "جاهز قبل الفجر، لصباحك الدافئ.",
     home_view_menu: "عرض القائمة الكاملة",
     home_favorites: "المفضلة لدى العملاء",
     home_favorites_desc: "إليك المعجنات التي يعشقها مجتمعنا أكثر من غيرها.",
     home_planning: "هل تخطط لحدث مميز؟",
     home_planning_desc: "من اجتماعات الصباح إلى بروانشات الأعراس، دعنا نُحضر دفء مخبز كنز إلى طاولتك.",
     home_request_catering: "طلب خدمة التموين",
+    home_from_oven: "مباشرةً من فرننا",
+    home_from_oven_desc: "مفضلاتنا الموسمية والكلاسيكيات المحبوبة، مُعدّة بعناية.",
+
     menu_title: "قائمتنا",
     menu_subtitle: "تصفح مجموعتنا من الخبز الحرفي والمعجنات الرقيقة والمنتجات الموسمية. كل شيء يُعد طازجاً كل يوم.",
     menu_all: "جميع المنتجات",
@@ -275,6 +329,7 @@ const translations: Record<Language, Record<string, string>> = {
     menu_featured: "مميز",
     menu_sold_out: "نفد المخزون",
     menu_add: "أضف",
+
     item_add_to_cart: "أضف إلى السلة",
     item_sold_out: "غير متوفر حالياً",
     item_ratings: "تقييمات العملاء",
@@ -285,6 +340,7 @@ const translations: Record<Language, Record<string, string>> = {
     item_submit_review: "إرسال التقييم",
     item_review_thanks: "شكراً على تقييمك!",
     item_category: "الفئة",
+
     cart_title: "سلة مشترياتك",
     cart_empty: "سلتك فارغة",
     cart_empty_desc: "أضف بعض المنتجات اللذيذة من قائمتنا.",
@@ -294,6 +350,7 @@ const translations: Record<Language, Record<string, string>> = {
     cart_remove: "إزالة",
     cart_order_summary: "ملخص الطلب",
     cart_estimated_total: "الإجمالي التقديري",
+
     order_title: "تقديم طلب",
     order_subtitle: "جدولة طلب بالجملة أو خدمة تموين لحدثك.",
     order_type_bulk: "طلب بالجملة",
@@ -321,10 +378,12 @@ const translations: Record<Language, Record<string, string>> = {
     order_cart_empty_toast: "سلتك فارغة. يرجى إضافة عناصر قبل تقديم الطلب.",
     order_success_toast: "تم تقديم طلبك بنجاح!",
     order_error_toast: "فشل تقديم الطلب. يرجى التحقق من بياناتك والمحاولة مرة أخرى.",
+
     confirm_title: "تأكيد الطلب",
     confirm_subtitle: "استلمنا طلبك وسنتواصل معك قريباً.",
     confirm_order_id: "طلب",
     confirm_back_home: "العودة للرئيسية",
+
     about_title: "قصتنا",
     about_subtitle: "بدأ مخبز كنز بقناعة بسيطة: أن الخبز، المصنوع بصبر ونية، له القدرة على جمع المجتمع.",
     about_chapter: "الوقت والدقيق والماء",
@@ -335,19 +394,30 @@ const translations: Record<Language, Record<string, string>> = {
     about_team: "الفريق",
     about_team_desc: "بقيادة الخباز الأستاذ إلياس كنز، يبدأ فريقنا يومه في الساعة الثالثة صباحاً، ليُضفي الدفء والنور على الحي قبل شروق الشمس.",
     about_visit: "زيارة المخبز",
-    about_visit_desc: "اتبع رائحة الزبدة المحمصة. نحن في قلب الحي التاريخي.",
+    about_visit_desc: "اتبع رائحة الزبدة المحمصة. نحن في قلب الرياض.",
     about_see_baking: "تعرف على ما يُخبز",
     about_location: "موقعنا",
     about_map_title: "اعثر علينا",
-    about_map_subtitle: "نحن في قلب هايز فالي، سان فرانسيسكو. تعال للرائحة، وابقَ من أجل المعجنات.",
+    about_map_subtitle: "ثلاثة فروع في الرياض — تعال للرائحة، وابقَ من أجل المعجنات.",
     about_open_maps: "فتح في الخرائط",
-    footer_tagline: "خبز حرفي ومعجنات طازجة تُخبز يومياً بحب وزبدة وصبر.",
+
+    locations_badge: "٣ فروع · الرياض",
+    locations_title: "فروعنا",
+    locations_subtitle: "ثلاثة فروع في أرقى أحياء الرياض، يجمعها نفس الدفء والعناية في كل قطعة خبز.",
+    locations_branch_1_name: "فرع العليا",
+    locations_branch_2_name: "فرع النخيل",
+    locations_branch_3_name: "فرع حطين",
+    locations_get_directions: "الحصول على الاتجاهات",
+
+    footer_tagline: "خبز حرفي ومعجنات طازجة تُخبز يومياً في الرياض — بحب وزبدة وصبر.",
     footer_explore: "استكشف",
     footer_contact: "اتصل بنا",
     footer_hours: "ساعات العمل",
-    footer_weekdays: "الاثنين – الجمعة",
-    footer_weekends: "السبت – الأحد",
+    footer_riyadh: "الرياض، المملكة العربية السعودية",
+    footer_weekdays: "السبت – الخميس: ٧ص – ١٠م",
+    footer_weekends: "الجمعة: ١م – ١١م",
     footer_rights: "جميع الحقوق محفوظة.",
+
     loading: "جارٍ التحميل...",
     error: "حدث خطأ ما.",
     back: "رجوع",
@@ -363,9 +433,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const saved = localStorage.getItem('kanz-lang') as Language;
-    if (saved && ['en', 'fr', 'ar'].includes(saved)) {
-      setLangState(saved);
-    }
+    if (saved && ['en', 'fr', 'ar'].includes(saved)) setLangState(saved);
   }, []);
 
   const setLang = (newLang: Language) => {
@@ -389,8 +457,6 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
 export function useLanguage() {
   const context = useContext(LanguageContext);
-  if (context === undefined) {
-    throw new Error('useLanguage must be used within a LanguageProvider');
-  }
+  if (context === undefined) throw new Error('useLanguage must be used within a LanguageProvider');
   return context;
 }

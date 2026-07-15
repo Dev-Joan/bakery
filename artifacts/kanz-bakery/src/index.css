@@ -46,155 +46,131 @@
 }
 
 :root {
-  /* Soft blush background */
-  --background: 340 80% 98%;
-  --foreground: 330 25% 18%;
+  /* ── Earthy Warm Palette ─────────────────────────────────────────────── */
+  /* Cream #F8F4EC  →  hsl(40, 46%, 95%) */
+  --background: 40 46% 95%;
+  /* Chocolate Brown #5C3A21  →  hsl(25, 47%, 24%) */
+  --foreground: 25 47% 24%;
 
-  --border: 340 35% 88%;
-  --input: 340 35% 88%;
-  --ring: 337 52% 65%;
+  --border: 35 30% 84%;
+  --input:  35 30% 84%;
+  --ring:   27 49% 56%;
 
-  --card: 0 0% 100%;
-  --card-foreground: 330 25% 18%;
-  --card-border: 340 35% 88%;
+  /* White card surfaces */
+  --card:            0 0% 100%;
+  --card-foreground: 25 47% 24%;
+  --card-border:     35 30% 88%;
 
-  --popover: 0 0% 100%;
-  --popover-foreground: 330 25% 18%;
-  --popover-border: 340 35% 88%;
+  --popover:            0 0% 100%;
+  --popover-foreground: 25 47% 24%;
+  --popover-border:     35 30% 88%;
 
-  /* Dusty rose — primary */
-  --primary: 337 52% 62%;
+  /* Caramel #C68B59  →  hsl(27, 49%, 56%) */
+  --primary:            27 49% 56%;
   --primary-foreground: 0 0% 100%;
 
-  /* Soft mint — secondary */
-  --secondary: 168 38% 62%;
-  --secondary-foreground: 330 25% 18%;
+  /* Sage Green #A3B18A  →  hsl(82, 20%, 62%) */
+  --secondary:            82 20% 62%;
+  --secondary-foreground: 25 47% 24%;
 
-  --muted: 340 40% 94%;
-  --muted-foreground: 330 15% 50%;
+  /* Muted cream */
+  --muted:            40 30% 90%;
+  --muted-foreground: 25 20% 50%;
 
-  /* Soft lavender accent */
-  --accent: 280 32% 72%;
-  --accent-foreground: 330 25% 18%;
+  /* Accent — a warm sand / light caramel */
+  --accent:            35 40% 88%;
+  --accent-foreground: 25 47% 24%;
 
-  --destructive: 0 72% 60%;
+  --destructive:            0 72% 55%;
   --destructive-foreground: 0 0% 100%;
 
-  --sidebar: 340 80% 98%;
-  --sidebar-foreground: 330 25% 18%;
-  --sidebar-border: 340 35% 88%;
-  --sidebar-primary: 337 52% 62%;
+  --sidebar:                40 46% 95%;
+  --sidebar-foreground:     25 47% 24%;
+  --sidebar-border:         35 30% 84%;
+  --sidebar-primary:        27 49% 56%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 168 38% 62%;
-  --sidebar-accent-foreground: 330 25% 18%;
-  --sidebar-ring: 337 52% 62%;
+  --sidebar-accent:         82 20% 62%;
+  --sidebar-accent-foreground: 25 47% 24%;
+  --sidebar-ring:           27 49% 56%;
 
-  --app-font-sans: 'DM Sans', sans-serif;
+  --app-font-sans:  'DM Sans', sans-serif;
   --app-font-serif: 'Fraunces', serif;
-  --app-font-mono: Menlo, monospace;
+  --app-font-mono:  Menlo, monospace;
 
   --radius: 0.5rem;
 }
 
-/* Arabic — Cairo for UI, Amiri for headings */
+/* Arabic override */
 :lang(ar) {
-  font-family: 'Cairo', 'Segoe UI', 'Noto Sans Arabic', sans-serif;
-  --app-font-sans: 'Cairo', 'Noto Sans Arabic', sans-serif;
+  font-family: 'Cairo', 'Noto Sans Arabic', sans-serif;
+  --app-font-sans:  'Cairo', 'Noto Sans Arabic', sans-serif;
   --app-font-serif: 'Amiri', 'Noto Serif Arabic', serif;
-  /* Slightly looser line-height for Arabic script */
-  line-height: 1.7;
+  line-height: 1.75;
 }
 
 .dark {
-  --background: 330 28% 10%;
-  --foreground: 340 60% 94%;
+  --background: 25 40% 8%;
+  --foreground: 40 46% 90%;
 
-  --border: 330 20% 22%;
-  --input: 330 20% 22%;
-  --ring: 337 52% 65%;
+  --border: 25 20% 22%;
+  --input:  25 20% 22%;
+  --ring:   27 49% 56%;
 
-  --card: 330 25% 14%;
-  --card-foreground: 340 60% 94%;
-  --card-border: 330 20% 22%;
+  --card:            25 30% 12%;
+  --card-foreground: 40 46% 90%;
+  --card-border:     25 20% 22%;
 
-  --popover: 330 25% 14%;
-  --popover-foreground: 340 60% 94%;
-  --popover-border: 330 20% 22%;
+  --popover:            25 30% 12%;
+  --popover-foreground: 40 46% 90%;
+  --popover-border:     25 20% 22%;
 
-  --primary: 337 55% 70%;
-  --primary-foreground: 330 25% 10%;
+  --primary:            27 49% 60%;
+  --primary-foreground: 25 47% 10%;
 
-  --secondary: 168 38% 45%;
-  --secondary-foreground: 340 60% 94%;
+  --secondary:            82 16% 42%;
+  --secondary-foreground: 40 46% 90%;
 
-  --muted: 330 20% 20%;
-  --muted-foreground: 340 20% 65%;
+  --muted:            25 20% 18%;
+  --muted-foreground: 40 20% 60%;
 
-  --accent: 280 30% 60%;
-  --accent-foreground: 0 0% 100%;
+  --accent:            35 25% 22%;
+  --accent-foreground: 40 46% 90%;
 
-  --destructive: 0 62% 40%;
-  --destructive-foreground: 340 60% 94%;
+  --destructive:            0 60% 40%;
+  --destructive-foreground: 40 46% 90%;
 }
 
 @layer base {
   * {
     @apply border-border;
-    /* Smooth touch scrolling on iOS */
     -webkit-overflow-scrolling: touch;
   }
   body {
     @apply font-sans antialiased bg-background text-foreground;
-    /* Prevent horizontal overflow on mobile */
     overflow-x: hidden;
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-serif font-normal;
   }
-  /* Better tap targets on mobile */
-  button, a {
-    @apply touch-manipulation;
-  }
-  /* Smooth text sizing on mobile */
-  html {
-    -webkit-text-size-adjust: 100%;
-  }
+  button, a { @apply touch-manipulation; }
+  html      { -webkit-text-size-adjust: 100%; }
 }
 
 @layer utilities {
-  /* Hide scrollbar cross-browser */
   .scrollbar-hide {
     -ms-overflow-style: none;
     scrollbar-width: none;
   }
-  .scrollbar-hide::-webkit-scrollbar {
-    display: none;
-  }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
 
-  /* Thin styled scrollbar for modals/panels */
   .custom-scrollbar {
     scrollbar-width: thin;
     scrollbar-color: hsl(var(--border)) transparent;
   }
-  .custom-scrollbar::-webkit-scrollbar {
-    width: 4px;
-  }
-  .custom-scrollbar::-webkit-scrollbar-track {
-    background: transparent;
-  }
+  .custom-scrollbar::-webkit-scrollbar       { width: 4px; }
+  .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
   .custom-scrollbar::-webkit-scrollbar-thumb {
     background: hsl(var(--border));
     border-radius: 9999px;
-  }
-
-  /* RTL-aware logical margin/padding helpers (already covered by Tailwind's ms/me/ps/pe) */
-
-  /* Card hover lift — used on menu items */
-  .hover-elevate {
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
-  .hover-elevate:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 24px hsl(var(--primary) / 0.12);
   }
 }

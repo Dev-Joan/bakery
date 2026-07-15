@@ -1,49 +1,82 @@
 /**
- * Kanz Bakery — inline SVG logo mark.
- * Renders a stylised bread-loaf emblem with score lines and a wheat accent.
- * Colour is driven by CSS variables so it works on any background.
+ * Kanz Bakery — flat SVG logo mark.
+ * Two-colour only: Chocolate Brown (#5C3A21) background + White wheat motif.
+ * Zero gradients, zero opacity, zero drop-shadows — purely flat.
  */
 interface KanzLogoProps {
-  /** Total size in px (width = height). Default 36. */
   size?: number;
-  /** Extra Tailwind / CSS classes applied to the <svg> element. */
   className?: string;
+  /** Switch to a light-bg variant (white rect + brown wheat) for dark surfaces */
+  inverted?: boolean;
 }
 
-export function KanzLogo({ size = 36, className = "" }: KanzLogoProps) {
+export function KanzLogo({ size = 36, className = "", inverted = false }: KanzLogoProps) {
+  const bg    = inverted ? "#FFFFFF" : "#5C3A21";
+  const ink   = inverted ? "#5C3A21" : "#FFFFFF";
+  const grain = inverted ? "#C68B59" : "#FFFFFF";   /* caramel accent on normal, white on inverted */
+
   return (
     <svg
       width={size}
       height={size}
-      viewBox="0 0 36 36"
+      viewBox="0 0 40 40"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      aria-label="Kanz Bakery logo"
+      aria-label="Kanz Bakery logo mark"
       className={className}
     >
-      {/* Rounded-square bread base */}
-      <rect width="36" height="36" rx="9" fill="hsl(337 52% 62%)" />
+      {/* ── Background rounded square ─────────────────────────────── */}
+      <rect width="40" height="40" rx="10" fill={bg} />
 
-      {/* Bread loaf body */}
-      <rect x="6" y="18" width="24" height="11" rx="3" fill="white" fillOpacity="0.22" />
-      {/* Domed loaf top */}
-      <path
-        d="M8 18 C8 11 28 11 28 18"
-        stroke="white"
-        strokeWidth="2"
-        strokeLinecap="round"
-        fill="white"
-        fillOpacity="0.30"
+      {/* ── Wheat stalk ──────────────────────────────────────────── */}
+      {/* Central stem */}
+      <line x1="20" y1="33" x2="20" y2="9" stroke={ink} strokeWidth="2" strokeLinecap="round" />
+
+      {/* Apex grain */}
+      <ellipse cx="20" cy="9.5" rx="3" ry="4.5" fill={grain} />
+
+      {/* Left grains */}
+      <ellipse
+        cx="14.5" cy="16"
+        rx="4.5" ry="2"
+        transform="rotate(-38 14.5 16)"
+        fill={ink}
+      />
+      <ellipse
+        cx="13.5" cy="22"
+        rx="4.5" ry="2"
+        transform="rotate(-32 13.5 22)"
+        fill={ink}
       />
 
-      {/* Score lines across the dome */}
-      <path d="M14 17 Q16 13 18 13" stroke="white" strokeWidth="1.4" strokeLinecap="round" />
-      <path d="M18 17 Q20 11.5 22 12" stroke="white" strokeWidth="1.4" strokeLinecap="round" />
+      {/* Right grains */}
+      <ellipse
+        cx="25.5" cy="16"
+        rx="4.5" ry="2"
+        transform="rotate(38 25.5 16)"
+        fill={ink}
+      />
+      <ellipse
+        cx="26.5" cy="22"
+        rx="4.5" ry="2"
+        transform="rotate(32 26.5 22)"
+        fill={ink}
+      />
 
-      {/* Wheat grain dot — top right accent */}
-      <circle cx="27" cy="9"  r="2.6" fill="white" fillOpacity="0.90" />
-      <circle cx="27" cy="9"  r="1.2" fill="hsl(337 52% 62%)" />
-      <path d="M27 11.6 V14" stroke="white" strokeWidth="1.2" strokeLinecap="round" />
+      {/* Short stem filaments connecting grains to stalk */}
+      <line x1="20" y1="16" x2="15.5" y2="14.5" stroke={ink} strokeWidth="1.2" strokeLinecap="round" />
+      <line x1="20" y1="22" x2="14.5" y2="20.5" stroke={ink} strokeWidth="1.2" strokeLinecap="round" />
+      <line x1="20" y1="16" x2="24.5" y2="14.5" stroke={ink} strokeWidth="1.2" strokeLinecap="round" />
+      <line x1="20" y1="22" x2="25.5" y2="20.5" stroke={ink} strokeWidth="1.2" strokeLinecap="round" />
+
+      {/* Small base arc — the bakery "loaf" base */}
+      <path
+        d="M14 33 Q20 29 26 33"
+        stroke={ink}
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        fill="none"
+      />
     </svg>
   );
 }

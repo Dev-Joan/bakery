@@ -14,6 +14,7 @@ import Cart from '@/pages/cart';
 import Order from '@/pages/order';
 import OrderConfirmation from '@/pages/order-confirmation';
 import About from '@/pages/about';
+import Locations from '@/pages/locations';
 import NotFound from '@/pages/not-found';
 
 const queryClient = new QueryClient();
@@ -24,14 +25,15 @@ function Router() {
       <Navbar />
       <main className="flex-grow">
         <Switch>
-          <Route path="/" component={Home} />
-          <Route path="/menu" component={Menu} />
-          <Route path="/menu/:id" component={ItemDetail} />
-          <Route path="/cart" component={Cart} />
-          <Route path="/order" component={Order} />
-          <Route path="/order/confirmation/:id" component={OrderConfirmation} />
-          <Route path="/about" component={About} />
-          <Route component={NotFound} />
+          <Route path="/"                          component={Home} />
+          <Route path="/menu"                      component={Menu} />
+          <Route path="/menu/:id"                  component={ItemDetail} />
+          <Route path="/cart"                      component={Cart} />
+          <Route path="/order"                     component={Order} />
+          <Route path="/order/confirmation/:id"    component={OrderConfirmation} />
+          <Route path="/about"                     component={About} />
+          <Route path="/locations"                 component={Locations} />
+          <Route                                   component={NotFound} />
         </Switch>
       </main>
       <Footer />
