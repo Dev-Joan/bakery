@@ -1,19 +1,40 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import aboutImg from "@assets/generated_images/about.jpg";
+import aboutImg from "@assets/generated_images/bakery/pastries.jpg";
 import { Clock, MapPin, Phone } from "lucide-react";
+import { motion } from "framer-motion";
+import { useLanguage } from "@/context/language";
+
+const fadeUp = {
+  hidden: { opacity: 0, y: 40 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } }
+};
+
+const staggerContainer = {
+  hidden: {},
+  visible: { transition: { staggerChildren: 0.1 } }
+};
 
 export default function About() {
+  const { t } = useLanguage();
+
+  const valuesArray = t('about_values_list').split(',');
+
   return (
     <div className="min-h-screen bg-background">
       {/* Hero */}
       <section className="bg-card border-b border-border/50 py-16 md:py-24">
-        <div className="container mx-auto px-4 md:px-6 text-center max-w-3xl">
-          <h1 className="font-serif text-4xl md:text-6xl mb-6">Our Story</h1>
+        <motion.div 
+          className="container mx-auto px-4 md:px-6 text-center max-w-3xl"
+          variants={fadeUp}
+          initial="hidden"
+          animate="visible"
+        >
+          <h1 className="font-serif text-4xl md:text-6xl mb-6">{t('about_title')}</h1>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            Kanz Bakery began with a simple belief: that bread, crafted with patience and purpose, has the power to bring a community together.
+            {t('about_subtitle')}
           </p>
-        </div>
+        </motion.div>
       </section>
 
       {/* Story Content */}
@@ -21,8 +42,14 @@ export default function About() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-col lg:flex-row gap-16 items-center">
             
-            <div className="w-full lg:w-1/2">
-              <div className="relative aspect-[4/5] rounded-[2rem] overflow-hidden shadow-lg border border-border/50">
+            <motion.div 
+              className="w-full lg:w-1/2"
+              initial={{ opacity: 0, x: -40 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+              viewport={{ once: true, margin: "-100px" }}
+            >
+              <div className="relative aspect-[4/5] rounded-[2rem] overflow-hidden shadow-lg border border-border/50 bg-muted">
                 <img 
                   src={aboutImg} 
                   alt="Baker dusting flour on artisan bread" 
@@ -30,79 +57,102 @@ export default function About() {
                 />
                 <div className="absolute inset-0 ring-1 ring-inset ring-black/10 rounded-[2rem]"></div>
               </div>
-            </div>
+            </motion.div>
 
-            <div className="w-full lg:w-1/2 space-y-8">
-              <div>
-                <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-6">Time, Flour, & Water</h2>
+            <motion.div 
+              className="w-full lg:w-1/2 space-y-8"
+              variants={staggerContainer}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: "-100px" }}
+            >
+              <motion.div variants={fadeUp}>
+                <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-6">{t('about_chapter')}</h2>
                 <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-                  We don't rush the process. Our sourdough starter, nurtured daily for over a decade, gives our loaves their distinctive depth of flavor. Every piece of pastry that leaves our kitchen is the result of a 48-hour journey of mixing, resting, folding, and baking.
+                  {t('about_p1')}
                 </p>
                 <p className="text-muted-foreground text-lg leading-relaxed">
-                  We partner with regional grain farmers and millers to bring you bread that honors the earth it comes from. Our butter is cultured and churned locally, ensuring our croissants shatter perfectly on the first bite.
+                  {t('about_p2')}
                 </p>
-              </div>
+              </motion.div>
               
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-8 border-t border-border/50">
+              <motion.div variants={fadeUp} className="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-8 border-t border-border/50">
                 <div>
-                  <h3 className="font-serif text-xl mb-3 text-primary">Our Values</h3>
+                  <h3 className="font-serif text-xl mb-3 text-primary">{t('about_values')}</h3>
                   <ul className="space-y-2 text-muted-foreground">
-                    <li>• Uncompromising Ingredients</li>
-                    <li>• Heritage Techniques</li>
-                    <li>• Community Connection</li>
-                    <li>• Mindful Sourcing</li>
+                    {valuesArray.map((v, i) => (
+                      <li key={i}>• {v.trim()}</li>
+                    ))}
                   </ul>
                 </div>
                 <div>
-                  <h3 className="font-serif text-xl mb-3 text-primary">The Team</h3>
+                  <h3 className="font-serif text-xl mb-3 text-primary">{t('about_team')}</h3>
                   <p className="text-muted-foreground">
-                    Led by Master Baker Elias Kanz, our team of artisans start their day at 3:00 AM, bringing warmth and light to the neighborhood before the sun even rises.
+                    {t('about_team_desc')}
                   </p>
                 </div>
-              </div>
-            </div>
+              </motion.div>
+            </motion.div>
 
           </div>
         </div>
       </section>
 
       {/* Visit Us */}
-      <section className="bg-foreground text-background py-20 md:py-32">
+      <section className="bg-foreground text-background py-20 md:py-32 overflow-hidden">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="font-serif text-4xl md:text-5xl mb-6 text-background">Visit the Bakery</h2>
+          <motion.div 
+            className="text-center max-w-3xl mx-auto mb-16"
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+          >
+            <h2 className="font-serif text-4xl md:text-5xl mb-6 text-background">{t('about_visit')}</h2>
             <p className="text-background/80 text-lg">
-              Follow the scent of toasted butter and caramelized crust. We’re located in the heart of the historic district.
+              {t('about_visit_desc')}
             </p>
-          </div>
+          </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto text-center">
-            <div className="flex flex-col items-center p-8 bg-background/5 rounded-3xl border border-background/10">
+          <motion.div 
+            className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto text-center"
+            variants={staggerContainer}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+          >
+            <motion.div variants={fadeUp} className="flex flex-col items-center p-8 bg-background/5 rounded-3xl border border-background/10">
               <MapPin className="h-8 w-8 text-primary mb-4" />
               <h3 className="font-serif text-xl mb-2 text-background">Location</h3>
               <p className="text-background/70">123 Baker Street<br/>San Francisco, CA 94102</p>
-            </div>
+            </motion.div>
             
-            <div className="flex flex-col items-center p-8 bg-background/5 rounded-3xl border border-background/10">
+            <motion.div variants={fadeUp} className="flex flex-col items-center p-8 bg-background/5 rounded-3xl border border-background/10">
               <Clock className="h-8 w-8 text-primary mb-4" />
               <h3 className="font-serif text-xl mb-2 text-background">Hours</h3>
               <p className="text-background/70 mb-1">Mon - Fri: 7am - 6pm</p>
               <p className="text-background/70">Sat - Sun: 8am - 4pm</p>
-            </div>
+            </motion.div>
             
-            <div className="flex flex-col items-center p-8 bg-background/5 rounded-3xl border border-background/10">
+            <motion.div variants={fadeUp} className="flex flex-col items-center p-8 bg-background/5 rounded-3xl border border-background/10">
               <Phone className="h-8 w-8 text-primary mb-4" />
               <h3 className="font-serif text-xl mb-2 text-background">Contact</h3>
               <p className="text-background/70 mb-1">(555) 123-4567</p>
               <p className="text-background/70">hello@kanzbakery.com</p>
-            </div>
-          </div>
+            </motion.div>
+          </motion.div>
           
-          <div className="mt-16 text-center">
-            <Button asChild size="lg" className="rounded-full h-14 px-8">
-              <Link href="/menu">See What's Baking</Link>
+          <motion.div 
+            className="mt-16 text-center"
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+          >
+            <Button asChild size="lg" className="rounded-full h-14 px-8 border-none bg-primary text-primary-foreground hover:bg-primary/90">
+              <Link href="/menu">{t('about_see_baking')}</Link>
             </Button>
-          </div>
+          </motion.div>
         </div>
       </section>
     </div>

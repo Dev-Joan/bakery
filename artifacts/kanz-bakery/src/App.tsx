@@ -2,6 +2,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Route, Switch, Router as WouterRouter } from 'wouter';
 import { Toaster } from '@/components/ui/sonner';
 import { CartProvider } from '@/context/cart';
+import { LanguageProvider } from '@/context/language';
 import { Navbar } from '@/components/navbar';
 import { Footer } from '@/components/footer';
 import { ScrollToTop } from '@/components/scroll-to-top';
@@ -40,15 +41,17 @@ function Router() {
 
 function App() {
   return (
-    <QueryClientProvider client={queryClient}>
-      <CartProvider>
-        <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
-          <ScrollToTop />
-          <Router />
-        </WouterRouter>
-        <Toaster position="bottom-right" />
-      </CartProvider>
-    </QueryClientProvider>
+    <LanguageProvider>
+      <QueryClientProvider client={queryClient}>
+        <CartProvider>
+          <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
+            <ScrollToTop />
+            <Router />
+          </WouterRouter>
+          <Toaster position="bottom-right" />
+        </CartProvider>
+      </QueryClientProvider>
+    </LanguageProvider>
   );
 }
 

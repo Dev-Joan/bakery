@@ -5,6 +5,8 @@ import { useCart } from "@/context/cart";
 import { Badge } from "./ui/badge";
 import { Star, ShoppingBag } from "lucide-react";
 import { toast } from "sonner";
+import { getCategoryImage } from "@/lib/category-images";
+import { useLanguage } from "@/context/language";
 
 interface MenuItemCardProps {
   item: MenuItem;
@@ -12,6 +14,7 @@ interface MenuItemCardProps {
 
 export function MenuItemCard({ item }: MenuItemCardProps) {
   const { addToCart } = useCart();
+  const { t } = useLanguage();
 
   const handleAddToCart = (e: React.MouseEvent) => {
     e.preventDefault();
@@ -20,27 +23,29 @@ export function MenuItemCard({ item }: MenuItemCardProps) {
     toast.success(`${item.name} added to cart`);
   };
 
+  const imageSrc = item.imageUrl || getCategoryImage(item.categoryName);
+
   return (
     <Link href={`/menu/${item.id}`}>
-      <div className="group flex flex-col h-full rounded-2xl border border-border/40 bg-card overflow-hidden hover-elevate transition-all duration-300 hover:border-primary/30 cursor-pointer">
+      <div className="group flex flex-col h-full rounded-2xl border border-border/50 bg-card shadow-sm overflow-hidden hover-elevate transition-all duration-300 hover:border-primary/40 hover:shadow-md cursor-pointer">
         <div className="relative aspect-[4/3] overflow-hidden bg-muted">
-          {item.imageUrl ? (
+          {imageSrc ? (
             <img 
-              src={item.imageUrl} 
+              src={imageSrc} 
               alt={item.name}
               className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105"
             />
           ) : (
-            <div className="w-full h-full flex items-center justify-center bg-secondary/30 text-muted-foreground">
+            <div className="w-full h-full flex items-center justify-center bg-secondary/20 text-muted-foreground">
               <span className="font-serif italic opacity-50">Kanz</span>
             </div>
           )}
-          <div className="absolute top-3 left-3 flex flex-col gap-2">
+          <div className="absolute top-3 start-3 flex flex-col gap-2">
             {item.isFeatured && (
-              <Badge className="bg-primary/90 hover:bg-primary text-white border-none shadow-sm backdrop-blur-sm">Featured</Badge>
+              <Badge className="bg-primary/90 hover:bg-primary text-primary-foreground border-none shadow-sm backdrop-blur-sm">{t('menu_featured')}</Badge>
             )}
             {!item.isAvailable && (
-              <Badge variant="secondary" className="bg-background/90 text-foreground border-none shadow-sm backdrop-blur-sm">Sold Out</Badge>
+              <Badge variant="secondary" className="bg-background/90 text-foreground border-none shadow-sm backdrop-blur-sm">{t('menu_sold_out')}</Badge>
             )}
           </div>
         </div>
@@ -59,12 +64,12 @@ export function MenuItemCard({ item }: MenuItemCardProps) {
             <div className="flex items-center text-sm">
               {item.averageRating ? (
                 <>
-                  <Star className="h-4 w-4 fill-primary text-primary mr-1" />
-                  <span className="font-medium mr-1">{item.averageRating.toFixed(1)}</span>
+                  <Star className="h-4 w-4 fill-primary text-primary me-1" />
+                  <span className="font-medium me-1">{item.averageRating.toFixed(1)}</span>
                   <span className="text-muted-foreground">({item.ratingCount})</span>
                 </>
               ) : (
-                <span className="text-muted-foreground text-sm italic">New</span>
+                <span className="text-muted-foreground text-sm italic">{t('menu_new')}</span>
               )}
             </div>
             
@@ -75,8 +80,8 @@ export function MenuItemCard({ item }: MenuItemCardProps) {
               className="rounded-full px-4 h-9 shadow-sm"
               variant="secondary"
             >
-              <ShoppingBag className="h-4 w-4 mr-2" />
-              Add
+              <ShoppingBag className="h-4 w-4 me-2" />
+              {t('menu_add')}
             </Button>
           </div>
         </div>

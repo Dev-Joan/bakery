@@ -12,8 +12,11 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { useState, useRef } from "react";
+import { useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
+import { getCategoryImage } from "@/lib/category-images";
+import { motion } from "framer-motion";
+import { useLanguage } from "@/context/language";
 
 const ratingSchema = z.object({
   rating: z.coerce.number().min(1).max(5),
@@ -23,11 +26,22 @@ const ratingSchema = z.object({
 
 type RatingFormValues = z.infer<typeof ratingSchema>;
 
+const fadeUp = {
+  hidden: { opacity: 0, y: 30 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] } }
+};
+
+const staggerContainer = {
+  hidden: {},
+  visible: { transition: { staggerChildren: 0.1 } }
+};
+
 export default function ItemDetail() {
   const params = useParams<{ id: string }>();
   const itemId = Number(params.id);
   const queryClient = useQueryClient();
   const { addToCart } = useCart();
+  const { t, lang } = useLanguage();
   
   const [quantity, setQuantity] = useState(1);
   const [specialInstructions, setSpecialInstructions] = useState("");
@@ -69,9 +83,8 @@ export default function ItemDetail() {
       }
     }, {
       onSuccess: (newRating) => {
-        toast.success("Thank you for your rating!");
+        toast.success(t('item_review_thanks'));
         form.reset();
-        // Update cache
         queryClient.setQueryData(getGetMenuItemRatingsQueryKey(itemId), (old: any) => 
           old ? [newRating, ...old] : [newRating]
         );
@@ -99,10 +112,12 @@ export default function ItemDetail() {
     return (
       <div className="container mx-auto px-4 py-24 text-center">
         <h2 className="font-serif text-3xl mb-4">Item not found</h2>
-        <Button asChild variant="outline"><Link href="/menu">Return to Menu</Link></Button>
+        <Button asChild variant="outline" className="rounded-full px-8"><Link href="/menu">Return to Menu</Link></Button>
       </div>
     );
   }
+
+  const imageSrc = item.imageUrl || getCategoryImage(item.categoryName);
 
   return (
     <div className="bg-background min-h-screen pb-24">
@@ -110,7 +125,7 @@ export default function ItemDetail() {
       <div className="border-b border-border/50 bg-card">
         <div className="container mx-auto px-4 py-4">
           <Link href="/menu" className="inline-flex items-center text-muted-foreground hover:text-primary transition-colors text-sm font-medium">
-            <ArrowLeft className="mr-2 h-4 w-4" /> Back to Menu
+            <ArrowLeft className={`me-2 h-4 w-4 ${lang === 'ar' ? 'rotate-180' : ''}`} /> {t('back')}
           </Link>
         </div>
       </div>
@@ -119,31 +134,41 @@ export default function ItemDetail() {
         <div className="flex flex-col lg:flex-row gap-12 lg:gap-20">
           
           {/* Image Section */}
-          <div className="w-full lg:w-1/2">
+          <motion.div 
+            className="w-full lg:w-1/2"
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.5 }}
+          >
             <div className="sticky top-28 rounded-[2rem] overflow-hidden border border-border/40 shadow-sm bg-card aspect-square">
-              {item.imageUrl ? (
+              {imageSrc ? (
                 <img 
-                  src={item.imageUrl} 
+                  src={imageSrc} 
                   alt={item.name} 
                   className="w-full h-full object-cover"
                 />
               ) : (
                 <div className="w-full h-full flex items-center justify-center bg-secondary/20">
-                  <span className="font-serif text-2xl text-muted-foreground/50 italic">Kanz Bakery</span>
+                  <span className="font-serif text-2xl text-muted-foreground/50 italic">Kanz</span>
                 </div>
               )}
             </div>
-          </div>
+          </motion.div>
 
           {/* Details Section */}
-          <div className="w-full lg:w-1/2 flex flex-col">
-            <div className="mb-8">
+          <motion.div 
+            className="w-full lg:w-1/2 flex flex-col"
+            variants={staggerContainer}
+            initial="hidden"
+            animate="visible"
+          >
+            <motion.div variants={fadeUp} className="mb-8">
               <div className="flex flex-wrap gap-2 mb-4">
                 {item.categoryName && (
-                  <Badge variant="outline" className="text-muted-foreground uppercase tracking-widest text-[10px]">{item.categoryName}</Badge>
+                  <Badge variant="outline" className="text-muted-foreground uppercase tracking-widest text-[10px] bg-background">{item.categoryName}</Badge>
                 )}
                 {item.isFeatured && (
-                  <Badge className="bg-primary/20 text-primary hover:bg-primary/30 border-none shadow-none">Featured</Badge>
+                  <Badge className="bg-primary/20 text-primary hover:bg-primary/30 border-none shadow-none">{t('menu_featured')}</Badge>
                 )}
               </div>
               
@@ -153,13 +178,13 @@ export default function ItemDetail() {
                 <span className="text-3xl font-medium text-foreground">${item.price.toFixed(2)}</span>
                 
                 {item.averageRating && item.averageRating > 0 ? (
-                  <div className="flex items-center bg-secondary/40 px-3 py-1.5 rounded-full">
-                    <Star className="h-4 w-4 fill-primary text-primary mr-1.5" />
+                  <div className="flex items-center bg-secondary/40 px-3 py-1.5 rounded-full border border-border/50">
+                    <Star className="h-4 w-4 fill-primary text-primary me-1.5" />
                     <span className="font-medium">{item.averageRating.toFixed(1)}</span>
-                    <span className="text-muted-foreground ml-1.5 text-sm">({item.ratingCount} reviews)</span>
+                    <span className="text-muted-foreground ms-1.5 text-sm">({item.ratingCount} {t('stars')})</span>
                   </div>
                 ) : (
-                  <span className="text-muted-foreground text-sm italic">No ratings yet</span>
+                  <span className="text-muted-foreground text-sm italic">{t('item_no_reviews')}</span>
                 )}
               </div>
               
@@ -168,20 +193,19 @@ export default function ItemDetail() {
               <p className="text-lg text-muted-foreground leading-relaxed mb-8">
                 {item.description || "A handcrafted artisan treat, baked fresh daily with carefully sourced ingredients and traditional methods."}
               </p>
-            </div>
+            </motion.div>
 
             {/* Ordering Controls */}
-            <div className="bg-card border border-border/60 rounded-3xl p-6 md:p-8 shadow-sm mb-12">
+            <motion.div variants={fadeUp} className="bg-card border border-border/60 rounded-3xl p-6 md:p-8 shadow-sm mb-12">
               {!item.isAvailable ? (
                 <div className="text-center py-4">
-                  <p className="text-lg font-medium text-destructive mb-2">Currently Sold Out</p>
-                  <p className="text-muted-foreground text-sm">We're baking more! Check back tomorrow morning.</p>
+                  <p className="text-lg font-medium text-destructive mb-2">{t('item_sold_out')}</p>
                 </div>
               ) : (
                 <div className="space-y-6">
                   <div className="flex items-center justify-between">
                     <span className="font-medium text-foreground">Quantity</span>
-                    <div className="flex items-center gap-4 bg-background border border-border rounded-full p-1">
+                    <div className="flex items-center gap-4 bg-background border border-border rounded-full p-1 shadow-sm">
                       <Button 
                         variant="ghost" 
                         size="icon" 
@@ -218,23 +242,23 @@ export default function ItemDetail() {
                     className="w-full h-14 rounded-full text-lg shadow-md hover:shadow-lg transition-all"
                     onClick={handleAddToCart}
                   >
-                    <ShoppingBag className="mr-2 h-5 w-5" />
-                    Add to Cart • ${(item.price * quantity).toFixed(2)}
+                    <ShoppingBag className="me-2 h-5 w-5" />
+                    {t('item_add_to_cart')} • ${(item.price * quantity).toFixed(2)}
                   </Button>
                 </div>
               )}
-            </div>
+            </motion.div>
 
             {/* Ratings & Reviews */}
-            <div className="mt-8">
+            <motion.div variants={fadeUp} className="mt-8">
               <h3 className="font-serif text-2xl mb-8 flex items-center">
-                <MessageSquare className="mr-3 h-5 w-5 text-primary" />
-                Customer Reviews
+                <MessageSquare className="me-3 h-5 w-5 text-primary" />
+                {t('item_ratings')}
               </h3>
 
               {/* Add Rating Form */}
               <div className="bg-secondary/20 rounded-2xl p-6 mb-10 border border-border/40">
-                <h4 className="font-medium mb-4">Leave a Review</h4>
+                <h4 className="font-medium mb-4">{t('item_your_rating')}</h4>
                 <Form {...form}>
                   <form onSubmit={form.handleSubmit(onSubmitRating)} className="space-y-4">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -243,9 +267,9 @@ export default function ItemDetail() {
                         name="reviewerName"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Your Name</FormLabel>
+                            <FormLabel>{t('item_your_name')}</FormLabel>
                             <FormControl>
-                              <Input placeholder="Jane Doe" className="bg-background" {...field} />
+                              <Input placeholder="Jane Doe" className="bg-background rounded-xl" {...field} />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -256,9 +280,9 @@ export default function ItemDetail() {
                         name="rating"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Rating (1-5)</FormLabel>
+                            <FormLabel>{t('rating')} (1-5)</FormLabel>
                             <FormControl>
-                              <div className="flex items-center h-11 px-3 bg-background border border-input rounded-md gap-2">
+                              <div className="flex items-center h-10 px-3 bg-background border border-input rounded-xl gap-2">
                                 {[1, 2, 3, 4, 5].map((star) => (
                                   <button
                                     key={star}
@@ -267,7 +291,7 @@ export default function ItemDetail() {
                                     className="focus:outline-none focus-visible:ring-1 ring-primary rounded-sm"
                                   >
                                     <Star 
-                                      className={`h-6 w-6 transition-colors ${star <= field.value ? 'fill-primary text-primary' : 'text-muted-foreground/30'}`} 
+                                      className={`h-5 w-5 transition-colors ${star <= field.value ? 'fill-primary text-primary' : 'text-muted-foreground/30'}`} 
                                     />
                                   </button>
                                 ))}
@@ -283,9 +307,9 @@ export default function ItemDetail() {
                       name="comment"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Comment (Optional)</FormLabel>
+                          <FormLabel>{t('item_your_comment')}</FormLabel>
                           <FormControl>
-                            <Textarea placeholder="What did you think?" className="bg-background resize-none h-24" {...field} />
+                            <Textarea placeholder="What did you think?" className="bg-background rounded-xl resize-none h-24" {...field} />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -294,10 +318,10 @@ export default function ItemDetail() {
                     <Button 
                       type="submit" 
                       disabled={createRating.isPending}
-                      className="rounded-full px-8"
+                      className="rounded-full px-8 shadow-sm"
                     >
-                      {createRating.isPending && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
-                      Submit Review
+                      {createRating.isPending && <Loader2 className="me-2 h-4 w-4 animate-spin" />}
+                      {t('item_submit_review')}
                     </Button>
                   </form>
                 </Form>
@@ -336,12 +360,12 @@ export default function ItemDetail() {
                     </div>
                   ))
                 ) : (
-                  <p className="text-muted-foreground italic text-center py-8">No reviews yet. Be the first!</p>
+                  <p className="text-muted-foreground italic text-center py-8">{t('item_no_reviews')}</p>
                 )}
               </div>
-            </div>
+            </motion.div>
 
-          </div>
+          </motion.div>
         </div>
       </div>
     </div>

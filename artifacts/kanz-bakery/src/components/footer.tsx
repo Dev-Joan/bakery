@@ -1,8 +1,10 @@
 import * as React from "react"
 import { Link } from "wouter"
 import { Instagram, Facebook, Twitter, MapPin, Clock, Phone } from "lucide-react"
+import { useLanguage } from "@/context/language"
 
 export function Footer() {
+  const { t } = useLanguage();
   return (
     <footer className="bg-foreground text-background py-16 mt-auto">
       <div className="container mx-auto px-4 md:px-6">
@@ -11,7 +13,7 @@ export function Footer() {
           <div className="md:col-span-1">
             <Link href="/" className="font-serif text-3xl font-semibold mb-6 block">Kanz</Link>
             <p className="text-muted-foreground/80 mb-6 max-w-sm">
-              Artisanal bread and pastries baked fresh daily with love, butter, and patience.
+              {t('footer_tagline')}
             </p>
             <div className="flex items-center gap-4">
               <a href="#" className="text-muted-foreground/80 hover:text-primary transition-colors">
@@ -27,16 +29,16 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-serif text-lg font-medium mb-6 text-background">Explore</h4>
+            <h4 className="font-serif text-lg font-medium mb-6 text-background">{t('footer_explore')}</h4>
             <ul className="space-y-4">
-              <li><Link href="/menu" className="text-muted-foreground/80 hover:text-primary transition-colors">Our Menu</Link></li>
-              <li><Link href="/about" className="text-muted-foreground/80 hover:text-primary transition-colors">Our Story</Link></li>
-              <li><Link href="/order" className="text-muted-foreground/80 hover:text-primary transition-colors">Catering</Link></li>
+              <li><Link href="/menu" className="text-muted-foreground/80 hover:text-primary transition-colors">{t('nav_menu')}</Link></li>
+              <li><Link href="/about" className="text-muted-foreground/80 hover:text-primary transition-colors">{t('nav_story')}</Link></li>
+              <li><Link href="/order" className="text-muted-foreground/80 hover:text-primary transition-colors">{t('nav_catering')}</Link></li>
             </ul>
           </div>
 
           <div>
-            <h4 className="font-serif text-lg font-medium mb-6 text-background">Contact</h4>
+            <h4 className="font-serif text-lg font-medium mb-6 text-background">{t('footer_contact')}</h4>
             <ul className="space-y-4 text-muted-foreground/80">
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 shrink-0 mt-0.5 text-primary" />
@@ -50,19 +52,19 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-serif text-lg font-medium mb-6 text-background">Hours</h4>
+            <h4 className="font-serif text-lg font-medium mb-6 text-background">{t('footer_hours')}</h4>
             <ul className="space-y-4 text-muted-foreground/80">
               <li className="flex items-start gap-3">
                 <Clock className="h-5 w-5 shrink-0 mt-0.5 text-primary" />
                 <div>
-                  <p className="font-medium text-background">Mon - Fri</p>
+                  <p className="font-medium text-background">{t('footer_weekdays')}</p>
                   <p>7:00 AM - 6:00 PM</p>
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <div className="w-5 shrink-0" />
                 <div>
-                  <p className="font-medium text-background">Sat - Sun</p>
+                  <p className="font-medium text-background">{t('footer_weekends')}</p>
                   <p>8:00 AM - 4:00 PM</p>
                 </div>
               </li>
@@ -72,7 +74,7 @@ export function Footer() {
         </div>
         
         <div className="mt-16 pt-8 border-t border-border/20 text-center text-muted-foreground/60 text-sm">
-          <p>&copy; {new Date().getFullYear()} Kanz Bakery. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Kanz Bakery. {t('footer_rights')}</p>
         </div>
       </div>
     </footer>
