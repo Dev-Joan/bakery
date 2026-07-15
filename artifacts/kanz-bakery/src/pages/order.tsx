@@ -61,7 +61,7 @@ export default function Order() {
 
   const onSubmit = (values: OrderFormValues) => {
     if (items.length === 0) {
-      toast.error("Your cart is empty. Please add items before placing an order.");
+      toast.error(t('order_cart_empty_toast'));
       return;
     }
 
@@ -85,12 +85,12 @@ export default function Order() {
       }
     }, {
       onSuccess: (data) => {
-        toast.success("Order request submitted successfully!");
+        toast.success(t('order_success_toast'));
         clearCart();
         setLocation(`/order/confirmation/${data.id}`);
       },
       onError: () => {
-        toast.error("Failed to submit order. Please check your details and try again.");
+        toast.error(t('order_error_toast'));
       }
     });
   };
@@ -98,11 +98,11 @@ export default function Order() {
   if (items.length === 0) {
     return (
       <div className="min-h-[70vh] bg-background flex flex-col items-center justify-center py-20 px-4 text-center">
-        <h2 className="font-serif text-3xl mb-4">No Items Selected</h2>
+        <h2 className="font-serif text-3xl mb-4">{t('order_empty')}</h2>
         <p className="text-muted-foreground mb-8 max-w-md">
-          Please add items to your cart before proceeding to checkout for catering or bulk orders.
+          {t('order_empty_desc')}
         </p>
-        <Button asChild size="lg" className="rounded-full px-8"><Link href="/menu">Return to Menu</Link></Button>
+        <Button asChild size="lg" className="rounded-full px-8"><Link href="/menu">{t('order_return_menu')}</Link></Button>
       </div>
     );
   }
@@ -113,7 +113,7 @@ export default function Order() {
       <div className="bg-card border-b border-border/50 py-10">
         <div className="container mx-auto px-4 md:px-6">
           <Link href="/cart" className="inline-flex items-center text-muted-foreground hover:text-primary transition-colors text-sm font-medium mb-6">
-            <ArrowLeft className={`me-2 h-4 w-4 ${lang === 'ar' ? 'rotate-180' : ''}`} /> Back to Cart
+            <ArrowLeft className={`me-2 h-4 w-4 ${lang === 'ar' ? 'rotate-180' : ''}`} /> {t('order_back_to_cart')}
           </Link>
           <h1 className="font-serif text-4xl md:text-5xl">{t('order_title')}</h1>
           <p className="text-muted-foreground mt-2">{t('order_subtitle')}</p>
@@ -133,7 +133,7 @@ export default function Order() {
                   <motion.div variants={fadeUp} className="bg-card p-6 md:p-8 rounded-3xl border border-border/50 shadow-sm">
                     <h3 className="font-serif text-2xl mb-6 flex items-center">
                       <span className="bg-primary/10 text-primary h-8 w-8 rounded-full flex items-center justify-center text-sm me-3 font-sans">1</span>
-                      Order Type
+                      {t('order_type_title')}
                     </h3>
                     <FormField
                       control={form.control}
@@ -174,7 +174,7 @@ export default function Order() {
                   <motion.div variants={fadeUp} className="bg-card p-6 md:p-8 rounded-3xl border border-border/50 shadow-sm">
                     <h3 className="font-serif text-2xl mb-6 flex items-center">
                       <span className="bg-primary/10 text-primary h-8 w-8 rounded-full flex items-center justify-center text-sm me-3 font-sans">2</span>
-                      Your Details
+                      {t('order_your_details')}
                     </h3>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                       <FormField
@@ -226,7 +226,7 @@ export default function Order() {
                   <motion.div variants={fadeUp} className="bg-card p-6 md:p-8 rounded-3xl border border-border/50 shadow-sm">
                     <h3 className="font-serif text-2xl mb-6 flex items-center">
                       <span className="bg-primary/10 text-primary h-8 w-8 rounded-full flex items-center justify-center text-sm me-3 font-sans">3</span>
-                      Event Information
+                      {t('order_event_info')}
                     </h3>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
                       <FormField
@@ -310,7 +310,7 @@ export default function Order() {
             transition={{ duration: 0.5, delay: 0.2 }}
           >
             <div className="sticky top-28 bg-card border border-border/60 rounded-3xl p-6 md:p-8 shadow-sm">
-              <h3 className="font-serif text-2xl mb-6">Cart Summary</h3>
+              <h3 className="font-serif text-2xl mb-6">{t('order_cart_summary')}</h3>
               
               <div className="space-y-4 mb-6 max-h-[40vh] overflow-y-auto pe-2 custom-scrollbar">
                 {items.map((item, idx) => {
@@ -324,7 +324,7 @@ export default function Order() {
                       </div>
                       <div className="flex-grow">
                         <p className="font-medium text-sm leading-tight text-foreground">{item.menuItem.name}</p>
-                        <p className="text-sm text-muted-foreground mt-1">Qty: {item.quantity}</p>
+                        <p className="text-sm text-muted-foreground mt-1">{t('order_qty')} {item.quantity}</p>
                       </div>
                       <div className="font-medium text-sm shrink-0">
                         ${(item.menuItem.price * item.quantity).toFixed(2)}
@@ -337,7 +337,7 @@ export default function Order() {
               <div className="h-px w-full bg-border/60 mb-6"></div>
               
               <div className="flex justify-between items-end mb-8">
-                <span className="font-medium">Estimated Total</span>
+                <span className="font-medium">{t('order_estimated_total')}</span>
                 <span className="font-serif text-3xl font-medium text-foreground">${totalPrice.toFixed(2)}</span>
               </div>
 

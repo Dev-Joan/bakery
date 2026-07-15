@@ -46,103 +46,155 @@
 }
 
 :root {
-  /* Ivory parchment background */
-  --background: 36 78% 97%;         /* #FFF8F0 */
-  --foreground: 16 40% 10%;         /* #231009 — deep chocolate */
+  /* Soft blush background */
+  --background: 340 80% 98%;
+  --foreground: 330 25% 18%;
 
-  --border: 28 30% 85%;
-  --input: 28 30% 85%;
-  --ring: 16 82% 45%;
+  --border: 340 35% 88%;
+  --input: 340 35% 88%;
+  --ring: 337 52% 65%;
 
   --card: 0 0% 100%;
-  --card-foreground: 16 40% 10%;
-  --card-border: 28 30% 85%;
+  --card-foreground: 330 25% 18%;
+  --card-border: 340 35% 88%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 16 40% 10%;
-  --popover-border: 28 30% 85%;
+  --popover-foreground: 330 25% 18%;
+  --popover-border: 340 35% 88%;
 
-  /* Terracotta brick — the primary accent */
-  --primary: 16 82% 45%;            /* #D04A1A */
-  --primary-foreground: 36 78% 97%;
+  /* Dusty rose — primary */
+  --primary: 337 52% 62%;
+  --primary-foreground: 0 0% 100%;
 
-  /* Saffron gold — secondary */
-  --secondary: 38 90% 52%;          /* #F0A012 */
-  --secondary-foreground: 16 40% 10%;
+  /* Soft mint — secondary */
+  --secondary: 168 38% 62%;
+  --secondary-foreground: 330 25% 18%;
 
-  --muted: 36 40% 93%;
-  --muted-foreground: 20 15% 45%;
+  --muted: 340 40% 94%;
+  --muted-foreground: 330 15% 50%;
 
-  /* Pistachio green accent */
-  --accent: 142 28% 38%;            /* #3D6E4A */
-  --accent-foreground: 0 0% 100%;
+  /* Soft lavender accent */
+  --accent: 280 32% 72%;
+  --accent-foreground: 330 25% 18%;
 
-  --destructive: 0 84% 60%;
+  --destructive: 0 72% 60%;
   --destructive-foreground: 0 0% 100%;
 
-  /* Sidebar same as background */
-  --sidebar: 36 78% 97%;
-  --sidebar-foreground: 16 40% 10%;
-  --sidebar-border: 28 30% 85%;
-  --sidebar-primary: 16 82% 45%;
-  --sidebar-primary-foreground: 36 78% 97%;
-  --sidebar-accent: 142 28% 38%;
-  --sidebar-accent-foreground: 0 0% 100%;
-  --sidebar-ring: 16 82% 45%;
+  --sidebar: 340 80% 98%;
+  --sidebar-foreground: 330 25% 18%;
+  --sidebar-border: 340 35% 88%;
+  --sidebar-primary: 337 52% 62%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 168 38% 62%;
+  --sidebar-accent-foreground: 330 25% 18%;
+  --sidebar-ring: 337 52% 62%;
 
   --app-font-sans: 'DM Sans', sans-serif;
   --app-font-serif: 'Fraunces', serif;
   --app-font-mono: Menlo, monospace;
-  
+
   --radius: 0.5rem;
 }
 
+/* Arabic — Cairo for UI, Amiri for headings */
 :lang(ar) {
-  font-family: 'Segoe UI', 'Cairo', 'Noto Sans Arabic', sans-serif;
+  font-family: 'Cairo', 'Segoe UI', 'Noto Sans Arabic', sans-serif;
+  --app-font-sans: 'Cairo', 'Noto Sans Arabic', sans-serif;
   --app-font-serif: 'Amiri', 'Noto Serif Arabic', serif;
+  /* Slightly looser line-height for Arabic script */
+  line-height: 1.7;
 }
 
 .dark {
-  /* Dark mode */
-  --background: 16 40% 10%;
-  --foreground: 36 78% 97%;
+  --background: 330 28% 10%;
+  --foreground: 340 60% 94%;
 
-  --border: 16 20% 25%;
-  --input: 16 20% 25%;
-  --ring: 38 90% 52%;
+  --border: 330 20% 22%;
+  --input: 330 20% 22%;
+  --ring: 337 52% 65%;
 
-  --card: 16 30% 15%;
-  --card-foreground: 36 78% 97%;
-  --card-border: 16 20% 25%;
+  --card: 330 25% 14%;
+  --card-foreground: 340 60% 94%;
+  --card-border: 330 20% 22%;
 
-  --popover: 16 30% 15%;
-  --popover-foreground: 36 78% 97%;
-  --popover-border: 16 20% 25%;
+  --popover: 330 25% 14%;
+  --popover-foreground: 340 60% 94%;
+  --popover-border: 330 20% 22%;
 
-  --primary: 38 90% 52%;
-  --primary-foreground: 16 40% 10%;
+  --primary: 337 55% 70%;
+  --primary-foreground: 330 25% 10%;
 
-  --secondary: 16 20% 25%;
-  --secondary-foreground: 36 78% 97%;
+  --secondary: 168 38% 45%;
+  --secondary-foreground: 340 60% 94%;
 
-  --muted: 16 20% 25%;
-  --muted-foreground: 36 20% 70%;
+  --muted: 330 20% 20%;
+  --muted-foreground: 340 20% 65%;
 
-  --accent: 142 28% 38%;
+  --accent: 280 30% 60%;
   --accent-foreground: 0 0% 100%;
 
-  --destructive: 0 62% 30%;
-  --destructive-foreground: 36 78% 97%;
+  --destructive: 0 62% 40%;
+  --destructive-foreground: 340 60% 94%;
 }
 
 @layer base {
   * {
     @apply border-border;
+    /* Smooth touch scrolling on iOS */
+    -webkit-overflow-scrolling: touch;
   }
   body {
     @apply font-sans antialiased bg-background text-foreground;
+    /* Prevent horizontal overflow on mobile */
+    overflow-x: hidden;
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-serif font-normal;
+  }
+  /* Better tap targets on mobile */
+  button, a {
+    @apply touch-manipulation;
+  }
+  /* Smooth text sizing on mobile */
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+}
+
+@layer utilities {
+  /* Hide scrollbar cross-browser */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Thin styled scrollbar for modals/panels */
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 9999px;
+  }
+
+  /* RTL-aware logical margin/padding helpers (already covered by Tailwind's ms/me/ps/pe) */
+
+  /* Card hover lift — used on menu items */
+  .hover-elevate {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .hover-elevate:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px hsl(var(--primary) / 0.12);
   }
 }
