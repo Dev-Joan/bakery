@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import aboutImg from "@assets/generated_images/bakery/pastries.jpg";
-import { Clock, MapPin, Phone, ExternalLink } from "lucide-react";
+import { Clock, MapPin, Phone } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/context/language";
 
@@ -15,14 +15,6 @@ const staggerContainer = {
   visible: { transition: { staggerChildren: 0.12 } }
 };
 
-/* OpenStreetMap iframe centered on Hayes Valley, SF */
-const OSM_SRC =
-  "https://www.openstreetmap.org/export/embed.html" +
-  "?bbox=-122.434%2C37.770%2C-122.414%2C37.782" +
-  "&layer=mapnik" +
-  "&marker=37.7762%2C-122.424";
-const MAPS_LINK =
-  "https://www.openstreetmap.org/?mlat=37.7762&mlon=-122.424#map=16/37.7762/-122.424";
 
 export default function About() {
   const { t, lang } = useLanguage();
@@ -112,59 +104,6 @@ export default function About() {
         </div>
       </section>
 
-      {/* ── Map ─────────────────────────────────────────────────────── */}
-      <section className="py-16 md:py-24 bg-card border-y border-border/50">
-        <div className="container mx-auto px-4 md:px-6">
-          <motion.div
-            className="text-center max-w-2xl mx-auto mb-10"
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-          >
-            <h2 className="font-serif text-3xl md:text-4xl mb-4">{t('about_map_title')}</h2>
-            <p className="text-muted-foreground text-lg">{t('about_map_subtitle')}</p>
-          </motion.div>
-
-          <motion.div
-            className="rounded-3xl overflow-hidden border border-border/50 shadow-md w-full"
-            style={{ height: "min(420px, 60vw)" }}
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-            viewport={{ once: true, margin: "-60px" }}
-          >
-            <iframe
-              src={OSM_SRC}
-              title="Kanz Bakery location map"
-              width="100%"
-              height="100%"
-              style={{ border: 0 }}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-            />
-          </motion.div>
-
-          <motion.div
-            className="mt-6 flex justify-center"
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-          >
-            <a
-              href={MAPS_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-primary hover:text-primary/80 font-medium text-sm transition-colors"
-            >
-              <ExternalLink className="h-4 w-4" />
-              {t('about_open_maps')}
-            </a>
-          </motion.div>
-        </div>
-      </section>
 
       {/* ── Visit Us ─────────────────────────────────────────────────── */}
       <section className="bg-foreground text-background py-16 md:py-28 overflow-hidden">
