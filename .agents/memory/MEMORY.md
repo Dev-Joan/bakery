@@ -1,3 +1,4 @@
 - [Kanz Bakery stack](kanz-bakery-stack.md) — React+Vite frontend, Express API, Drizzle/Postgres, OpenAPI codegen; key file locations and patterns
 - [Per-item images](kanz-item-images.md) — 15 item images in attached_assets/bakery/items/, keyword lookup in category-images.ts via getItemImage()
 - [RTL implementation](kanz-rtl.md) — dir set on html element via useEffect; use logical CSS props (ms/me/ps/pe/start/end); flip x animations and gradients based on lang==='ar'
+- [Whop checkout](kanz-whop.md) — Whop integrated for one-time ecommerce payments; plan_type:"one_time" required (billing_period:0 errors); company biz_UU4IitrYPe6OBm, product prod_QmDdAjwyOUaGK

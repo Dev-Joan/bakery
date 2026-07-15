@@ -11,6 +11,8 @@ import Home from '@/pages/home';
 import Menu from '@/pages/menu';
 import ItemDetail from '@/pages/item-detail';
 import Cart from '@/pages/cart';
+import Checkout from '@/pages/checkout';
+import CheckoutSuccess from '@/pages/checkout-success';
 import Order from '@/pages/order';
 import OrderConfirmation from '@/pages/order-confirmation';
 import About from '@/pages/about';
@@ -29,6 +31,8 @@ function Router() {
           <Route path="/menu"                      component={Menu} />
           <Route path="/menu/:id"                  component={ItemDetail} />
           <Route path="/cart"                      component={Cart} />
+          <Route path="/checkout"                  component={Checkout} />
+          <Route path="/checkout/success"          component={CheckoutSuccess} />
           <Route path="/order"                     component={Order} />
           <Route path="/order/confirmation/:id"    component={OrderConfirmation} />
           <Route path="/about"                     component={About} />

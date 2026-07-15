@@ -163,7 +163,7 @@ export default function Cart() {
               </div>
 
               <Button asChild size="lg" className="w-full h-14 rounded-full text-lg shadow-md group">
-                <Link href="/order">
+                <Link href="/checkout">
                   {t('cart_checkout')}
                   <ArrowRight className={`ms-2 h-5 w-5 transition-transform ${lang === 'ar' ? 'rotate-180 group-hover:-translate-x-1' : 'group-hover:translate-x-1'}`} />
                 </Link>
