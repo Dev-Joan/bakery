@@ -1,19 +1,17 @@
 /**
- * Kanz Bakery — flat SVG logo mark.
- * Two-colour only: Chocolate Brown (#5C3A21) background + White wheat motif.
- * Zero gradients, zero opacity, zero drop-shadows — purely flat.
+ * Kanz Bakery — fine-line sourdough logo mark.
+ * Pure stroke art, zero fills, zero shades — like a fine pen sketch.
  */
 interface KanzLogoProps {
   size?: number;
   className?: string;
-  /** Switch to a light-bg variant (white rect + brown wheat) for dark surfaces */
+  /** Switch to a light-bg variant for dark surfaces */
   inverted?: boolean;
 }
 
 export function KanzLogo({ size = 36, className = "", inverted = false }: KanzLogoProps) {
-  const bg    = inverted ? "#FFFFFF" : "#5C3A21";
-  const ink   = inverted ? "#5C3A21" : "#FFFFFF";
-  const grain = inverted ? "#C68B59" : "#FFFFFF";   /* caramel accent on normal, white on inverted */
+  const bg  = inverted ? "#FFFFFF" : "#5C3A21";
+  const ink = inverted ? "#5C3A21" : "#FFFFFF";
 
   return (
     <svg
@@ -25,57 +23,36 @@ export function KanzLogo({ size = 36, className = "", inverted = false }: KanzLo
       aria-label="Kanz Bakery logo mark"
       className={className}
     >
-      {/* ── Background rounded square ─────────────────────────────── */}
-      <rect width="40" height="40" rx="10" fill={bg} />
+      {/* ── Background ───────────────────────────────────────── */}
+      <rect width="40" height="40" rx="9" fill={bg} />
 
-      {/* ── Wheat stalk ──────────────────────────────────────────── */}
-      {/* Central stem */}
-      <line x1="20" y1="33" x2="20" y2="9" stroke={ink} strokeWidth="2" strokeLinecap="round" />
-
-      {/* Apex grain */}
-      <ellipse cx="20" cy="9.5" rx="3" ry="4.5" fill={grain} />
-
-      {/* Left grains */}
-      <ellipse
-        cx="14.5" cy="16"
-        rx="4.5" ry="2"
-        transform="rotate(-38 14.5 16)"
-        fill={ink}
-      />
-      <ellipse
-        cx="13.5" cy="22"
-        rx="4.5" ry="2"
-        transform="rotate(-32 13.5 22)"
-        fill={ink}
-      />
-
-      {/* Right grains */}
-      <ellipse
-        cx="25.5" cy="16"
-        rx="4.5" ry="2"
-        transform="rotate(38 25.5 16)"
-        fill={ink}
-      />
-      <ellipse
-        cx="26.5" cy="22"
-        rx="4.5" ry="2"
-        transform="rotate(32 26.5 22)"
-        fill={ink}
-      />
-
-      {/* Short stem filaments connecting grains to stalk */}
-      <line x1="20" y1="16" x2="15.5" y2="14.5" stroke={ink} strokeWidth="1.2" strokeLinecap="round" />
-      <line x1="20" y1="22" x2="14.5" y2="20.5" stroke={ink} strokeWidth="1.2" strokeLinecap="round" />
-      <line x1="20" y1="16" x2="24.5" y2="14.5" stroke={ink} strokeWidth="1.2" strokeLinecap="round" />
-      <line x1="20" y1="22" x2="25.5" y2="20.5" stroke={ink} strokeWidth="1.2" strokeLinecap="round" />
-
-      {/* Small base arc — the bakery "loaf" base */}
+      {/* ── Sourdough loaf outline (fine-line only) ───────────── */}
+      {/* Dome + flat base — a round artisan loaf silhouette */}
       <path
-        d="M14 33 Q20 29 26 33"
+        d="M8,28.5 C8,17.5 12.5,8 20,8 C27.5,8 32,17.5 32,28.5 Q20,33 8,28.5 Z"
         stroke={ink}
-        strokeWidth="1.6"
+        strokeWidth="1.25"
         strokeLinecap="round"
-        fill="none"
+        strokeLinejoin="round"
+      />
+
+      {/* ── Leaf score mark ───────────────────────────────────── */}
+      {/* Classic sourdough scoring: a long oval leaf scored into the dome */}
+      <path
+        d="M14.5,21.5 Q20,13.5 25.5,21.5 Q20,27.5 14.5,21.5 Z"
+        stroke={ink}
+        strokeWidth="1"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+
+      {/* Stem — the little ear at the top of the score */}
+      <line
+        x1="20" y1="13.5"
+        x2="20" y2="10.5"
+        stroke={ink}
+        strokeWidth="1"
+        strokeLinecap="round"
       />
     </svg>
   );

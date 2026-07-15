@@ -29,23 +29,26 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto px-4 md:px-6 flex h-16 md:h-18 items-center justify-between gap-4">
+      <div className="container mx-auto px-4 md:px-6 flex h-16 items-center justify-between gap-3">
 
         {/* Brand */}
         <Link href="/" className="flex items-center gap-2.5 shrink-0" aria-label="Kanz Bakery home">
-          <KanzLogo size={34} />
-          <span className="font-serif text-xl text-foreground font-semibold tracking-tight leading-none">
+          <KanzLogo size={32} />
+          <span
+            className="text-[1.25rem] text-foreground font-light tracking-widest leading-none"
+            style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", letterSpacing: "0.12em" }}
+          >
             Kanz Bakery
           </span>
         </Link>
 
-        {/* Desktop nav */}
-        <nav className="hidden lg:flex items-center gap-6 xl:gap-8 flex-1 justify-center">
+        {/* Desktop nav — visible from md+ */}
+        <nav className="hidden md:flex items-center gap-4 lg:gap-6 flex-1 justify-center">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className={`text-sm font-medium transition-colors hover:text-primary whitespace-nowrap ${
+              className={`text-[0.8rem] lg:text-sm font-medium transition-colors hover:text-primary whitespace-nowrap ${
                 location === link.href ? "text-primary" : "text-muted-foreground"
               }`}
             >
@@ -54,15 +57,14 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2 md:gap-3">
+        <div className="flex items-center gap-1.5 md:gap-2">
           {/* Language switcher — desktop */}
-          <div className="hidden md:flex items-center gap-1 bg-muted rounded-full p-1 border border-border/50">
-            <Globe className="h-4 w-4 text-muted-foreground ms-1.5 shrink-0" />
+          <div className="hidden md:flex items-center gap-0.5 bg-muted rounded-full p-0.5 border border-border/50">
             {(["en", "fr", "ar"] as const).map((code) => (
               <button
                 key={code}
                 onClick={() => setLang(code)}
-                className={`px-2 py-1 text-xs font-medium rounded-full transition-colors ${
+                className={`px-2 py-1 text-[0.7rem] font-medium rounded-full transition-colors ${
                   lang === code
                     ? "bg-primary text-primary-foreground"
                     : "text-muted-foreground hover:text-foreground"
@@ -75,29 +77,29 @@ export function Navbar() {
 
           {/* Cart */}
           <Link href="/cart" className="relative p-2" aria-label={t("nav_cart")}>
-            <ShoppingBag className="h-6 w-6 text-foreground hover:text-primary transition-colors" />
+            <ShoppingBag className="h-5 w-5 text-foreground hover:text-primary transition-colors" />
             {totalItems > 0 && (
-              <span className="absolute top-0 end-0 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-primary-foreground">
+              <span className="absolute top-0 end-0 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[9px] font-bold text-primary-foreground">
                 {totalItems}
               </span>
             )}
           </Link>
 
-          {/* Hamburger */}
+          {/* Hamburger — only on small screens */}
           <button
-            className="lg:hidden p-2 text-foreground rounded-lg hover:bg-muted transition-colors"
+            className="md:hidden p-2 text-foreground rounded-lg hover:bg-muted transition-colors"
             onClick={() => setIsOpen(p => !p)}
             aria-label="Toggle menu"
             aria-expanded={isOpen}
           >
-            {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
       </div>
 
-      {/* Mobile drawer */}
+      {/* Mobile drawer — only on small screens */}
       {isOpen && (
-        <div className="lg:hidden border-b bg-background/98 backdrop-blur">
+        <div className="md:hidden border-b bg-background/98 backdrop-blur">
           <div className="container mx-auto px-4 py-5 flex flex-col gap-1">
 
             {/* Lang row */}
