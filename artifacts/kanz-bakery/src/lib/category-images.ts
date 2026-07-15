@@ -60,7 +60,7 @@ import spinachQuicheImg  from "@assets/generated_images/bakery/items/spinach-qui
 /* ─── Per-item images — seasonal / Middle Eastern ──────────────────────── */
 import kunafaImg         from "@assets/generated_images/bakery/items/kunafa.jpg";
 import luqaimatImg       from "@assets/generated_images/bakery/items/luqaimat.jpg";
-import maamoulImg        from "@assets/generated_images/bakery/items/maamoul.webp";
+import maamoulImg        from "@assets/generated_images/bakery/items/maamoul.jpg";
 import bassousaImg       from "@assets/generated_images/bakery/items/basbousa.jpg";
 import roseChouxImg      from "@assets/generated_images/bakery/items/rose-choux.jpg";
 
