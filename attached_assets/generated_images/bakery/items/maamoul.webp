@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5H7HNRJ8');</script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="UTF-8" />
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="pingback" href="https://feastrecipe.com/xmlrpc.php" />
+    <style>
+        #wpadminbar #wp-admin-bar-p404_free_top_button .ab-icon:before {
+            content: "\f103";
+            color: red;
+            top: 2px;
+        }
+    </style>
+  <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v24.3 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Feast Recipe – Delicious &amp; Easy Recipes for Every Occasion</title>
+	<meta name="description" content="Discover mouthwatering recipes at Feast Recipe! From quick meals to gourmet dishes, find easy-to-follow recipes for every craving. Cook, feast, and enjoy!" />
+	<link rel="canonical" href="https://feastrecipe.com/" />
+	<link rel="next" href="https://feastrecipe.com/page/2/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Feast Recipe – Where Every Meal Becomes a Feast" />
+	<meta property="og:description" content="Looking for delicious and easy recipes? Feast Recipe brings you tasty dishes for every occasion. Cook, feast, and enjoy every bite!" />
+	<meta property="og:url" content="https://feastrecipe.com/" />
+	<meta property="og:site_name" content="feastrecipe.com" />
+	<meta property="og:image" content="https://feastrecipe.com/wp-content/uploads/2025/01/Dark-Green-Cute-and-Playful-Kitchen-Restaurant-Logo.png" />
+	<meta property="og:image:width" content="500" />
+	<meta property="og:image:height" content="500" />
+	<meta property="og:image:type" content="image/png" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://feastrecipe.com/","url":"https://feastrecipe.com/","name":"Feast Recipe – Delicious & Easy Recipes for Every Occasion","isPartOf":{"@id":"https://feastrecipe.com/#website"},"about":{"@id":"https://feastrecipe.com/#/schema/person/18b58a1b9acdb31337208f0eae9a0062"},"description":"Discover mouthwatering recipes at Feast Recipe! From quick meals to gourmet dishes, find easy-to-follow recipes for every craving. Cook, feast, and enjoy!","breadcrumb":{"@id":"https://feastrecipe.com/#breadcrumb"},"inLanguage":"en-US"},{"@type":"BreadcrumbList","@id":"https://feastrecipe.com/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://feastrecipe.com/#website","url":"https://feastrecipe.com/","name":"Feast Recipe","description":"","publisher":{"@id":"https://feastrecipe.com/#/schema/person/18b58a1b9acdb31337208f0eae9a0062"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://feastrecipe.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":["Person","Organization"],"@id":"https://feastrecipe.com/#/schema/person/18b58a1b9acdb31337208f0eae9a0062","name":"Maria","image":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://feastrecipe.com/#/schema/person/image/","url":"https://feastrecipe.com/wp-content/uploads/2025/01/Maria-AI-chef.png","contentUrl":"https://feastrecipe.com/wp-content/uploads/2025/01/Maria-AI-chef.png","width":1640,"height":924,"caption":"Maria"},"logo":{"@id":"https://feastrecipe.com/#/schema/person/image/"},"sameAs":["http://feastrecipe.com"]}]}</script>
+	<meta name="google-site-verification" content="GTM-5H7HNRJ8" />
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel='dns-prefetch' href='//maxcdn.bootstrapcdn.com' />
+<link rel="alternate" type="application/rss+xml" title="feastrecipe.com &raquo; Feed" href="https://feastrecipe.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="feastrecipe.com &raquo; Comments Feed" href="https://feastrecipe.com/comments/feed/" />
+		<!-- This site uses the Google Analytics by MonsterInsights plugin v10.2.2 - Using Analytics tracking - https://www.monsterinsights.com/ -->
+		<!-- Note: MonsterInsights is not currently configured on this site. The site owner needs to authenticate with Google Analytics in the MonsterInsights settings panel. -->
+					<!-- No tracking code set -->
+				<!-- / Google Analytics by MonsterInsights -->
+		<script>
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/feastrecipe.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.7.5"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83d\udc26\u200d\u2b1b","\ud83d\udc26\u200b\u2b1b")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+</script>
+
+<link rel='stylesheet' id='sbr_styles-css' href='https://feastrecipe.com/wp-content/plugins/reviews-feed/assets/css/sbr-styles.css?ver=1.2.0' media='all' />
+<link rel='stylesheet' id='sbi_styles-css' href='https://feastrecipe.com/wp-content/plugins/instagram-feed/css/sbi-styles.min.css?ver=6.10.0' media='all' />
+<style id='wp-emoji-styles-inline-css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://feastrecipe.com/wp-includes/css/dist/block-library/style.min.css?ver=6.7.5' media='all' />
+<style id='classic-theme-styles-inline-css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='contact-form-7-css' href='https://feastrecipe.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.4' media='all' />
+<link rel='stylesheet' id='responsive-lightbox-swipebox-css' href='https://feastrecipe.com/wp-content/plugins/responsive-lightbox/assets/swipebox/swipebox.min.css?ver=1.5.2' media='all' />
+<link rel='stylesheet' id='cff-css' href='https://feastrecipe.com/wp-content/plugins/custom-facebook-feed/assets/css/cff-style.min.css?ver=4.3.4' media='all' />
+<link crossorigin="anonymous" rel='stylesheet' id='sb-font-awesome-css' href='https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=6.7.5' media='all' />
+<link rel='stylesheet' id='bootstrap-css' href='https://feastrecipe.com/wp-content/themes/cookandmeal/css/bootstrap.css?ver=6.7.5' media='all' />
+<link rel='stylesheet' id='owl-carousel-css' href='https://feastrecipe.com/wp-content/themes/cookandmeal/js/owl-carousel/owl.carousel.css?ver=6.7.5' media='all' />
+<link rel='stylesheet' id='cookandmeal-stylesheet-css' href='https://feastrecipe.com/wp-content/themes/cookandmeal/style.css?ver=1.0.2' media='all' />
+<link rel='stylesheet' id='cookandmeal-responsive-css' href='https://feastrecipe.com/wp-content/themes/cookandmeal/responsive.css?ver=all' media='all' />
+<link rel='stylesheet' id='cookandmeal-animations-css' href='https://feastrecipe.com/wp-content/themes/cookandmeal/css/animations.css?ver=6.7.5' media='all' />
+<link rel='stylesheet' id='font-awesome-css' href='https://feastrecipe.com/wp-content/themes/cookandmeal/css/font-awesome.css?ver=6.7.5' media='all' />
+<link rel='stylesheet' id='cookandmeal-select2-css' href='https://feastrecipe.com/wp-content/themes/cookandmeal/js/select2/select2.css?ver=6.7.5' media='all' />
+<link rel='stylesheet' id='swiper-css' href='https://feastrecipe.com/wp-content/themes/cookandmeal/css/idangerous.swiper.css?ver=6.7.5' media='all' />
+<link rel='stylesheet' id='aos-css' href='https://feastrecipe.com/wp-content/themes/cookandmeal/js/aos/aos.css?ver=6.7.5' media='all' />
+<link rel='stylesheet' id='dashicons-css' href='https://feastrecipe.com/wp-includes/css/dashicons.min.css?ver=6.7.5' media='all' />
+<link rel='stylesheet' id='thickbox-css' href='https://feastrecipe.com/wp-includes/js/thickbox/thickbox.css?ver=6.7.5' media='all' />
+<link rel='stylesheet' id='cookandmeal-mega-menu-css' href='https://feastrecipe.com/wp-content/themes/cookandmeal/inc/modules/mega-menu/css/mega-menu.css?ver=6.7.5' media='all' />
+<link rel='stylesheet' id='cookandmeal-mega-menu-responsive-css' href='https://feastrecipe.com/wp-content/themes/cookandmeal/inc/modules/mega-menu/css/mega-menu-responsive.css?ver=6.7.5' media='all' />
+<link rel='stylesheet' id='wp-pagenavi-css' href='https://feastrecipe.com/wp-content/plugins/wp-pagenavi/pagenavi-css.css?ver=2.70' media='all' />
+<link rel='stylesheet' id='style-cache-cookandmeal-css' href='https://feastrecipe.com/wp-content/uploads/style-cache-cookandmeal.css?ver=1743783496.3078' media='all' />
+<script src="https://feastrecipe.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script src="https://feastrecipe.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script src="https://feastrecipe.com/wp-content/plugins/responsive-lightbox/assets/swipebox/jquery.swipebox.min.js?ver=1.5.2" id="responsive-lightbox-swipebox-js"></script>
+<script src="https://feastrecipe.com/wp-includes/js/underscore.min.js?ver=1.13.7" id="underscore-js"></script>
+<script src="https://feastrecipe.com/wp-content/plugins/responsive-lightbox/assets/infinitescroll/infinite-scroll.pkgd.min.js?ver=4.0.1" id="responsive-lightbox-infinite-scroll-js"></script>
+<script id="responsive-lightbox-js-before">
+var rlArgs = {"script":"swipebox","selector":"lightbox","customEvents":"","activeGalleries":true,"animation":true,"hideCloseButtonOnMobile":false,"removeBarsOnMobile":false,"hideBars":true,"hideBarsDelay":5000,"videoMaxWidth":1080,"useSVG":true,"loopAtEnd":false,"woocommerce_gallery":false,"ajaxurl":"https:\/\/feastrecipe.com\/wp-admin\/admin-ajax.php","nonce":"7930167fbf","preview":false,"postId":7419,"scriptExtension":false};
+</script>
+<script src="https://feastrecipe.com/wp-content/plugins/responsive-lightbox/js/front.js?ver=2.5.4" id="responsive-lightbox-js"></script>
+
+<!-- Google tag (gtag.js) snippet added by Site Kit -->
+
+<!-- Google Analytics snippet added by Site Kit -->
+<script src="https://www.googletagmanager.com/gtag/js?id=GT-T5JNJ76H" id="google_gtagjs-js" async></script>
+<script id="google_gtagjs-js-after">
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["feastrecipe.com"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "GT-T5JNJ76H");
+ window._googlesitekit = window._googlesitekit || {}; window._googlesitekit.throttledEvents = []; window._googlesitekit.gtagEvent = (name, data) => { var key = JSON.stringify( { name, data } ); if ( !! window._googlesitekit.throttledEvents[ key ] ) { return; } window._googlesitekit.throttledEvents[ key ] = true; setTimeout( () => { delete window._googlesitekit.throttledEvents[ key ]; }, 5 ); gtag( "event", name, { ...data, event_source: "site-kit" } ); }
+</script>
+
+<!-- End Google tag (gtag.js) snippet added by Site Kit -->
+<script src="https://feastrecipe.com/wp-content/uploads/js-cache-cookandmeal.js?ver=1743783496.3086" id="js-cache-cookandmeal-js"></script>
+<link rel="https://api.w.org/" href="https://feastrecipe.com/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://feastrecipe.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.7.5" />
+<meta name="generator" content="Site Kit by Google 1.148.0" /><meta name="google-adsense-account" content="ca-pub-6092263392745738">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6092263392745738"
+     crossorigin="anonymous"></script>
+
+<!-- Google AdSense meta tags added by Site Kit -->
+<meta name="google-adsense-platform-account" content="ca-host-pub-2644536267352236">
+<meta name="google-adsense-platform-domain" content="sitekit.withgoogle.com">
+<!-- End Google AdSense meta tags added by Site Kit -->
+<!-- There is no amphtml version available for this URL. --><link rel="icon" href="https://feastrecipe.com/wp-content/uploads/2025/01/cropped-feast-recipe-logo-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://feastrecipe.com/wp-content/uploads/2025/01/cropped-feast-recipe-logo-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://feastrecipe.com/wp-content/uploads/2025/01/cropped-feast-recipe-logo-180x180.png" />
+<meta name="msapplication-TileImage" content="https://feastrecipe.com/wp-content/uploads/2025/01/cropped-feast-recipe-logo-270x270.png" />
+		<style id="wp-custom-css">
+			
+/* Fullwidth slider block */
+.content-block .html-block-container:nth-child(1) {
+    width: 100% !important;
+}
+
+		</style>
+		<style id="kirki-inline-styles">body{font-family:Lato;font-size:16px;font-weight:400;color:#1b3c3d;}/* vietnamese */
+@font-face {
+  font-family: 'Aleo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/aleo/c4m61nF8G8_s6gHhIOX0IYBo_KKQHVP1Fo8aCA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Aleo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/aleo/c4m61nF8G8_s6gHhIOX0IYBo_KKQHVP0Fo8aCA.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Aleo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/aleo/c4m61nF8G8_s6gHhIOX0IYBo_KKQHVP6Fo8.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/lato/S6uyw4BMUTPHjxAwXjeu.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/lato/S6uyw4BMUTPHjx4wXg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}/* vietnamese */
+@font-face {
+  font-family: 'Aleo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/aleo/c4m61nF8G8_s6gHhIOX0IYBo_KKQHVP1Fo8aCA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Aleo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/aleo/c4m61nF8G8_s6gHhIOX0IYBo_KKQHVP0Fo8aCA.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Aleo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/aleo/c4m61nF8G8_s6gHhIOX0IYBo_KKQHVP6Fo8.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/lato/S6uyw4BMUTPHjxAwXjeu.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/lato/S6uyw4BMUTPHjx4wXg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}/* vietnamese */
+@font-face {
+  font-family: 'Aleo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/aleo/c4m61nF8G8_s6gHhIOX0IYBo_KKQHVP1Fo8aCA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Aleo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/aleo/c4m61nF8G8_s6gHhIOX0IYBo_KKQHVP0Fo8aCA.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Aleo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/aleo/c4m61nF8G8_s6gHhIOX0IYBo_KKQHVP6Fo8.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/lato/S6uyw4BMUTPHjxAwXjeu.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/home/u433501722/domains/feastrecipe.com/public_html/wp-content/fonts/lato/S6uyw4BMUTPHjx4wXg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}</style></head>
+
+<body class="home blog blog-post-transparent-header-disable blog-slider-disable blog-enable-dropcaps blog-enable-images-animations blog-enable-sticky-sidebar blog-enable-sticky-header blog-style-corners-rounded blog-home-block-title-center blog-home-block-title-style-doodle blog-home-block-subtitle-style-regular blog-post-details-align-left"><!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5H7HNRJ8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <div class="header-topline-wrapper">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="header-topline">
+              <div class="header-topline-content">
+                              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+
+    
+
+<header class="main-header clearfix header-layout-menu-above-header-border sticky-header mainmenu-light">
+<div class="blog-post-reading-progress"></div>
+<div class="container">
+
+  
+        <div class="mainmenu mainmenu-light mainmenu-center mainmenu-none mainmenu-boldfont mainmenu-downarrow clearfix" role="navigation">
+
+        <div id="navbar" class="navbar navbar-default clearfix mgt-mega-menu">
+
+          <div class="navbar-inner">
+              <div class="container">
+
+                  <div class="navbar-toggle btn" data-toggle="collapse" data-target=".collapse">
+                    Menu                  </div>
+
+                  <div class="navbar-center-wrapper">
+                  <div class="navbar-collapse collapse"><ul id="menu-main-menu-1" class="nav"><li id="mgt-menu-item-1576" class="menu-item menu-item-type-taxonomy menu-item-object-category"><a href="https://feastrecipe.com/category/breakfast/">Breakfast</a></li><li id="mgt-menu-item-1577" class="menu-item menu-item-type-taxonomy menu-item-object-category"><a href="https://feastrecipe.com/category/lunch/">Lunch</a></li><li id="mgt-menu-item-1600" class="menu-item menu-item-type-taxonomy menu-item-object-category"><a href="https://feastrecipe.com/category/dinner/">Dinner</a></li><li id="mgt-menu-item-3796" class="menu-item menu-item-type-taxonomy menu-item-object-category"><a href="https://feastrecipe.com/category/desserts/">Desserts</a></li><li id="mgt-menu-item-1054" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://feastrecipe.com/about-us/">About Us</a></li><li id="mgt-menu-item-1025" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://feastrecipe.com/contact-us/">Contact</a></li></ul></div>                  </div>
+
+              </div>
+          </div>
+
+        </div>
+
+    </div>
+    
+    
+    
+  <div class="row">
+    <div class="col-md-12">
+
+      <div class="header-left">
+        <div class="social-icons-wrapper no-description"><a href="https://www.facebook.com/profile.php?id=61571793521879" target="_blank" class="a-facebook no-description"><i class="fa fa-facebook"></i></a><a href="http://www.pinterest.com/feastrecipe" target="_blank" class="a-pinterest no-description"><i class="fa fa-pinterest"></i></a><a href="https://instagram.com/feast.recipe" target="_blank" class="a-instagram no-description"><i class="fa fa-instagram"></i></a><a href="https://www.youtube.com/@Feast.Recipe" target="_blank" class="a-youtube no-description"><i class="fa fa-youtube"></i></a><a href="https://x.com/feastrecipe" target="_blank" class="a-twitter no-description"><i class="fa fa-twitter"></i></a></div>      </div>
+
+      <div class="header-center">
+            <div class="mainmenu-mobile-toggle"><i class="fa fa-bars" aria-hidden="true"></i></div>
+                <div class="logo">
+        <a class="logo-link" href="https://feastrecipe.com/"><img src="https://feastrecipe.com/wp-content/uploads/2025/01/Dark-Green-Cute-and-Playful-Kitchen-Restaurant-Logo-1-e1736105986161.png" alt="feastrecipe.com" class="regular-logo"><img src="https://feastrecipe-com.preview-domain.com/wp-content/uploads/2025/01/Dark-Green-Cute-and-Playful-Kitchen-Restaurant-Logo-1.png" alt="feastrecipe.com" class="light-logo"></a>
+                </div>
+        
+          </div>
+
+      <div class="header-right">
+                <div class="search-toggle-wrapper closed-search search-enable">
+          <a class="search-toggle-btn" aria-label="Search toggle"><i class="fa fa-search" aria-hidden="true"></i></a>
+          <div class="header-center-search-form">
+            <form method="get" role="search" class="searchform" action="https://feastrecipe.com/">
+    <input type="search" aria-label="Search" class="field" name="s" value="" placeholder="Type keyword(s) here&hellip;" /><input type="submit" class="submit btn" value="Search" />
+</form>
+          </div>
+        </div>
+        
+              </div>
+
+    </div>
+  </div>
+
+</div>
+</header>
+
+<div class="content-block clearfix">
+	    <div class="cookandmeal-carousel-block-wrapper cookandmeal-block">
+      <div class="container container-title"><div class="row"><div class="cookandmeal-block-title"><h3>Most Recent Recipes</h3></div></div></div>      <div class="container container-content">
+        <div class="row">
+          <div class="cookandmeal-carousel-block cookandmeal-carousel-block-275748 cookandmeal-block">
+            <div class="cookandmeal-carousel-block-inside">
+              <div class="owl-carousel">
+              <div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/chicken-sandwich-recipe-crispy-juicy/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/11/a-close-up-food-photograph-of-a-gourmet-_i2D6uYDgTMWhz2qW8P5N9Q_c40ZGbWESTKYgyXrTsFbnw-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/lunch/" data-style="background-color: #828729;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Lunch</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/chicken-sandwich-recipe-crispy-juicy/">The Ultimate Chicken Sandwich Recipe: Easy and Delicious</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-11-03T12:39:43+00:00">November 3, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>20 minutes Cook</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/tiramisu-recipe-classic-italian-dessert/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/11/a-close-up-photograph-of-an-elegant-slic_IXDj-GnYTxC-x2Tx3tpSLg_KVnu41b7SMylqs21Zu7Fkw-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/desserts/" data-style="background-color: #6e7223;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Desserts</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/tiramisu-recipe-classic-italian-dessert/">Classic Tiramisu Recipe: How to Make the Perfect Italian Dessert</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-11-03T12:34:49+00:00">November 3, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>6 Mins read</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/garlic-pasta-creamy-delicious/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/11/a-close-up-photograph-of-creamy-garlic-p_4X7jgh_rS7WUsoesVgjaow_wORaBqdQSvqKhZ50ge8YeA-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/lunch/" data-style="background-color: #828729;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Lunch</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/garlic-pasta-creamy-delicious/">Creamy Garlic Pasta Recipe: Easy &amp; Delicious Dinner Ideas</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-11-03T12:28:05+00:00">November 3, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>15 minutes Cook</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/easy-pumpkin-caramel-monkey-bread-30-minutes/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/10/a-close-up-photograph-taken-at-a-45-degr_F1_6x1tzSWmpwiFAY9ci2A_vpC07gKUQfCYx-Z13Ku5JQ-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/breakfast/" data-style="background-color: #48701e;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Breakfast</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/easy-pumpkin-caramel-monkey-bread-30-minutes/">Easy Pumpkin Caramel Monkey Bread (30 Minutes)</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-21T10:09:45+00:00">October 21, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>20–30 minutes Cook</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/easy-saucy-gochujang-noodles/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/10/a-close-up-food-photograph-taken-at-a-45_w6q3JE3nT-m3x_cD9wuWew_wBDFJMV-S36PbJG9NAxGPw-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/lunch/" data-style="background-color: #828729;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Lunch</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/easy-saucy-gochujang-noodles/">Easy Saucy Gochujang Noodles with Chicken—Dinner in 20 min</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-21T10:08:49+00:00">October 21, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>10 minutes Cook</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/sweet-potato-soup/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/10/a-close-up-photograph-taken-at-a-45-degr_5MLlQXDjS2eUUMo3FH_6Qg_3Bm4rojaTC-SY6o0SGBsvg-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/dinner/" data-style="background-color: #6d841a;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Dinner</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/sweet-potato-soup/">How to Make Sweet Potato Soup with Roasted Cauliflower Crumbles at Home</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-21T10:07:43+00:00">October 21, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>50 minutes Cook</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/pasta-chips-crispy-homemade-snack/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/09/a-close-up-food-photograph-shot-at-a-45-_E_yz42FcQJmBsWpPw4FjoA_R8YEjS60SXKF5nSU2eiNrQ-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/dinner/" data-style="background-color: #6d841a;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Dinner</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/pasta-chips-crispy-homemade-snack/">Pasta Chips: The Ultimate Crispy Snack Recipe</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-16T14:59:00+00:00">October 16, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>20 minutes Cook</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/easy-pumpkin-rigatoni/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/10/a-close-up-food-photograph-taken-at-a-45_90fboU_YReWHlXLV7sKvYw_cC8-V5_jRS2eQFWqqmdDWA-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/lunch/" data-style="background-color: #828729;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Lunch</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/easy-pumpkin-rigatoni/">Easy Pumpkin Rigatoni with Rosemary Walnut Crispies for Autumn Nights</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-16T14:57:49+00:00">October 16, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>30 minutes Cook</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/italian-salad/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/09/a-45-degree-close-up-photograph-of-a-vib_6JeFx9tOR56m0_3oyaB1Hg_ZF4qUfJnT5GoZpCJGjLlRg-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/dinner/" data-style="background-color: #6d841a;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Dinner</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/italian-salad/">How to Make the Perfect Italian Salad at Home</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-14T11:42:19+00:00">October 14, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>12 Mins read</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/chicken-teriyaki-burgers/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/09/a-close-up-food-photograph-of-a-gourmet-_M90R8VPzT-GJQHCQitq2xQ_ahv88P6tSRmzS0y9K6kwtA-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/lunch/" data-style="background-color: #828729;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Lunch</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/chicken-teriyaki-burgers/">How to Make Juicy Chicken Teriyaki Burgers with Sesame Slaw</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-14T11:41:23+00:00">October 14, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>15 minutes Cook</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/chicken-wontons-spicy-chili-sauce/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/09/a-close-up-food-photograph-taken-at-a-45_agu5oF81QgKDhSsXMI9C8g_yZM0GTyYQa6fjyJKZi3qxA-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/lunch/" data-style="background-color: #828729;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Lunch</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/chicken-wontons-spicy-chili-sauce/">Chicken Wontons in Spicy Chili Sauce: Easy Homemade Recipe</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-14T11:39:52+00:00">October 14, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>10 minutes Cook</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/tater-tot-casserole-crispy-cheesy-homemade/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/09/a-photograph-showcasing-a-close-up-45-de_i-pUu6IwQjSrh7fUB1xCkg_H7MnAnbwQFihDwAF7s1Y2Q-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/dinner/" data-style="background-color: #6d841a;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Dinner</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/tater-tot-casserole-crispy-cheesy-homemade/">How to Make the Best Tater Tot Casserole at Home</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-14T11:38:40+00:00">October 14, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>45 minutes Cook</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/thai-shrimp-curry/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/10/a-photograph-of-a-shallow-earthenware-bo_PRXytxApSreoIPmm1h51TA_1ByHUuymRB6GsmbJynLX9g-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/lunch/" data-style="background-color: #828729;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Lunch</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/thai-shrimp-curry/">How to Make Thai Shrimp Curry with Yummy Shallot Crispies at Home</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-09T12:51:41+00:00">October 9, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>25 minutes Cook</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/chili-garlic-pappardelle-smashed-broccoli-soft-eggs/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/10/a-photograph-of-a-close-up-view-of-chili_sh_qEJeIRaa-twPpQx8J_A_wjGM5WXeTmiWRSbeSNT70g-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/dinner/" data-style="background-color: #6d841a;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Dinner</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/chili-garlic-pappardelle-smashed-broccoli-soft-eggs/">Easy Chili Garlic Pappardelle with Smashed Broccoli and Soft Eggs</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-09T12:51:36+00:00">October 9, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>15–20 minutes Cook</div>
+</div></div>
+<div class="cookandmeal-grid-post cookandmeal-grid-short-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/angs-creamy-tortellini-soup/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/10/a-photograph-of-a-creamy-tortellini-soup_5VOLHjGDTWCuupvCMoy1Og_5HQRG4fZR5CBnHlcA6cyxA-555x360.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/dinner/" data-style="background-color: #6d841a;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Dinner</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/angs-creamy-tortellini-soup/">Ang’s Creamy Tortellini Soup: The Ultimate Comfort Food Recipe</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-09T12:51:31+00:00">October 9, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>15–20 minutes Cook</div>
+</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="cookandmeal-postsgrid2-block-wrapper cookandmeal-postsgrid2-block-wrapper-732202 cookandmeal-block"><div class="container container-title"><div class="row"><div class="cookandmeal-block-title"><h3>Top 4 Recipes of the Week</h3><h4>This Week’s Most Delicious Recipes</h4></div></div></div><div class="container container-content"><div class="row"><div class="col-md-6"><div class="cookandmeal-overlay-post cookandmeal-post cookandmeal-post-invert format-standard" data-aos="fade-up"><div class="cookandmeal-post-wrapper-inner"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/09/a-photograph-of-a-vibrant-45-degree-clos_uHaGUq_qSQO0yejceS2Tzw_cTdSeR_vSwaiIxgvJcz6cw-1120x694.jpeg);"></div>
+<div class="cookandmeal-post-details">
+
+<div class="cookandmeal-post-details-inner">
+<div class="post-categories"><a href="https://feastrecipe.com/category/lunch/" data-style="background-color: #828729;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Lunch</span></a></div><h3 class="post-title entry-title"><a href="https://feastrecipe.com/spicy-tuna-poke-bowls-recipe-fresh-toppings/">Easy Spicy Tuna Poke Bowls: How to Make This Hawaiian Classic at Home</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-09-30T21:28:23+00:00">September 30, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>10 minutes Cook</div>
+</div>
+
+</div>
+
+
+</div>
+</div>
+</div><div class="col-md-6"><div class="cookandmeal-overlay-post cookandmeal-post cookandmeal-post-invert format-standard" data-aos="fade-up"><div class="cookandmeal-post-wrapper-inner"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/09/a-photograph-of-a-stack-of-chewy-brown-b_tbHLX_0vTu-Eh6AoKeo2Qg_tIrmrSa8QDi_5PUvhMVuOg-1120x694.jpeg);"></div>
+<div class="cookandmeal-post-details">
+
+<div class="cookandmeal-post-details-inner">
+<div class="post-categories"><a href="https://feastrecipe.com/category/breakfast/" data-style="background-color: #48701e;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Breakfast</span></a></div><h3 class="post-title entry-title"><a href="https://feastrecipe.com/chewy-brown-butter-banana-cookies/">Chewy Brown Butter Banana Cookies: The Ultimate Homemade Treat</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-09-30T21:25:26+00:00">September 30, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>12–14 minutes Cook</div>
+</div>
+
+</div>
+
+
+</div>
+</div>
+</div><div class="col-md-6"><div class="cookandmeal-overlay-post cookandmeal-post cookandmeal-post-invert format-standard" data-aos="fade-up"><div class="cookandmeal-post-wrapper-inner"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/09/a-photograph-showcasing-a-rustic-woven-b_IZ2BPftTS1Ckz9gnWkk4uA_Td5k0NBjRy23O6vLDO_eSg-1120x694.jpeg);"></div>
+<div class="cookandmeal-post-details">
+
+<div class="cookandmeal-post-details-inner">
+<div class="post-categories"><a href="https://feastrecipe.com/category/lunch/" data-style="background-color: #828729;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Lunch</span></a></div><h3 class="post-title entry-title"><a href="https://feastrecipe.com/spicy-old-bay-skinny-fries-crispy-recipe/">How to Make Spicy Old Bay® Skinny Fries: Easy &amp; Delicious</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-09-30T21:24:20+00:00">September 30, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>25 minutes Cook</div>
+</div>
+
+</div>
+
+
+</div>
+</div>
+</div><div class="col-md-6"><div class="cookandmeal-overlay-post cookandmeal-post cookandmeal-post-invert format-standard" data-aos="fade-up"><div class="cookandmeal-post-wrapper-inner"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/09/a-photograph-of-perfectly-grilled-buffal__8-UoRc4RumWFj0B8ZvgaQ_Jui6d1_8QfaG3b4m9nqxzQ-1120x694.jpeg);"></div>
+<div class="cookandmeal-post-details">
+
+<div class="cookandmeal-post-details-inner">
+<div class="post-categories"><a href="https://feastrecipe.com/category/dinner/" data-style="background-color: #6d841a;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Dinner</span></a></div><h3 class="post-title entry-title"><a href="https://feastrecipe.com/grilled-buffalo-salmon-recipe/">Grilled Buffalo Salmon: A Flavor-Packed Recipe You Need to Try</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-09-19T18:11:03+00:00">September 19, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>10 minutes Cook</div>
+</div>
+
+</div>
+
+
+</div>
+</div>
+</div></div></div></div><div class="cookandmeal-postsgrid8-block-wrapper cookandmeal-postsgrid8-block-wrapper-811533 cookandmeal-block"><div class="container container-title"><div class="row"><div class="cookandmeal-block-title"><h3>Latest Breakfast Recipes</h3><h4>Fresh and Tasty Breakfast Ideas</h4></div></div></div><div class="container container-content"><div class="row"><div class="col-md-6"><div class="cookandmeal-grid-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/easy-pumpkin-caramel-monkey-bread-30-minutes/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/10/a-close-up-photograph-taken-at-a-45-degr_F1_6x1tzSWmpwiFAY9ci2A_vpC07gKUQfCYx-Z13Ku5JQ-1120x694.jpeg);"></div></a></div>
+<div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/breakfast/" data-style="background-color: #48701e;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Breakfast</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/easy-pumpkin-caramel-monkey-bread-30-minutes/">Easy Pumpkin Caramel Monkey Bread (30 Minutes)</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-21T10:09:45+00:00">October 21, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>20–30 minutes Cook</div>
+</div><div class="post-excerpt">Easy Pumpkin Caramel Monkey Bread (30 Minutes) captures not only the irresistible joy of shared, pull-apart bites glazed in warm caramel, but&#8230;
+</div>
+</div>
+</div><div class="col-md-6"><div class="cookandmeal-grid-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/chocolate-cherry-smoothie/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/10/a-photograph-of-a-thick-creamy-chocolate_dEkuXb45Tz2gCy1V3i8OdQ_rMDE030aRQ2RVN6e2AJV1A-1120x694.jpeg);"></div></a></div>
+<div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/breakfast/" data-style="background-color: #48701e;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Breakfast</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/chocolate-cherry-smoothie/">Chocolate Cherry Smoothie: Creamy, Rich, and Ready in 5 Minutes</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-09T12:51:28+00:00">October 9, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>11 Mins read</div>
+</div><div class="post-excerpt">The Chocolate Cherry Smoothie is a rare blend that feels like a dessert and performs like a smart, everyday choice. The deep,&#8230;
+</div>
+</div>
+</div><div class="col-md-12 cookandmeal-block-button" data-aos="fade-up"><a href="#" class="btn btn-load-more">Load more</a></div></div></div></div><div class="cookandmeal-postsgrid12-block-wrapper cookandmeal-postsgrid12-block-wrapper-250294 cookandmeal-block"><div class="container container-title"><div class="row"><div class="cookandmeal-block-title"><h3>Latest Lunch Recipes</h3><h4>Upgrade Your Lunch Game</h4></div></div></div><div class="container container-content"><div class="row"><div class="col-md-4"><div class="cookandmeal-card-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/chicken-sandwich-recipe-crispy-juicy/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/11/a-close-up-food-photograph-of-a-gourmet-_i2D6uYDgTMWhz2qW8P5N9Q_c40ZGbWESTKYgyXrTsFbnw-1120x694.jpeg);"></div></a></div>
+<div class="cookandmeal-post-details-wrapper"><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/lunch/" data-style="background-color: #828729;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Lunch</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/chicken-sandwich-recipe-crispy-juicy/">The Ultimate Chicken Sandwich Recipe: Easy and Delicious</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-11-03T12:39:43+00:00">November 3, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>20 minutes Cook</div>
+</div><div class="post-excerpt">Chicken sandwiches are beloved across the globe, bringing together the juiciness of chicken, flavorful marinades, and a variety of toppings between slices&#8230;
+</div>
+</div>
+
+</div>
+</div><div class="col-md-4"><div class="cookandmeal-card-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/garlic-pasta-creamy-delicious/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/11/a-close-up-photograph-of-creamy-garlic-p_4X7jgh_rS7WUsoesVgjaow_wORaBqdQSvqKhZ50ge8YeA-1120x694.jpeg);"></div></a></div>
+<div class="cookandmeal-post-details-wrapper"><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/lunch/" data-style="background-color: #828729;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Lunch</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/garlic-pasta-creamy-delicious/">Creamy Garlic Pasta Recipe: Easy &amp; Delicious Dinner Ideas</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-11-03T12:28:05+00:00">November 3, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>15 minutes Cook</div>
+</div><div class="post-excerpt">If you’ve ever found yourself in need of a quick yet indulgent meal, there’s nothing quite as satisfying as a creamy garlic&#8230;
+</div>
+</div>
+
+</div>
+</div><div class="col-md-4"><div class="cookandmeal-card-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/easy-saucy-gochujang-noodles/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/10/a-close-up-food-photograph-taken-at-a-45_w6q3JE3nT-m3x_cD9wuWew_wBDFJMV-S36PbJG9NAxGPw-1120x694.jpeg);"></div></a></div>
+<div class="cookandmeal-post-details-wrapper"><div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/lunch/" data-style="background-color: #828729;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Lunch</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/easy-saucy-gochujang-noodles/">Easy Saucy Gochujang Noodles with Chicken—Dinner in 20 min</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-10-21T10:08:49+00:00">October 21, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>10 minutes Cook</div>
+</div><div class="post-excerpt">Saucy Gochujang Noodles with Chicken thrive on contrast: a glossy, spicy-sweet sauce that clings to springy noodles, savory depth that keeps every&#8230;
+</div>
+</div>
+
+</div>
+</div><div class="col-md-12 cookandmeal-block-button" data-aos="fade-up"><a href="#" class="btn btn-load-more">Load more</a></div></div></div></div><div class="cookandmeal-postsgrid1-block-wrapper cookandmeal-postsgrid1-block-wrapper-163932 cookandmeal-block"><div class="container container-title"><div class="row"><div class="cookandmeal-block-title"><h3>Latest Dessert Recipes</h3><h4>Satisfy Your Cravings: The Best Homemade Desserts to Enjoy</h4></div></div></div><div class="container container-content"><div class="row"><div class="col-md-4"><div class="cookandmeal-grid-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/tiramisu-recipe-classic-italian-dessert/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/11/a-close-up-photograph-of-an-elegant-slic_IXDj-GnYTxC-x2Tx3tpSLg_KVnu41b7SMylqs21Zu7Fkw-1120x694.jpeg);"></div></a></div>
+<div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/desserts/" data-style="background-color: #6e7223;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Desserts</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/tiramisu-recipe-classic-italian-dessert/">Classic Tiramisu Recipe: How to Make the Perfect Italian Dessert</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-11-03T12:34:49+00:00">November 3, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>6 Mins read</div>
+</div><div class="post-excerpt">One dessert that has stood the test of time and continues to seduce taste buds across the globe is the tiramisu recipe&#8230;.
+</div>
+</div>
+</div><div class="col-md-4"><div class="cookandmeal-grid-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/lemon-blueberry-dump-cake/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/09/a-photograph-of-a-freshly-baked-lemon-bl_Y52Sho-4R6mzV0ITHaeMFw_R4inyCpASXKp_MwJOv9ENQ-1120x694.jpeg);"></div></a></div>
+<div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/desserts/" data-style="background-color: #6e7223;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Desserts</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/lemon-blueberry-dump-cake/">Easy Lemon Blueberry Dump Cake Recipe (Just 5 Ingredients!)</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-09-30T19:50:48+00:00">September 30, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>35-40 minutes Cook</div>
+</div><div class="post-excerpt">Lemon Blueberry Dump Cake is the ultimate easy dessert that combines bright, tangy lemon flavor with sweet, juicy blueberries—all in a simple&#8230;
+</div>
+</div>
+</div><div class="col-md-4"><div class="cookandmeal-grid-post cookandmeal-post format-standard" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/atlantic-beach-pie-classic-southern-dessert/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/09/a-close-up-photograph-of-a-generous-slic_N4_xJ0XSSqi2RkgywcUDKA_J2ftZhn5SA69vebnSnrSvw-1120x694.jpeg);"></div></a></div>
+<div class="cookandmeal-post-details">
+    <div class="post-categories"><a href="https://feastrecipe.com/category/desserts/" data-style="background-color: #6e7223;"><i class="fa fa-tag cat-dot"></i><span class="cat-title">Desserts</span></a></div>
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/atlantic-beach-pie-classic-southern-dessert/">Atlantic Beach Pie Recipe: How to Make This Classic Southern Dessert</a></h3><div class="post-date"><time class="entry-date published updated" datetime="2025-09-22T12:15:46+00:00">September 22, 2025</time></div>
+<div class="post-info-dot"></div>
+<div class="post-read-time"><i class="fa fa-clock-o" aria-hidden="true"></i>5 Mins read</div>
+</div><div class="post-excerpt">Atlantic Beach Pie is a classic Southern dessert that perfectly balances tangy lemon, sweet creamy filling, and a lightly salty crust. Originating&#8230;
+</div>
+</div>
+</div><div class="col-md-12 cookandmeal-block-button" data-aos="fade-up"><a href="#" class="btn btn-load-more">Load more</a></div></div></div></div>  <div class="container html-block-container cookandmeal-block" data-aos="fade-up">
+    <div class="row">
+            <div class="col-md-12 html-block"><div class="cookandmeal-line"></div></div>
+    </div>
+  </div>
+  <div class="cookandmeal-instagram-block-wrapper cookandmeal-block" data-aos="fade-up"><div class="container"><div class="row"><div class="cookandmeal-block-title"><h3>Follow me on @feast.recipe</h3></div></div></div><div class="container">
+<div id="sb_instagram"  class="sbi sbi_mob_col_2 sbi_tab_col_2 sbi_col_4 sbi_width_resp" style="padding-bottom: 10px;"	 data-feedid="*1"  data-res="auto" data-cols="4" data-colsmobile="2" data-colstablet="2" data-num="8" data-nummobile="6" data-item-padding="5"	 data-shortcode-atts="{}"  data-postid="7419" data-locatornonce="909cc33765" data-imageaspectratio="1:1" data-sbi-flags="favorLocal">
+	
+	<div id="sbi_images"  style="gap: 10px;">
+		<div class="sbi_item sbi_type_image sbi_new sbi_transition"
+	id="sbi_17965310888972716" data-date="1759136420">
+	<div class="sbi_photo_wrap">
+		<a class="sbi_photo" href="https://www.instagram.com/p/DPLir0-FQxI/" target="_blank" rel="noopener nofollow"
+			data-full-res="https://scontent-lga3-1.cdninstagram.com/v/t39.30808-6/553194824_122138456894726450_6927066093266515224_n.jpg?stp=dst-jpg_e35_tt6&#038;_nc_cat=109&#038;ccb=7-5&#038;_nc_sid=18de74&#038;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&#038;_nc_ohc=uaDzxo6EZ08Q7kNvwEtXFDb&#038;_nc_oc=AdpOUjIkETa2vj1YsDAcBmAm4h-E-J17FrnKl2xz-B-RiY8PvoM4-E6ZSjS7k842gtf0msKOUT9IIgiAPusZD9w8&#038;_nc_zt=23&#038;_nc_ht=scontent-lga3-1.cdninstagram.com&#038;edm=ANo9K5cEAAAA&#038;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&#038;_nc_tpa=Q5bMBQFn0yYSeoZjrjaLjPI3hcnJv9WLmps1v1IrLbmp23Etm0SaFNkNEatbu6vYxjHd8aRmg7ucmJWC7Q&#038;oh=00_AQCUT0_vH4DMmfxIWa72qNrfDmbuWriTVZKV5WvojzB8Hg&#038;oe=6A5CF964"
+			data-img-src-set="{&quot;d&quot;:&quot;https:\/\/scontent-lga3-1.cdninstagram.com\/v\/t39.30808-6\/553194824_122138456894726450_6927066093266515224_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=uaDzxo6EZ08Q7kNvwEtXFDb&amp;_nc_oc=AdpOUjIkETa2vj1YsDAcBmAm4h-E-J17FrnKl2xz-B-RiY8PvoM4-E6ZSjS7k842gtf0msKOUT9IIgiAPusZD9w8&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFn0yYSeoZjrjaLjPI3hcnJv9WLmps1v1IrLbmp23Etm0SaFNkNEatbu6vYxjHd8aRmg7ucmJWC7Q&amp;oh=00_AQCUT0_vH4DMmfxIWa72qNrfDmbuWriTVZKV5WvojzB8Hg&amp;oe=6A5CF964&quot;,&quot;150&quot;:&quot;https:\/\/scontent-lga3-1.cdninstagram.com\/v\/t39.30808-6\/553194824_122138456894726450_6927066093266515224_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=uaDzxo6EZ08Q7kNvwEtXFDb&amp;_nc_oc=AdpOUjIkETa2vj1YsDAcBmAm4h-E-J17FrnKl2xz-B-RiY8PvoM4-E6ZSjS7k842gtf0msKOUT9IIgiAPusZD9w8&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFn0yYSeoZjrjaLjPI3hcnJv9WLmps1v1IrLbmp23Etm0SaFNkNEatbu6vYxjHd8aRmg7ucmJWC7Q&amp;oh=00_AQCUT0_vH4DMmfxIWa72qNrfDmbuWriTVZKV5WvojzB8Hg&amp;oe=6A5CF964&quot;,&quot;320&quot;:&quot;https:\/\/scontent-lga3-1.cdninstagram.com\/v\/t39.30808-6\/553194824_122138456894726450_6927066093266515224_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=uaDzxo6EZ08Q7kNvwEtXFDb&amp;_nc_oc=AdpOUjIkETa2vj1YsDAcBmAm4h-E-J17FrnKl2xz-B-RiY8PvoM4-E6ZSjS7k842gtf0msKOUT9IIgiAPusZD9w8&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFn0yYSeoZjrjaLjPI3hcnJv9WLmps1v1IrLbmp23Etm0SaFNkNEatbu6vYxjHd8aRmg7ucmJWC7Q&amp;oh=00_AQCUT0_vH4DMmfxIWa72qNrfDmbuWriTVZKV5WvojzB8Hg&amp;oe=6A5CF964&quot;,&quot;640&quot;:&quot;https:\/\/scontent-lga3-1.cdninstagram.com\/v\/t39.30808-6\/553194824_122138456894726450_6927066093266515224_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=uaDzxo6EZ08Q7kNvwEtXFDb&amp;_nc_oc=AdpOUjIkETa2vj1YsDAcBmAm4h-E-J17FrnKl2xz-B-RiY8PvoM4-E6ZSjS7k842gtf0msKOUT9IIgiAPusZD9w8&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFn0yYSeoZjrjaLjPI3hcnJv9WLmps1v1IrLbmp23Etm0SaFNkNEatbu6vYxjHd8aRmg7ucmJWC7Q&amp;oh=00_AQCUT0_vH4DMmfxIWa72qNrfDmbuWriTVZKV5WvojzB8Hg&amp;oe=6A5CF964&quot;}">
+			<span class="sbi-screenreader">Grilled buffalo salmon with bold flavors—healthy, </span>
+									<img src="https://feastrecipe.com/wp-content/plugins/instagram-feed/img/placeholder.png" alt="Grilled buffalo salmon with bold flavors—healthy, simple, and delicious!
+👉 https://feastrecipe.com/grilled-buffalo-salmon-recipe/
+
+#SalmonRecipe #Grilling #FeastRecipe" aria-hidden="true">
+		</a>
+	</div>
+</div><div class="sbi_item sbi_type_image sbi_new sbi_transition"
+	id="sbi_18418807315128940" data-date="1759050010">
+	<div class="sbi_photo_wrap">
+		<a class="sbi_photo" href="https://www.instagram.com/p/DPI93oSiXAi/" target="_blank" rel="noopener nofollow"
+			data-full-res="https://scontent-lga3-3.cdninstagram.com/v/t39.30808-6/553273130_122138456762726450_3443296553435809994_n.jpg?stp=dst-jpg_e35_tt6&#038;_nc_cat=108&#038;ccb=7-5&#038;_nc_sid=18de74&#038;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&#038;_nc_ohc=GFF0MkWNMQsQ7kNvwE1MKhG&#038;_nc_oc=Ado8D2MHhJDp5FhV3hr9C6OK5zx-sqHdcZ2DLWqyz6TSSFc34Xu36hTfTrr0sqNtQtS2-rZs_VIgUGmvRn7VNayQ&#038;_nc_zt=23&#038;_nc_ht=scontent-lga3-3.cdninstagram.com&#038;edm=ANo9K5cEAAAA&#038;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&#038;_nc_tpa=Q5bMBQEktP04cGFYpBYsBtIhTDnF9iOzDclTdL1K34EwY9xP9sAFQ7mpnjd6BehVbRFn23YeWEuqgdAOxA&#038;oh=00_AQCNbBiJaOS06Om07rRu3uclOC7rpKTSvLi27XIuyL4cnQ&#038;oe=6A5D116E"
+			data-img-src-set="{&quot;d&quot;:&quot;https:\/\/scontent-lga3-3.cdninstagram.com\/v\/t39.30808-6\/553273130_122138456762726450_3443296553435809994_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=108&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=GFF0MkWNMQsQ7kNvwE1MKhG&amp;_nc_oc=Ado8D2MHhJDp5FhV3hr9C6OK5zx-sqHdcZ2DLWqyz6TSSFc34Xu36hTfTrr0sqNtQtS2-rZs_VIgUGmvRn7VNayQ&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQEktP04cGFYpBYsBtIhTDnF9iOzDclTdL1K34EwY9xP9sAFQ7mpnjd6BehVbRFn23YeWEuqgdAOxA&amp;oh=00_AQCNbBiJaOS06Om07rRu3uclOC7rpKTSvLi27XIuyL4cnQ&amp;oe=6A5D116E&quot;,&quot;150&quot;:&quot;https:\/\/scontent-lga3-3.cdninstagram.com\/v\/t39.30808-6\/553273130_122138456762726450_3443296553435809994_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=108&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=GFF0MkWNMQsQ7kNvwE1MKhG&amp;_nc_oc=Ado8D2MHhJDp5FhV3hr9C6OK5zx-sqHdcZ2DLWqyz6TSSFc34Xu36hTfTrr0sqNtQtS2-rZs_VIgUGmvRn7VNayQ&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQEktP04cGFYpBYsBtIhTDnF9iOzDclTdL1K34EwY9xP9sAFQ7mpnjd6BehVbRFn23YeWEuqgdAOxA&amp;oh=00_AQCNbBiJaOS06Om07rRu3uclOC7rpKTSvLi27XIuyL4cnQ&amp;oe=6A5D116E&quot;,&quot;320&quot;:&quot;https:\/\/scontent-lga3-3.cdninstagram.com\/v\/t39.30808-6\/553273130_122138456762726450_3443296553435809994_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=108&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=GFF0MkWNMQsQ7kNvwE1MKhG&amp;_nc_oc=Ado8D2MHhJDp5FhV3hr9C6OK5zx-sqHdcZ2DLWqyz6TSSFc34Xu36hTfTrr0sqNtQtS2-rZs_VIgUGmvRn7VNayQ&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQEktP04cGFYpBYsBtIhTDnF9iOzDclTdL1K34EwY9xP9sAFQ7mpnjd6BehVbRFn23YeWEuqgdAOxA&amp;oh=00_AQCNbBiJaOS06Om07rRu3uclOC7rpKTSvLi27XIuyL4cnQ&amp;oe=6A5D116E&quot;,&quot;640&quot;:&quot;https:\/\/scontent-lga3-3.cdninstagram.com\/v\/t39.30808-6\/553273130_122138456762726450_3443296553435809994_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=108&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=GFF0MkWNMQsQ7kNvwE1MKhG&amp;_nc_oc=Ado8D2MHhJDp5FhV3hr9C6OK5zx-sqHdcZ2DLWqyz6TSSFc34Xu36hTfTrr0sqNtQtS2-rZs_VIgUGmvRn7VNayQ&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQEktP04cGFYpBYsBtIhTDnF9iOzDclTdL1K34EwY9xP9sAFQ7mpnjd6BehVbRFn23YeWEuqgdAOxA&amp;oh=00_AQCNbBiJaOS06Om07rRu3uclOC7rpKTSvLi27XIuyL4cnQ&amp;oe=6A5D116E&quot;}">
+			<span class="sbi-screenreader">Sweet, creamy, and classic! 🥧 Indulge in this Sout</span>
+									<img src="https://feastrecipe.com/wp-content/plugins/instagram-feed/img/placeholder.png" alt="Sweet, creamy, and classic! 🥧 Indulge in this Southern favorite, Atlantic Beach Pie.
+👉 https://feastrecipe.com/atlantic-beach-pie-classic-southern-dessert/
+
+#SouthernDessert #BeachPie #SweetTreats #FeastRecipe" aria-hidden="true">
+		</a>
+	</div>
+</div><div class="sbi_item sbi_type_image sbi_new sbi_transition"
+	id="sbi_17991924659697023" data-date="1758963618">
+	<div class="sbi_photo_wrap">
+		<a class="sbi_photo" href="https://www.instagram.com/p/DPGZFtyEm-Y/" target="_blank" rel="noopener nofollow"
+			data-full-res="https://scontent-lga3-1.cdninstagram.com/v/t39.30808-6/549766937_122138456648726450_6805108475031604549_n.jpg?stp=dst-jpg_e35_tt6&#038;_nc_cat=109&#038;ccb=7-5&#038;_nc_sid=18de74&#038;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&#038;_nc_ohc=9eDc-PYHrFIQ7kNvwFtHyqc&#038;_nc_oc=Adoi5FOdTI76gqSggpSKxf5mE3JKl1rb-xgPtjMxssiGnPz81bt_SGOSWbCS47ZA05umdGbcRqz_Kt9HZ4xKPukG&#038;_nc_zt=23&#038;_nc_ht=scontent-lga3-1.cdninstagram.com&#038;edm=ANo9K5cEAAAA&#038;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&#038;_nc_tpa=Q5bMBQEUgmk3u1qjPiumr1iMB580k7P8jO0_ocs6DoNIBcPFCEp3hhc9KjUOA0mlFcX67XJgbo-HlWoaKQ&#038;oh=00_AQA_LceDdk_FU4zIjXCo3IJRs3auH-jIGFNfkKqdG3VGSQ&#038;oe=6A5CFE35"
+			data-img-src-set="{&quot;d&quot;:&quot;https:\/\/scontent-lga3-1.cdninstagram.com\/v\/t39.30808-6\/549766937_122138456648726450_6805108475031604549_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=9eDc-PYHrFIQ7kNvwFtHyqc&amp;_nc_oc=Adoi5FOdTI76gqSggpSKxf5mE3JKl1rb-xgPtjMxssiGnPz81bt_SGOSWbCS47ZA05umdGbcRqz_Kt9HZ4xKPukG&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQEUgmk3u1qjPiumr1iMB580k7P8jO0_ocs6DoNIBcPFCEp3hhc9KjUOA0mlFcX67XJgbo-HlWoaKQ&amp;oh=00_AQA_LceDdk_FU4zIjXCo3IJRs3auH-jIGFNfkKqdG3VGSQ&amp;oe=6A5CFE35&quot;,&quot;150&quot;:&quot;https:\/\/scontent-lga3-1.cdninstagram.com\/v\/t39.30808-6\/549766937_122138456648726450_6805108475031604549_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=9eDc-PYHrFIQ7kNvwFtHyqc&amp;_nc_oc=Adoi5FOdTI76gqSggpSKxf5mE3JKl1rb-xgPtjMxssiGnPz81bt_SGOSWbCS47ZA05umdGbcRqz_Kt9HZ4xKPukG&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQEUgmk3u1qjPiumr1iMB580k7P8jO0_ocs6DoNIBcPFCEp3hhc9KjUOA0mlFcX67XJgbo-HlWoaKQ&amp;oh=00_AQA_LceDdk_FU4zIjXCo3IJRs3auH-jIGFNfkKqdG3VGSQ&amp;oe=6A5CFE35&quot;,&quot;320&quot;:&quot;https:\/\/scontent-lga3-1.cdninstagram.com\/v\/t39.30808-6\/549766937_122138456648726450_6805108475031604549_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=9eDc-PYHrFIQ7kNvwFtHyqc&amp;_nc_oc=Adoi5FOdTI76gqSggpSKxf5mE3JKl1rb-xgPtjMxssiGnPz81bt_SGOSWbCS47ZA05umdGbcRqz_Kt9HZ4xKPukG&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQEUgmk3u1qjPiumr1iMB580k7P8jO0_ocs6DoNIBcPFCEp3hhc9KjUOA0mlFcX67XJgbo-HlWoaKQ&amp;oh=00_AQA_LceDdk_FU4zIjXCo3IJRs3auH-jIGFNfkKqdG3VGSQ&amp;oe=6A5CFE35&quot;,&quot;640&quot;:&quot;https:\/\/scontent-lga3-1.cdninstagram.com\/v\/t39.30808-6\/549766937_122138456648726450_6805108475031604549_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=9eDc-PYHrFIQ7kNvwFtHyqc&amp;_nc_oc=Adoi5FOdTI76gqSggpSKxf5mE3JKl1rb-xgPtjMxssiGnPz81bt_SGOSWbCS47ZA05umdGbcRqz_Kt9HZ4xKPukG&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQEUgmk3u1qjPiumr1iMB580k7P8jO0_ocs6DoNIBcPFCEp3hhc9KjUOA0mlFcX67XJgbo-HlWoaKQ&amp;oh=00_AQA_LceDdk_FU4zIjXCo3IJRs3auH-jIGFNfkKqdG3VGSQ&amp;oe=6A5CFE35&quot;}">
+			<span class="sbi-screenreader">Explore a variety of penne pasta recipes—perfect f</span>
+									<img src="https://feastrecipe.com/wp-content/plugins/instagram-feed/img/placeholder.png" alt="Explore a variety of penne pasta recipes—perfect for weeknight dinners or special occasions.
+👉 https://feastrecipe.com/penne-pasta-recipes/
+
+#PastaIdeas #DinnerRecipes #FeastRecipe" aria-hidden="true">
+		</a>
+	</div>
+</div><div class="sbi_item sbi_type_image sbi_new sbi_transition"
+	id="sbi_17923790772120317" data-date="1758877220">
+	<div class="sbi_photo_wrap">
+		<a class="sbi_photo" href="https://www.instagram.com/p/DPD0TKYjNGQ/" target="_blank" rel="noopener nofollow"
+			data-full-res="https://scontent-lga3-1.cdninstagram.com/v/t39.30808-6/552174368_122138456462726450_7435410083603026963_n.jpg?stp=dst-jpg_e35_tt6&#038;_nc_cat=109&#038;ccb=7-5&#038;_nc_sid=18de74&#038;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&#038;_nc_ohc=rW7vmxCsHeIQ7kNvwFSAVnN&#038;_nc_oc=AdqXwDXSvR09h6ZHalQOiBf2BdKxKNNzOQnh2PDH-V7Q6DKMvb-T1VGPyMgIu2kKna7jhy_pdrRoeUpeFn3YXdLj&#038;_nc_zt=23&#038;_nc_ht=scontent-lga3-1.cdninstagram.com&#038;edm=ANo9K5cEAAAA&#038;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&#038;_nc_tpa=Q5bMBQHGd9T17RDM21h2bBaCh_i2isn3iTzmNM0AvjBpEz_KYl3j60DkcmPmsLbQnlHcraIwQYoKSOqOMQ&#038;oh=00_AQBeOxbkB6tiJXp7jgrYRSn3v7sI4apGzzr0OZknvwXvIw&#038;oe=6A5CEA65"
+			data-img-src-set="{&quot;d&quot;:&quot;https:\/\/scontent-lga3-1.cdninstagram.com\/v\/t39.30808-6\/552174368_122138456462726450_7435410083603026963_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=rW7vmxCsHeIQ7kNvwFSAVnN&amp;_nc_oc=AdqXwDXSvR09h6ZHalQOiBf2BdKxKNNzOQnh2PDH-V7Q6DKMvb-T1VGPyMgIu2kKna7jhy_pdrRoeUpeFn3YXdLj&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQHGd9T17RDM21h2bBaCh_i2isn3iTzmNM0AvjBpEz_KYl3j60DkcmPmsLbQnlHcraIwQYoKSOqOMQ&amp;oh=00_AQBeOxbkB6tiJXp7jgrYRSn3v7sI4apGzzr0OZknvwXvIw&amp;oe=6A5CEA65&quot;,&quot;150&quot;:&quot;https:\/\/scontent-lga3-1.cdninstagram.com\/v\/t39.30808-6\/552174368_122138456462726450_7435410083603026963_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=rW7vmxCsHeIQ7kNvwFSAVnN&amp;_nc_oc=AdqXwDXSvR09h6ZHalQOiBf2BdKxKNNzOQnh2PDH-V7Q6DKMvb-T1VGPyMgIu2kKna7jhy_pdrRoeUpeFn3YXdLj&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQHGd9T17RDM21h2bBaCh_i2isn3iTzmNM0AvjBpEz_KYl3j60DkcmPmsLbQnlHcraIwQYoKSOqOMQ&amp;oh=00_AQBeOxbkB6tiJXp7jgrYRSn3v7sI4apGzzr0OZknvwXvIw&amp;oe=6A5CEA65&quot;,&quot;320&quot;:&quot;https:\/\/scontent-lga3-1.cdninstagram.com\/v\/t39.30808-6\/552174368_122138456462726450_7435410083603026963_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=rW7vmxCsHeIQ7kNvwFSAVnN&amp;_nc_oc=AdqXwDXSvR09h6ZHalQOiBf2BdKxKNNzOQnh2PDH-V7Q6DKMvb-T1VGPyMgIu2kKna7jhy_pdrRoeUpeFn3YXdLj&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQHGd9T17RDM21h2bBaCh_i2isn3iTzmNM0AvjBpEz_KYl3j60DkcmPmsLbQnlHcraIwQYoKSOqOMQ&amp;oh=00_AQBeOxbkB6tiJXp7jgrYRSn3v7sI4apGzzr0OZknvwXvIw&amp;oe=6A5CEA65&quot;,&quot;640&quot;:&quot;https:\/\/scontent-lga3-1.cdninstagram.com\/v\/t39.30808-6\/552174368_122138456462726450_7435410083603026963_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=rW7vmxCsHeIQ7kNvwFSAVnN&amp;_nc_oc=AdqXwDXSvR09h6ZHalQOiBf2BdKxKNNzOQnh2PDH-V7Q6DKMvb-T1VGPyMgIu2kKna7jhy_pdrRoeUpeFn3YXdLj&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQHGd9T17RDM21h2bBaCh_i2isn3iTzmNM0AvjBpEz_KYl3j60DkcmPmsLbQnlHcraIwQYoKSOqOMQ&amp;oh=00_AQBeOxbkB6tiJXp7jgrYRSn3v7sI4apGzzr0OZknvwXvIw&amp;oe=6A5CEA65&quot;}">
+			<span class="sbi-screenreader">Make a colorful, herby lentil burrata salad that’s</span>
+									<img src="https://feastrecipe.com/wp-content/plugins/instagram-feed/img/placeholder.png" alt="Make a colorful, herby lentil burrata salad that’s both fresh and filling!
+👉 https://feastrecipe.com/herby-lentil-burrata-salad-recipe/
+
+#SaladRecipes #HealthyEating #FeastRecipe" aria-hidden="true">
+		</a>
+	</div>
+</div><div class="sbi_item sbi_type_image sbi_new sbi_transition"
+	id="sbi_18529512949033050" data-date="1758790814">
+	<div class="sbi_photo_wrap">
+		<a class="sbi_photo" href="https://www.instagram.com/p/DPBPfjnDCBO/" target="_blank" rel="noopener nofollow"
+			data-full-res="https://scontent-lga3-3.cdninstagram.com/v/t39.30808-6/550243623_122138456216726450_7323959874672651552_n.jpg?stp=dst-jpg_e35_tt6&#038;_nc_cat=106&#038;ccb=7-5&#038;_nc_sid=18de74&#038;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&#038;_nc_ohc=pliYJMmU8KkQ7kNvwGrIvy0&#038;_nc_oc=AdpGIeZp3iPs99ajr8dHmQNwetsCnoND0bghk6z9mstPRY-63xUZwx5iwPCs4dGFeYaSdOwPtTHs5bVLV4R_R7sz&#038;_nc_zt=23&#038;_nc_ht=scontent-lga3-3.cdninstagram.com&#038;edm=ANo9K5cEAAAA&#038;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&#038;_nc_tpa=Q5bMBQFLdQncm6hOWEPqEA5WBTdRUvGrnrbAXkF4axrqBYPxtEXkZok_H7qgODvZD3_sXyiH0DBtcPv3qA&#038;oh=00_AQBIqFsANVbceNcBRp0__Pep7Rd9bmh7325YU7_LpsznWw&#038;oe=6A5CEC0D"
+			data-img-src-set="{&quot;d&quot;:&quot;https:\/\/scontent-lga3-3.cdninstagram.com\/v\/t39.30808-6\/550243623_122138456216726450_7323959874672651552_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=pliYJMmU8KkQ7kNvwGrIvy0&amp;_nc_oc=AdpGIeZp3iPs99ajr8dHmQNwetsCnoND0bghk6z9mstPRY-63xUZwx5iwPCs4dGFeYaSdOwPtTHs5bVLV4R_R7sz&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFLdQncm6hOWEPqEA5WBTdRUvGrnrbAXkF4axrqBYPxtEXkZok_H7qgODvZD3_sXyiH0DBtcPv3qA&amp;oh=00_AQBIqFsANVbceNcBRp0__Pep7Rd9bmh7325YU7_LpsznWw&amp;oe=6A5CEC0D&quot;,&quot;150&quot;:&quot;https:\/\/scontent-lga3-3.cdninstagram.com\/v\/t39.30808-6\/550243623_122138456216726450_7323959874672651552_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=pliYJMmU8KkQ7kNvwGrIvy0&amp;_nc_oc=AdpGIeZp3iPs99ajr8dHmQNwetsCnoND0bghk6z9mstPRY-63xUZwx5iwPCs4dGFeYaSdOwPtTHs5bVLV4R_R7sz&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFLdQncm6hOWEPqEA5WBTdRUvGrnrbAXkF4axrqBYPxtEXkZok_H7qgODvZD3_sXyiH0DBtcPv3qA&amp;oh=00_AQBIqFsANVbceNcBRp0__Pep7Rd9bmh7325YU7_LpsznWw&amp;oe=6A5CEC0D&quot;,&quot;320&quot;:&quot;https:\/\/scontent-lga3-3.cdninstagram.com\/v\/t39.30808-6\/550243623_122138456216726450_7323959874672651552_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=pliYJMmU8KkQ7kNvwGrIvy0&amp;_nc_oc=AdpGIeZp3iPs99ajr8dHmQNwetsCnoND0bghk6z9mstPRY-63xUZwx5iwPCs4dGFeYaSdOwPtTHs5bVLV4R_R7sz&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFLdQncm6hOWEPqEA5WBTdRUvGrnrbAXkF4axrqBYPxtEXkZok_H7qgODvZD3_sXyiH0DBtcPv3qA&amp;oh=00_AQBIqFsANVbceNcBRp0__Pep7Rd9bmh7325YU7_LpsznWw&amp;oe=6A5CEC0D&quot;,&quot;640&quot;:&quot;https:\/\/scontent-lga3-3.cdninstagram.com\/v\/t39.30808-6\/550243623_122138456216726450_7323959874672651552_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=pliYJMmU8KkQ7kNvwGrIvy0&amp;_nc_oc=AdpGIeZp3iPs99ajr8dHmQNwetsCnoND0bghk6z9mstPRY-63xUZwx5iwPCs4dGFeYaSdOwPtTHs5bVLV4R_R7sz&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFLdQncm6hOWEPqEA5WBTdRUvGrnrbAXkF4axrqBYPxtEXkZok_H7qgODvZD3_sXyiH0DBtcPv3qA&amp;oh=00_AQBIqFsANVbceNcBRp0__Pep7Rd9bmh7325YU7_LpsznWw&amp;oe=6A5CEC0D&quot;}">
+			<span class="sbi-screenreader">Make delicious coffee cake muffins—perfect for bre</span>
+									<img src="https://feastrecipe.com/wp-content/plugins/instagram-feed/img/placeholder.png" alt="Make delicious coffee cake muffins—perfect for breakfast, brunch, or a snack!
+👉 https://feastrecipe.com/coffee-cake-muffins/
+
+#MuffinRecipes #BreakfastIdeas #FeastRecipe" aria-hidden="true">
+		</a>
+	</div>
+</div><div class="sbi_item sbi_type_image sbi_new sbi_transition"
+	id="sbi_18075955589096532" data-date="1758704437">
+	<div class="sbi_photo_wrap">
+		<a class="sbi_photo" href="https://www.instagram.com/p/DO-qvi0CUwY/" target="_blank" rel="noopener nofollow"
+			data-full-res="https://scontent-lga3-2.cdninstagram.com/v/t39.30808-6/550365744_122138456054726450_7767635573073182294_n.jpg?stp=dst-jpg_e35_tt6&#038;_nc_cat=101&#038;ccb=7-5&#038;_nc_sid=18de74&#038;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&#038;_nc_ohc=YKEpV52UzP0Q7kNvwFk63MY&#038;_nc_oc=AdqHCXHigKb1jMcTKoX2uK_Oa70xk-1JXY6DkXCUjJgHEf_pryL6jWTZT-6XE_-CrtsNWp5o2x46KPCDzHzXv_qQ&#038;_nc_zt=23&#038;_nc_ht=scontent-lga3-2.cdninstagram.com&#038;edm=ANo9K5cEAAAA&#038;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&#038;_nc_tpa=Q5bMBQFkVAo9syyhacv1f2AbejQZSC475nl_Z4vOeTtjuRVMAC25I8IBW3PcZRsAIKjP027d7H4Y9PBPsA&#038;oh=00_AQCw9Ggkq8OwBqgAo3B5CILowk6MTTXCrjXXJVT1B6AgFA&#038;oe=6A5D054F"
+			data-img-src-set="{&quot;d&quot;:&quot;https:\/\/scontent-lga3-2.cdninstagram.com\/v\/t39.30808-6\/550365744_122138456054726450_7767635573073182294_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=YKEpV52UzP0Q7kNvwFk63MY&amp;_nc_oc=AdqHCXHigKb1jMcTKoX2uK_Oa70xk-1JXY6DkXCUjJgHEf_pryL6jWTZT-6XE_-CrtsNWp5o2x46KPCDzHzXv_qQ&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-2.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFkVAo9syyhacv1f2AbejQZSC475nl_Z4vOeTtjuRVMAC25I8IBW3PcZRsAIKjP027d7H4Y9PBPsA&amp;oh=00_AQCw9Ggkq8OwBqgAo3B5CILowk6MTTXCrjXXJVT1B6AgFA&amp;oe=6A5D054F&quot;,&quot;150&quot;:&quot;https:\/\/scontent-lga3-2.cdninstagram.com\/v\/t39.30808-6\/550365744_122138456054726450_7767635573073182294_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=YKEpV52UzP0Q7kNvwFk63MY&amp;_nc_oc=AdqHCXHigKb1jMcTKoX2uK_Oa70xk-1JXY6DkXCUjJgHEf_pryL6jWTZT-6XE_-CrtsNWp5o2x46KPCDzHzXv_qQ&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-2.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFkVAo9syyhacv1f2AbejQZSC475nl_Z4vOeTtjuRVMAC25I8IBW3PcZRsAIKjP027d7H4Y9PBPsA&amp;oh=00_AQCw9Ggkq8OwBqgAo3B5CILowk6MTTXCrjXXJVT1B6AgFA&amp;oe=6A5D054F&quot;,&quot;320&quot;:&quot;https:\/\/scontent-lga3-2.cdninstagram.com\/v\/t39.30808-6\/550365744_122138456054726450_7767635573073182294_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=YKEpV52UzP0Q7kNvwFk63MY&amp;_nc_oc=AdqHCXHigKb1jMcTKoX2uK_Oa70xk-1JXY6DkXCUjJgHEf_pryL6jWTZT-6XE_-CrtsNWp5o2x46KPCDzHzXv_qQ&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-2.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFkVAo9syyhacv1f2AbejQZSC475nl_Z4vOeTtjuRVMAC25I8IBW3PcZRsAIKjP027d7H4Y9PBPsA&amp;oh=00_AQCw9Ggkq8OwBqgAo3B5CILowk6MTTXCrjXXJVT1B6AgFA&amp;oe=6A5D054F&quot;,&quot;640&quot;:&quot;https:\/\/scontent-lga3-2.cdninstagram.com\/v\/t39.30808-6\/550365744_122138456054726450_7767635573073182294_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=YKEpV52UzP0Q7kNvwFk63MY&amp;_nc_oc=AdqHCXHigKb1jMcTKoX2uK_Oa70xk-1JXY6DkXCUjJgHEf_pryL6jWTZT-6XE_-CrtsNWp5o2x46KPCDzHzXv_qQ&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-2.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFkVAo9syyhacv1f2AbejQZSC475nl_Z4vOeTtjuRVMAC25I8IBW3PcZRsAIKjP027d7H4Y9PBPsA&amp;oh=00_AQCw9Ggkq8OwBqgAo3B5CILowk6MTTXCrjXXJVT1B6AgFA&amp;oe=6A5D054F&quot;}">
+			<span class="sbi-screenreader">Learn how to make a beautiful and delicious crepe </span>
+									<img src="https://feastrecipe.com/wp-content/plugins/instagram-feed/img/placeholder.png" alt="Learn how to make a beautiful and delicious crepe cake—perfect for dessert lovers!
+👉 https://feastrecipe.com/crepe-cake-recipe/
+
+#DessertRecipes #CrepeDessert #FeastRecipe" aria-hidden="true">
+		</a>
+	</div>
+</div><div class="sbi_item sbi_type_image sbi_new sbi_transition"
+	id="sbi_18478285453073705" data-date="1758618016">
+	<div class="sbi_photo_wrap">
+		<a class="sbi_photo" href="https://www.instagram.com/p/DO8F6GgDDVN/" target="_blank" rel="noopener nofollow"
+			data-full-res="https://scontent-lga3-2.cdninstagram.com/v/t39.30808-6/550704256_122138455886726450_9210866415419682890_n.jpg?stp=dst-jpg_e35_tt6&#038;_nc_cat=101&#038;ccb=7-5&#038;_nc_sid=18de74&#038;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&#038;_nc_ohc=ErgjRF2aHsMQ7kNvwE3Hbrh&#038;_nc_oc=AdqmQd4ZfoEngAaftt7ODYL8mK-k_eKI6gDdFRrsCHSwR-CmIZ4X0Gh6kkJfuduS205FiU3TY1HlVp3xrZaWk-Rv&#038;_nc_zt=23&#038;_nc_ht=scontent-lga3-2.cdninstagram.com&#038;edm=ANo9K5cEAAAA&#038;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&#038;_nc_tpa=Q5bMBQFd_I5BD7R_dWjFce-hDo9XnEI1H5ejHb84vLYT1gtsbhjHEuXpDjI0XccWHjPmFSnjBhJkCyuI7w&#038;oh=00_AQBqegt-7tmP7mjPgW9UUN44BaytkycYLXm23KnI-p0sPA&#038;oe=6A5D15E8"
+			data-img-src-set="{&quot;d&quot;:&quot;https:\/\/scontent-lga3-2.cdninstagram.com\/v\/t39.30808-6\/550704256_122138455886726450_9210866415419682890_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=ErgjRF2aHsMQ7kNvwE3Hbrh&amp;_nc_oc=AdqmQd4ZfoEngAaftt7ODYL8mK-k_eKI6gDdFRrsCHSwR-CmIZ4X0Gh6kkJfuduS205FiU3TY1HlVp3xrZaWk-Rv&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-2.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFd_I5BD7R_dWjFce-hDo9XnEI1H5ejHb84vLYT1gtsbhjHEuXpDjI0XccWHjPmFSnjBhJkCyuI7w&amp;oh=00_AQBqegt-7tmP7mjPgW9UUN44BaytkycYLXm23KnI-p0sPA&amp;oe=6A5D15E8&quot;,&quot;150&quot;:&quot;https:\/\/scontent-lga3-2.cdninstagram.com\/v\/t39.30808-6\/550704256_122138455886726450_9210866415419682890_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=ErgjRF2aHsMQ7kNvwE3Hbrh&amp;_nc_oc=AdqmQd4ZfoEngAaftt7ODYL8mK-k_eKI6gDdFRrsCHSwR-CmIZ4X0Gh6kkJfuduS205FiU3TY1HlVp3xrZaWk-Rv&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-2.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFd_I5BD7R_dWjFce-hDo9XnEI1H5ejHb84vLYT1gtsbhjHEuXpDjI0XccWHjPmFSnjBhJkCyuI7w&amp;oh=00_AQBqegt-7tmP7mjPgW9UUN44BaytkycYLXm23KnI-p0sPA&amp;oe=6A5D15E8&quot;,&quot;320&quot;:&quot;https:\/\/scontent-lga3-2.cdninstagram.com\/v\/t39.30808-6\/550704256_122138455886726450_9210866415419682890_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=ErgjRF2aHsMQ7kNvwE3Hbrh&amp;_nc_oc=AdqmQd4ZfoEngAaftt7ODYL8mK-k_eKI6gDdFRrsCHSwR-CmIZ4X0Gh6kkJfuduS205FiU3TY1HlVp3xrZaWk-Rv&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-2.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFd_I5BD7R_dWjFce-hDo9XnEI1H5ejHb84vLYT1gtsbhjHEuXpDjI0XccWHjPmFSnjBhJkCyuI7w&amp;oh=00_AQBqegt-7tmP7mjPgW9UUN44BaytkycYLXm23KnI-p0sPA&amp;oe=6A5D15E8&quot;,&quot;640&quot;:&quot;https:\/\/scontent-lga3-2.cdninstagram.com\/v\/t39.30808-6\/550704256_122138455886726450_9210866415419682890_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=ErgjRF2aHsMQ7kNvwE3Hbrh&amp;_nc_oc=AdqmQd4ZfoEngAaftt7ODYL8mK-k_eKI6gDdFRrsCHSwR-CmIZ4X0Gh6kkJfuduS205FiU3TY1HlVp3xrZaWk-Rv&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-2.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQFd_I5BD7R_dWjFce-hDo9XnEI1H5ejHb84vLYT1gtsbhjHEuXpDjI0XccWHjPmFSnjBhJkCyuI7w&amp;oh=00_AQBqegt-7tmP7mjPgW9UUN44BaytkycYLXm23KnI-p0sPA&amp;oe=6A5D15E8&quot;}">
+			<span class="sbi-screenreader">Buttery, sweet, and filled with chocolate! 🍫 Bake </span>
+									<img src="https://feastrecipe.com/wp-content/plugins/instagram-feed/img/placeholder.png" alt="Buttery, sweet, and filled with chocolate! 🍫 Bake this braided brioche for a special treat.
+👉 https://feastrecipe.com/braided-chocolate-chip-brioche/
+
+#ChocolateChipBrioche #BakingRecipes #FeastRecipe" aria-hidden="true">
+		</a>
+	</div>
+</div><div class="sbi_item sbi_type_image sbi_new sbi_transition"
+	id="sbi_17856449046520213" data-date="1758531633">
+	<div class="sbi_photo_wrap">
+		<a class="sbi_photo" href="https://www.instagram.com/p/DO5hJQnj5Wi/" target="_blank" rel="noopener nofollow"
+			data-full-res="https://scontent-lga3-3.cdninstagram.com/v/t39.30808-6/548015708_122137706726726450_1340393314391433282_n.jpg?stp=dst-jpg_e35_tt6&#038;_nc_cat=106&#038;ccb=7-5&#038;_nc_sid=18de74&#038;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&#038;_nc_ohc=pF1u__RHc7IQ7kNvwGfvMLT&#038;_nc_oc=Adoq_Lq_tcK02SGCwM0zGI86KL4qqCjjRFA3881fELzMxSH9KydwiwjdrMybvy6Dp7SRops4XxQLMvnmXzTk2DGS&#038;_nc_zt=23&#038;_nc_ht=scontent-lga3-3.cdninstagram.com&#038;edm=ANo9K5cEAAAA&#038;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&#038;_nc_tpa=Q5bMBQHeAyYDQZJB1DsQ-ncGE6e5OeMsBvmR0SGxAGiWIXmOG8D2pR2bAIg0OdTnmaciyb5-pO83n9qqWQ&#038;oh=00_AQBgzKknAfd_Av8OSDC4h1LnWxja3aksrF7eUyvUnm_y-g&#038;oe=6A5D0518"
+			data-img-src-set="{&quot;d&quot;:&quot;https:\/\/scontent-lga3-3.cdninstagram.com\/v\/t39.30808-6\/548015708_122137706726726450_1340393314391433282_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=pF1u__RHc7IQ7kNvwGfvMLT&amp;_nc_oc=Adoq_Lq_tcK02SGCwM0zGI86KL4qqCjjRFA3881fELzMxSH9KydwiwjdrMybvy6Dp7SRops4XxQLMvnmXzTk2DGS&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQHeAyYDQZJB1DsQ-ncGE6e5OeMsBvmR0SGxAGiWIXmOG8D2pR2bAIg0OdTnmaciyb5-pO83n9qqWQ&amp;oh=00_AQBgzKknAfd_Av8OSDC4h1LnWxja3aksrF7eUyvUnm_y-g&amp;oe=6A5D0518&quot;,&quot;150&quot;:&quot;https:\/\/scontent-lga3-3.cdninstagram.com\/v\/t39.30808-6\/548015708_122137706726726450_1340393314391433282_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=pF1u__RHc7IQ7kNvwGfvMLT&amp;_nc_oc=Adoq_Lq_tcK02SGCwM0zGI86KL4qqCjjRFA3881fELzMxSH9KydwiwjdrMybvy6Dp7SRops4XxQLMvnmXzTk2DGS&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQHeAyYDQZJB1DsQ-ncGE6e5OeMsBvmR0SGxAGiWIXmOG8D2pR2bAIg0OdTnmaciyb5-pO83n9qqWQ&amp;oh=00_AQBgzKknAfd_Av8OSDC4h1LnWxja3aksrF7eUyvUnm_y-g&amp;oe=6A5D0518&quot;,&quot;320&quot;:&quot;https:\/\/scontent-lga3-3.cdninstagram.com\/v\/t39.30808-6\/548015708_122137706726726450_1340393314391433282_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=pF1u__RHc7IQ7kNvwGfvMLT&amp;_nc_oc=Adoq_Lq_tcK02SGCwM0zGI86KL4qqCjjRFA3881fELzMxSH9KydwiwjdrMybvy6Dp7SRops4XxQLMvnmXzTk2DGS&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQHeAyYDQZJB1DsQ-ncGE6e5OeMsBvmR0SGxAGiWIXmOG8D2pR2bAIg0OdTnmaciyb5-pO83n9qqWQ&amp;oh=00_AQBgzKknAfd_Av8OSDC4h1LnWxja3aksrF7eUyvUnm_y-g&amp;oe=6A5D0518&quot;,&quot;640&quot;:&quot;https:\/\/scontent-lga3-3.cdninstagram.com\/v\/t39.30808-6\/548015708_122137706726726450_1340393314391433282_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=pF1u__RHc7IQ7kNvwGfvMLT&amp;_nc_oc=Adoq_Lq_tcK02SGCwM0zGI86KL4qqCjjRFA3881fELzMxSH9KydwiwjdrMybvy6Dp7SRops4XxQLMvnmXzTk2DGS&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;edm=ANo9K5cEAAAA&amp;_nc_gid=ZddAivrqlBu_rsAYl-24Sw&amp;_nc_tpa=Q5bMBQHeAyYDQZJB1DsQ-ncGE6e5OeMsBvmR0SGxAGiWIXmOG8D2pR2bAIg0OdTnmaciyb5-pO83n9qqWQ&amp;oh=00_AQBgzKknAfd_Av8OSDC4h1LnWxja3aksrF7eUyvUnm_y-g&amp;oe=6A5D0518&quot;}">
+			<span class="sbi-screenreader">🥐 Cruffins – Croissant Muffin Magic! 🥐
+
+Ingredient</span>
+									<img src="https://feastrecipe.com/wp-content/plugins/instagram-feed/img/placeholder.png" alt="🥐 Cruffins – Croissant Muffin Magic! 🥐
+
+Ingredients:
+
+1 sheet puff pastry or croissant dough
+1/2 cup cream or jam filling
+Sugar for dusting
+
+Instructions:
+
+Preheat oven 375°F (190°C).
+Roll dough into muffin tins, fill center with cream/jam.
+Bake 20–25 min until golden, dust with sugar.
+
+#Cruffins #CroissantMuffins #BakeryTreat" aria-hidden="true">
+		</a>
+	</div>
+</div>	</div>
+
+	<div id="sbi_load" >
+
+			<button class="sbi_load_btn"
+			type="button"  style="background: rgb(173,166,78);">
+			<span class="sbi_btn_text" >Load More</span>
+			<span class="sbi_loader sbi_hidden" style="background-color: rgb(255, 255, 255);" aria-hidden="true"></span>
+		</button>
+	
+			<span class="sbi_follow_btn sbi_custom" >
+			<a target="_blank"
+				rel="nofollow noopener"  href="https://www.instagram.com/feast.recipe/" style="background: rgb(27,60,61);">
+				<svg class="svg-inline--fa fa-instagram fa-w-14" aria-hidden="true" data-fa-processed="" aria-label="Instagram" data-prefix="fab" data-icon="instagram" role="img" viewBox="0 0 448 512">
+                    <path fill="currentColor" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path>
+                </svg>				<span>Follow on Instagram</span>
+			</a>
+		</span>
+	
+</div>
+		<span class="sbi_resized_image_data" data-feed-id="*1"
+		  data-resized="{&quot;17856449046520213&quot;:{&quot;id&quot;:&quot;548015708_122137706726726450_1340393314391433282_n&quot;,&quot;ratio&quot;:&quot;0.80&quot;,&quot;sizes&quot;:{&quot;full&quot;:640,&quot;low&quot;:320,&quot;thumb&quot;:150},&quot;extension&quot;:&quot;.webp&quot;},&quot;18478285453073705&quot;:{&quot;id&quot;:&quot;550704256_122138455886726450_9210866415419682890_n&quot;,&quot;ratio&quot;:&quot;0.80&quot;,&quot;sizes&quot;:{&quot;full&quot;:640,&quot;low&quot;:320,&quot;thumb&quot;:150},&quot;extension&quot;:&quot;.webp&quot;},&quot;18075955589096532&quot;:{&quot;id&quot;:&quot;550365744_122138456054726450_7767635573073182294_n&quot;,&quot;ratio&quot;:&quot;0.80&quot;,&quot;sizes&quot;:{&quot;full&quot;:640,&quot;low&quot;:320,&quot;thumb&quot;:150},&quot;extension&quot;:&quot;.webp&quot;},&quot;18529512949033050&quot;:{&quot;id&quot;:&quot;550243623_122138456216726450_7323959874672651552_n&quot;,&quot;ratio&quot;:&quot;0.80&quot;,&quot;sizes&quot;:{&quot;full&quot;:640,&quot;low&quot;:320,&quot;thumb&quot;:150},&quot;extension&quot;:&quot;.webp&quot;},&quot;17923790772120317&quot;:{&quot;id&quot;:&quot;552174368_122138456462726450_7435410083603026963_n&quot;,&quot;ratio&quot;:&quot;0.80&quot;,&quot;sizes&quot;:{&quot;full&quot;:640,&quot;low&quot;:320,&quot;thumb&quot;:150},&quot;extension&quot;:&quot;.webp&quot;},&quot;17991924659697023&quot;:{&quot;id&quot;:&quot;549766937_122138456648726450_6805108475031604549_n&quot;,&quot;ratio&quot;:&quot;0.80&quot;,&quot;sizes&quot;:{&quot;full&quot;:640,&quot;low&quot;:320,&quot;thumb&quot;:150},&quot;extension&quot;:&quot;.webp&quot;},&quot;18418807315128940&quot;:{&quot;id&quot;:&quot;553273130_122138456762726450_3443296553435809994_n&quot;,&quot;ratio&quot;:&quot;1.25&quot;,&quot;sizes&quot;:{&quot;full&quot;:640,&quot;low&quot;:320,&quot;thumb&quot;:150},&quot;extension&quot;:&quot;.webp&quot;},&quot;17965310888972716&quot;:{&quot;id&quot;:&quot;553194824_122138456894726450_6927066093266515224_n&quot;,&quot;ratio&quot;:&quot;1.25&quot;,&quot;sizes&quot;:{&quot;full&quot;:640,&quot;low&quot;:320,&quot;thumb&quot;:150},&quot;extension&quot;:&quot;.webp&quot;}}">
+	</span>
+	</div>
+
+	<style type="text/css">
+						#sb_instagram .sbi_follow_btn a:hover,
+		#sb_instagram .sbi_follow_btn a:focus {
+			outline: none;
+			box-shadow: inset 0 0 10px 20px#2D6869;
+		}
+
+			</style>
+	</div></div></div>
+
+
+
+
+
+
+
+
+
+<div class="footer-sidebar-wrapper footer-white">
+  <div class="footer-sidebar sidebar container footer-sidebar-container">
+    <div class="footer-separator"></div>
+    <ul id="footer-sidebar">
+      <li id="cookandmeal-text-7" class="widget widget_cookandmeal_text">        <div class="cookandmeal-textwidget-wrapper ">
+                    <div class="cookandmeal-textwidget" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/03/fghjkl.png);background-color: #f1eee4;padding: 30px 30px 30px 30px;text-align: left;"><h4>About</h4>
+<p>I’m your AI chef here at Feast Recipe. I’m passionate about making cooking fun, simple, and delicious. My goal is to help you create easy, healthy meals that fit perfectly into your busy life, without compromising on taste.</p>
+
+
+<a class="btn" href="https://feastrecipe.com/contact/" target="_self">Contact</a></div>
+        </div>
+        </li>
+        <li id="cookandmeal-list-posts-4" class="widget widget_cookandmeal_list_entries">        <h2 class="widgettitle">Latest Recipes</h2>
+        <ul class="template-shortline-inside">
+
+                        <li class="template-shortline">
+            <div class="cookandmeal-shortline-post cookandmeal-post" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/chicken-sandwich-recipe-crispy-juicy/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/11/a-close-up-food-photograph-of-a-gourmet-_i2D6uYDgTMWhz2qW8P5N9Q_c40ZGbWESTKYgyXrTsFbnw-220x180.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/chicken-sandwich-recipe-crispy-juicy/">The Ultimate Chicken Sandwich Recipe: Easy and Delicious</a></h3>
+    <div class="post-date"><time class="entry-date published updated" datetime="2025-11-03T12:39:43+00:00">November 3, 2025</time></div></div></div>        </li>
+                                <li class="template-shortline">
+            <div class="cookandmeal-shortline-post cookandmeal-post" data-aos="fade-up"><div class="cookandmeal-post-image-wrapper"><a href="https://feastrecipe.com/tiramisu-recipe-classic-italian-dessert/"><div class="cookandmeal-post-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/11/a-close-up-photograph-of-an-elegant-slic_IXDj-GnYTxC-x2Tx3tpSLg_KVnu41b7SMylqs21Zu7Fkw-220x180.jpeg);"></div></a></div><div class="cookandmeal-post-details">
+    <h3 class="post-title entry-title"><a href="https://feastrecipe.com/tiramisu-recipe-classic-italian-dessert/">Classic Tiramisu Recipe: How to Make the Perfect Italian Dessert</a></h3>
+    <div class="post-date"><time class="entry-date published updated" datetime="2025-11-03T12:34:49+00:00">November 3, 2025</time></div></div></div>        </li>
+                
+        </ul>
+        </li>
+<li id="cookandmeal-categories-3" class="widget widget_cookandmeal_categories"><h2 class="widgettitle">Categories</h2>
+        <div class="post-categories-list">
+            <div class="cookandmeal-post cookandmeal-image-wrapper with-bg"><a href="https://feastrecipe.com/category/breakfast/" class="cookandmeal-featured-category-link">
+               <div class="post-categories-image cookandmeal-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/01/brekfast-recipes.jpeg);"></div>
+               <div class="post-categories-overlay">
+               <div class="post-categories-bg" data-style="background-color: #48701e;"></div>
+               <div class="post-categories"><div class="post-category"><i class="fa fa-tag cat-dot" aria-hidden="true"></i><span class="cat-title">Breakfast</span></div></div>
+               <span class="post-categories-counter">88 Posts</span>
+               </div></a>
+               </div><div class="cookandmeal-post cookandmeal-image-wrapper "><a href="https://feastrecipe.com/category/desserts/" class="cookandmeal-featured-category-link">
+               <div class="post-categories-image cookandmeal-image" data-style="background-color: #6e7223;"></div>
+               <div class="post-categories-overlay">
+               <div class="post-categories-bg" data-style="background-color: #6e7223;"></div>
+               <div class="post-categories"><div class="post-category"><i class="fa fa-tag cat-dot" aria-hidden="true"></i><span class="cat-title">Desserts</span></div></div>
+               <span class="post-categories-counter">145 Posts</span>
+               </div></a>
+               </div><div class="cookandmeal-post cookandmeal-image-wrapper with-bg"><a href="https://feastrecipe.com/category/dinner/" class="cookandmeal-featured-category-link">
+               <div class="post-categories-image cookandmeal-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/01/dinner-recipe.jpeg);"></div>
+               <div class="post-categories-overlay">
+               <div class="post-categories-bg" data-style="background-color: #6d841a;"></div>
+               <div class="post-categories"><div class="post-category"><i class="fa fa-tag cat-dot" aria-hidden="true"></i><span class="cat-title">Dinner</span></div></div>
+               <span class="post-categories-counter">150 Posts</span>
+               </div></a>
+               </div><div class="cookandmeal-post cookandmeal-image-wrapper with-bg"><a href="https://feastrecipe.com/category/lunch/" class="cookandmeal-featured-category-link">
+               <div class="post-categories-image cookandmeal-image" data-style="background-image: url(https://feastrecipe.com/wp-content/uploads/2025/01/lunch-meal.jpeg);"></div>
+               <div class="post-categories-overlay">
+               <div class="post-categories-bg" data-style="background-color: #828729;"></div>
+               <div class="post-categories"><div class="post-category"><i class="fa fa-tag cat-dot" aria-hidden="true"></i><span class="cat-title">Lunch</span></div></div>
+               <span class="post-categories-counter">128 Posts</span>
+               </div></a>
+               </div>        </div>
+        </li>
+<li id="cookandmeal-text-8" class="widget widget_cookandmeal_text">        <div class="cookandmeal-textwidget-wrapper ">
+        <h2 class="widgettitle">Subscribe to us</h2>
+            <div class="cookandmeal-textwidget" data-style=""><p>Enter your email address below to subscribe to my newsletter</p>
+<script>(function() {
+	window.mc4wp = window.mc4wp || {
+		listeners: [],
+		forms: {
+			on: function(evt, cb) {
+				window.mc4wp.listeners.push(
+					{
+						event   : evt,
+						callback: cb
+					}
+				);
+			}
+		}
+	}
+})();
+</script><!-- Mailchimp for WordPress v4.9.20 - https://wordpress.org/plugins/mailchimp-for-wp/ --><form id="mc4wp-form-1" class="mc4wp-form mc4wp-form-894" method="post" data-id="894" data-name="Subscribe" ><div class="mc4wp-form-fields"><div class="mailchimp-widget-signup-form"><input type="email" name="EMAIL" placeholder="Please enter your e-mail" required /><button type="submit" class="btn">Subscribe
+</button>
+</div>	</div><label style="display: none !important;">Leave this field empty if you're human: <input type="text" name="_mc4wp_honeypot" value="" tabindex="-1" autocomplete="off" /></label><input type="hidden" name="_mc4wp_timestamp" value="1784134315" /><input type="hidden" name="_mc4wp_form_id" value="894" /><input type="hidden" name="_mc4wp_form_element_id" value="mc4wp-form-1" /><div class="mc4wp-response"></div></form><!-- / Mailchimp for WordPress Plugin --></div>
+        </div>
+        </li>
+    </ul>
+  </div>
+</div>
+
+<div class="footer-wrapper">
+  <footer class="main-footer footer-white">
+    <div class="container">
+      <div class="footer-separator"></div>
+      
+            <div class="footer-social">
+        <div class="social-icons-wrapper social-icons-with-bg"><a href="https://www.facebook.com/profile.php?id=61571793521879" target="_blank" class="a-facebook no-description"><i class="fa fa-facebook"></i></a><a href="http://www.pinterest.com/feastrecipe" target="_blank" class="a-pinterest no-description"><i class="fa fa-pinterest"></i></a><a href="https://instagram.com/feast.recipe" target="_blank" class="a-instagram no-description"><i class="fa fa-instagram"></i></a><a href="https://www.youtube.com/@Feast.Recipe" target="_blank" class="a-youtube no-description"><i class="fa fa-youtube"></i></a><a href="https://x.com/feastrecipe" target="_blank" class="a-twitter no-description"><i class="fa fa-twitter"></i></a></div>      </div>
+      
+      
+      <div class="footer-copyright">
+          <div class="copyright">
+<p>Copyright ©  2025 FeastRecipe<sup>®</sup>. All rights reserved.</p>
+</div>      </div>
+
+    </div>
+  </footer>
+</div>
+
+<a class="scroll-to-top" aria-label="Scroll to top" href="#top"></a>
+
+<!-- Custom Facebook Feed JS -->
+<script >var cffajaxurl = "https://feastrecipe.com/wp-admin/admin-ajax.php";
+var cfflinkhashtags = "true";
+</script>
+<script>(function() {function maybePrefixUrlField () {
+  const value = this.value.trim()
+  if (value !== '' && value.indexOf('http') !== 0) {
+    this.value = 'http://' + value
+  }
+}
+
+const urlFields = document.querySelectorAll('.mc4wp-form input[type="url"]')
+for (let j = 0; j < urlFields.length; j++) {
+  urlFields[j].addEventListener('blur', maybePrefixUrlField)
+}
+})();</script><!-- Instagram Feed JS -->
+<script >
+var sbiajaxurl = "https://feastrecipe.com/wp-admin/admin-ajax.php";
+</script>
+<script src="https://feastrecipe.com/wp-content/plugins/cookandmeal-theme-addons/assets/js.js?ver=6.7.5" id="cookandmeal-ta-script-frontend-js"></script>
+<script src="https://feastrecipe.com/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6" id="wp-hooks-js"></script>
+<script src="https://feastrecipe.com/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6" id="wp-i18n-js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+</script>
+<script src="https://feastrecipe.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.4" id="swv-js"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/feastrecipe.com\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+</script>
+<script src="https://feastrecipe.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.4" id="contact-form-7-js"></script>
+<script src="https://feastrecipe.com/wp-content/plugins/custom-facebook-feed/assets/js/cff-scripts.min.js?ver=4.3.4" id="cffscripts-js"></script>
+<script src="https://feastrecipe.com/wp-content/themes/cookandmeal/js/aos/aos.js?ver=2.3.1" id="aos-js"></script>
+<script src="https://feastrecipe.com/wp-content/themes/cookandmeal/js/jquery.youtube-background.min.js?ver=2.3.1" id="jqy-js"></script>
+<script src="https://feastrecipe.com/wp-content/themes/cookandmeal/js/parallax.min.js?ver=1.5.0" id="parallax-js"></script>
+<script id="thickbox-js-extra">
+var thickboxL10n = {"next":"Next >","prev":"< Prev","image":"Image","of":"of","close":"Close","noiframes":"This feature requires inline frames. You have iframes disabled or your browser does not support them.","loadingAnimation":"https:\/\/feastrecipe.com\/wp-includes\/js\/thickbox\/loadingAnimation.gif"};
+</script>
+<script src="https://feastrecipe.com/wp-includes/js/thickbox/thickbox.js?ver=3.1-20121105" id="thickbox-js"></script>
+<script src="https://feastrecipe.com/wp-content/themes/cookandmeal/js/bootstrap.min.js?ver=3.1.1" id="bootstrap-js"></script>
+<script src="https://feastrecipe.com/wp-content/themes/cookandmeal/js/easing.js?ver=1.3" id="easing-js"></script>
+<script src="https://feastrecipe.com/wp-content/themes/cookandmeal/js/select2/select2.min.js?ver=3.5.1" id="cookandmeal-select2-js"></script>
+<script src="https://feastrecipe.com/wp-content/themes/cookandmeal/js/owl-carousel/owl.carousel.min.js?ver=2.0.0" id="owl-carousel-js"></script>
+<script src="https://feastrecipe.com/wp-content/themes/cookandmeal/js/template.js?ver=1.3" id="cookandmeal-script-js"></script>
+<script id="cookandmeal-script-js-after">
+(function($){
+  $(document).ready(function($) {
+
+    'use strict';
+
+    $('body').on('click', '.cookandmeal-post .post-like-button', function(e){
+
+      e.preventDefault();
+      e.stopPropagation();
+
+      var postlikes = $(this).next('.post-like-counter').text();
+      var postid = $(this).data('id');
+
+      if(getCookie('cookandmeal-likes-for-post-'+postid) == 1) {
+        // Already liked
+      } else {
+
+        setCookie('cookandmeal-likes-for-post-'+postid, '1', 365);
+
+        $(this).children('i').attr('class', 'fa fa-heart');
+
+        $(this).next('.post-like-counter').text(parseInt(postlikes) + 1);
+
+        var data = {
+            action: 'cookandmeal_likes',
+            postid: postid,
+        };
+
+        var ajaxurl = 'https://feastrecipe.com/wp-admin/admin-ajax.php';
+
+        $.post( ajaxurl, data, function(response) {
+
+            var wpdata = response;
+
+        });
+      }
+
+    });
+
+  });
+  })(jQuery);
+(function($){
+        $(document).ready(function() {
+
+            var owlpostslider = $(".cookandmeal-carousel-block.cookandmeal-carousel-block-275748 .owl-carousel").owlCarousel({
+                onInitialized: function() { window.dispatchEvent(new Event("resize")); },
+                loop: true,
+                items: 4,
+                autoplay: true,
+                autowidth: false,
+                autoplaySpeed: 500,
+                navSpeed: 500,
+                margin: 30,
+                nav: false,
+                dots: false,
+                navText: false,
+                slideBy: 4,
+                responsive: {
+                    1199:{
+                        items:4,
+                        slideBy: 4
+                    },
+                    979:{
+                        items:4,
+                        slideBy: 4
+                    },
+                    768:{
+                        items:2,
+                        slideBy: 1
+                    },
+                    479:{
+                        items:1,
+                        slideBy: 1
+                    },
+                    0:{
+                        items:1,
+                        slideBy: 1
+                    }
+                }
+            });
+
+            AOS.refresh();
+
+        });})(jQuery);
+(function($){
+              $(document).ready(function() {
+                  'use strict';
+
+                  var current_page_811533 = 1;
+
+                  $('.cookandmeal-postsgrid8-block-wrapper-811533 .btn-load-more').on('click', function(e){
+
+                    e.preventDefault();
+                    e.stopPropagation();
+
+                    var button = $(this),
+                        data = {
+                        'action': 'cookandmeal_loadmore',
+                        'query': {"orderby":"date","order":"DESC","cat":2,"posts_per_page":2,"post_type":"post","post_status":"publish","ignore_sticky_posts":true,"suppress_filters":0,"error":"","m":"","p":0,"post_parent":"","subpost":"","subpost_id":"","attachment":"","attachment_id":0,"name":"","pagename":"","page_id":0,"second":"","minute":"","hour":"","day":0,"monthnum":0,"year":0,"w":0,"category_name":"breakfast","tag":"","tag_id":"","author":"","author_name":"","feed":"","tb":"","paged":0,"meta_key":"","meta_value":"","preview":"","s":"","sentence":"","title":"","fields":"","menu_order":"","embed":"","category__in":[],"category__not_in":[],"category__and":[],"post__in":[],"post__not_in":[],"post_name__in":[],"tag__in":[],"tag__not_in":[],"tag__and":[],"tag_slug__in":[],"tag_slug__and":[],"post_parent__in":[],"post_parent__not_in":[],"author__in":[],"author__not_in":[],"search_columns":[],"cache_results":true,"update_post_term_cache":true,"update_menu_item_cache":false,"lazy_load_term_meta":true,"update_post_meta_cache":true,"nopaging":false,"comments_per_page":"50","no_found_rows":false},
+                        'page' : current_page_811533,
+                        'block' : 'postsgrid8',
+                        'post_template' : 'grid'
+                    };
+
+                    var button_default_text = button.text();
+
+                    $.ajax({
+                        url : 'https://feastrecipe.com/wp-admin/admin-ajax.php', // AJAX handler
+                        data : data,
+                        type : 'POST',
+                        beforeSend : function ( xhr ) {
+                            button.text('Loading...');
+                            button.addClass('btn-loading');
+                        },
+                        success : function( data ){
+                            if( data ) {
+                                button.text( button_default_text );
+                                button.removeClass('btn-loading');
+
+                                // Insert new posts
+                                $('.cookandmeal-postsgrid8-block-wrapper-811533 .cookandmeal-block-button').before(data);
+
+                                // Show images
+                                $('.cookandmeal-postsgrid8-block-wrapper-811533 .cookandmeal-post-image').each(function( index ) {
+                                  $(this).attr('style', ($(this).attr('data-style')));
+                                });
+
+                                // Show categories colors
+                                $('.cookandmeal-postsgrid8-block-wrapper-811533 .cookandmeal-post .post-categories a').each(function( index ) {
+                                  $(this).attr('style', ($(this).attr('data-style')));
+                                });
+
+                                // Show rating badges
+                                $('.cookandmeal-postsgrid8-block-wrapper-811533 .cookandmeal-post .post-review-rating-badge').each(function( index ) {
+                                  $(this).attr('style', ($(this).attr('data-style')));
+                                });
+
+                                current_page_811533++;
+
+                                if ( current_page_811533 == 44 )
+                                    button.remove(); // if last page, remove the button
+
+                            } else {
+                                button.remove(); // if no data, remove the button
+                            }
+                        }
+                    });
+                  });
+
+              });})(jQuery);
+(function($){
+              $(document).ready(function() {
+                  'use strict';
+
+                  var current_page_250294 = 1;
+
+                  $('.cookandmeal-postsgrid12-block-wrapper-250294 .btn-load-more').on('click', function(e){
+
+                    e.preventDefault();
+                    e.stopPropagation();
+
+                    var button = $(this),
+                        data = {
+                        'action': 'cookandmeal_loadmore',
+                        'query': {"orderby":"date","order":"DESC","cat":3,"posts_per_page":3,"post_type":"post","post_status":"publish","ignore_sticky_posts":true,"suppress_filters":0,"error":"","m":"","p":0,"post_parent":"","subpost":"","subpost_id":"","attachment":"","attachment_id":0,"name":"","pagename":"","page_id":0,"second":"","minute":"","hour":"","day":0,"monthnum":0,"year":0,"w":0,"category_name":"lunch","tag":"","tag_id":"","author":"","author_name":"","feed":"","tb":"","paged":0,"meta_key":"","meta_value":"","preview":"","s":"","sentence":"","title":"","fields":"","menu_order":"","embed":"","category__in":[],"category__not_in":[],"category__and":[],"post__in":[],"post__not_in":[],"post_name__in":[],"tag__in":[],"tag__not_in":[],"tag__and":[],"tag_slug__in":[],"tag_slug__and":[],"post_parent__in":[],"post_parent__not_in":[],"author__in":[],"author__not_in":[],"search_columns":[],"cache_results":true,"update_post_term_cache":true,"update_menu_item_cache":false,"lazy_load_term_meta":true,"update_post_meta_cache":true,"nopaging":false,"comments_per_page":"50","no_found_rows":false},
+                        'page' : current_page_250294,
+                        'block' : 'postsgrid12',
+                        'post_template' : 'card'
+                    };
+
+                    var button_default_text = button.text();
+
+                    $.ajax({
+                        url : 'https://feastrecipe.com/wp-admin/admin-ajax.php', // AJAX handler
+                        data : data,
+                        type : 'POST',
+                        beforeSend : function ( xhr ) {
+                            button.text('Loading...');
+                            button.addClass('btn-loading');
+                        },
+                        success : function( data ){
+                            if( data ) {
+                                button.text( button_default_text );
+                                button.removeClass('btn-loading');
+
+                                // Insert new posts
+                                $('.cookandmeal-postsgrid12-block-wrapper-250294 .cookandmeal-block-button').before(data);
+
+                                // Show images
+                                $('.cookandmeal-postsgrid12-block-wrapper-250294 .cookandmeal-post-image').each(function( index ) {
+                                  $(this).attr('style', ($(this).attr('data-style')));
+                                });
+
+                                // Show categories colors
+                                $('.cookandmeal-postsgrid12-block-wrapper-250294 .cookandmeal-post .post-categories a').each(function( index ) {
+                                  $(this).attr('style', ($(this).attr('data-style')));
+                                });
+
+                                // Show rating badges
+                                $('.cookandmeal-postsgrid12-block-wrapper-250294 .cookandmeal-post .post-review-rating-badge').each(function( index ) {
+                                  $(this).attr('style', ($(this).attr('data-style')));
+                                });
+
+                                current_page_250294++;
+
+                                if ( current_page_250294 == 43 )
+                                    button.remove(); // if last page, remove the button
+
+                            } else {
+                                button.remove(); // if no data, remove the button
+                            }
+                        }
+                    });
+                  });
+
+              });})(jQuery);
+(function($){
+              $(document).ready(function() {
+                  'use strict';
+
+                  var current_page_163932 = 1;
+
+                  $('.cookandmeal-postsgrid1-block-wrapper-163932 .btn-load-more').on('click', function(e){
+
+                    e.preventDefault();
+                    e.stopPropagation();
+
+                    var button = $(this),
+                        data = {
+                        'action': 'cookandmeal_loadmore',
+                        'query': {"orderby":"date","order":"DESC","cat":1,"posts_per_page":3,"post_type":"post","post_status":"publish","ignore_sticky_posts":true,"suppress_filters":0,"error":"","m":"","p":0,"post_parent":"","subpost":"","subpost_id":"","attachment":"","attachment_id":0,"name":"","pagename":"","page_id":0,"second":"","minute":"","hour":"","day":0,"monthnum":0,"year":0,"w":0,"category_name":"desserts","tag":"","tag_id":"","author":"","author_name":"","feed":"","tb":"","paged":0,"meta_key":"","meta_value":"","preview":"","s":"","sentence":"","title":"","fields":"","menu_order":"","embed":"","category__in":[],"category__not_in":[],"category__and":[],"post__in":[],"post__not_in":[],"post_name__in":[],"tag__in":[],"tag__not_in":[],"tag__and":[],"tag_slug__in":[],"tag_slug__and":[],"post_parent__in":[],"post_parent__not_in":[],"author__in":[],"author__not_in":[],"search_columns":[],"cache_results":true,"update_post_term_cache":true,"update_menu_item_cache":false,"lazy_load_term_meta":true,"update_post_meta_cache":true,"nopaging":false,"comments_per_page":"50","no_found_rows":false},
+                        'page' : current_page_163932,
+                        'block' : 'postsgrid1',
+                        'post_template' : 'grid'
+                    };
+
+                    var button_default_text = button.text();
+
+                    $.ajax({
+                        url : 'https://feastrecipe.com/wp-admin/admin-ajax.php', // AJAX handler
+                        data : data,
+                        type : 'POST',
+                        beforeSend : function ( xhr ) {
+                            button.text('Loading...');
+                            button.addClass('btn-loading');
+                        },
+                        success : function( data ){
+                            if( data ) {
+                                button.text( button_default_text );
+                                button.removeClass('btn-loading');
+
+                                // Insert new posts
+                                $('.cookandmeal-postsgrid1-block-wrapper-163932 .cookandmeal-block-button').before(data);
+
+                                // Show images
+                                $('.cookandmeal-postsgrid1-block-wrapper-163932 .cookandmeal-post-image').each(function( index ) {
+                                  $(this).attr('style', ($(this).attr('data-style')));
+                                });
+
+                                // Show categories colors
+                                $('.cookandmeal-postsgrid1-block-wrapper-163932 .cookandmeal-post .post-categories a').each(function( index ) {
+                                  $(this).attr('style', ($(this).attr('data-style')));
+                                });
+
+                                // Show rating badges
+                                $('.cookandmeal-postsgrid1-block-wrapper-163932 .cookandmeal-post .post-review-rating-badge').each(function( index ) {
+                                  $(this).attr('style', ($(this).attr('data-style')));
+                                });
+
+                                current_page_163932++;
+
+                                if ( current_page_163932 == 49 )
+                                    button.remove(); // if last page, remove the button
+
+                            } else {
+                                button.remove(); // if no data, remove the button
+                            }
+                        }
+                    });
+                  });
+
+              });})(jQuery);
+</script>
+<script src="https://feastrecipe.com/wp-content/themes/cookandmeal/inc/modules/mega-menu/js/mega-menu.js?ver=1.0.0" id="cookandmeal-mega-menu-js"></script>
+<script src="https://feastrecipe.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-contact-form-7-21cf1c445673c649970d.js" id="googlesitekit-events-provider-contact-form-7-js" defer></script>
+<script defer src="https://feastrecipe.com/wp-content/plugins/mailchimp-for-wp/assets/js/forms.js?ver=4.9.20" id="mc4wp-forms-api-js"></script>
+<script src="https://feastrecipe.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-mailchimp-7920d200a07d3bcd60bb.js" id="googlesitekit-events-provider-mailchimp-js" defer></script>
+<script src="https://feastrecipe.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-wpforms-b35450445f9cb0eeb855.js" id="googlesitekit-events-provider-wpforms-js" defer></script>
+<script id="sbi_scripts-js-extra">
+var sb_instagram_js_options = {"font_method":"svg","resized_url":"https:\/\/feastrecipe.com\/wp-content\/uploads\/sb-instagram-feed-images\/","placeholder":"https:\/\/feastrecipe.com\/wp-content\/plugins\/instagram-feed\/img\/placeholder.png","ajax_url":"https:\/\/feastrecipe.com\/wp-admin\/admin-ajax.php"};
+</script>
+<script src="https://feastrecipe.com/wp-content/plugins/instagram-feed/js/sbi-scripts.min.js?ver=6.10.0" id="sbi_scripts-js"></script>
+</body>
+</html>
+
+
+<!-- Page cached by LiteSpeed Cache 7.6.2 on 2026-07-15 16:51:55 -->
