@@ -1,10 +1,10 @@
 import { useState, useEffect, useRef } from "react";
-import { motion } from "framer-motion";
-import { MapPin, Clock, Phone, ExternalLink, ChevronRight } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+import { MapPin, Clock, Phone, ExternalLink, Navigation } from "lucide-react";
 import { useLanguage } from "@/context/language";
 import "leaflet/dist/leaflet.css";
 
-/* ── Branch data ─────────────────────────────────────────────────────── */
+/* ── Branch data ────────────────────────────────────────────────────────── */
 const branches = [
   {
     id: 1,
@@ -12,16 +12,16 @@ const branches = [
     lat: 24.6960,
     lng: 46.6882,
     mapsUrl: "https://maps.google.com/?q=24.6960,46.6882",
-    address_en: "Olaya Street, Al Olaya District, Riyadh",
-    address_ar: "شارع العليا، حي العليا، الرياض",
-    address_fr: "Rue Olaya, Quartier Al Olaya, Riyad",
+    address_en: "Olaya Street, Al Olaya District",
+    address_ar: "شارع العليا، حي العليا",
+    address_fr: "Rue Olaya, Quartier Al Olaya",
     phone: "+966 11 234 5678",
-    weekdays_en: "Sat – Thu: 7 AM – 10 PM",
-    weekdays_ar: "السبت – الخميس: ٧ص – ١٠م",
-    weekdays_fr: "Sam – Jeu : 7h – 22h",
-    weekends_en: "Fri: 1 PM – 11 PM",
-    weekends_ar: "الجمعة: ١م – ١١م",
-    weekends_fr: "Ven : 13h – 23h",
+    weekdays_en: "Sat – Thu  ·  7:00 AM – 10:00 PM",
+    weekdays_ar: "السبت – الخميس  ·  ٧:٠٠ص – ١٠:٠٠م",
+    weekdays_fr: "Sam – Jeu  ·  7h00 – 22h00",
+    weekends_en: "Friday  ·  1:00 PM – 11:00 PM",
+    weekends_ar: "الجمعة  ·  ١:٠٠م – ١١:٠٠م",
+    weekends_fr: "Vendredi  ·  13h00 – 23h00",
   },
   {
     id: 2,
@@ -29,16 +29,16 @@ const branches = [
     lat: 24.7533,
     lng: 46.7136,
     mapsUrl: "https://maps.google.com/?q=24.7533,46.7136",
-    address_en: "King Fahd Road, Al Nakheel District, Riyadh",
-    address_ar: "طريق الملك فهد، حي النخيل، الرياض",
-    address_fr: "Route du Roi Fahd, Quartier Al Nakheel, Riyad",
+    address_en: "King Fahd Road, Al Nakheel District",
+    address_ar: "طريق الملك فهد، حي النخيل",
+    address_fr: "Route du Roi Fahd, Quartier Al Nakheel",
     phone: "+966 11 345 6789",
-    weekdays_en: "Sat – Thu: 7 AM – 10 PM",
-    weekdays_ar: "السبت – الخميس: ٧ص – ١٠م",
-    weekdays_fr: "Sam – Jeu : 7h – 22h",
-    weekends_en: "Fri: 1 PM – 11 PM",
-    weekends_ar: "الجمعة: ١م – ١١م",
-    weekends_fr: "Ven : 13h – 23h",
+    weekdays_en: "Sat – Thu  ·  7:00 AM – 10:00 PM",
+    weekdays_ar: "السبت – الخميس  ·  ٧:٠٠ص – ١٠:٠٠م",
+    weekdays_fr: "Sam – Jeu  ·  7h00 – 22h00",
+    weekends_en: "Friday  ·  1:00 PM – 11:00 PM",
+    weekends_ar: "الجمعة  ·  ١:٠٠م – ١١:٠٠م",
+    weekends_fr: "Vendredi  ·  13h00 – 23h00",
   },
   {
     id: 3,
@@ -50,63 +50,49 @@ const branches = [
     address_ar: "حي حطين، غرب الرياض",
     address_fr: "Quartier Hittin, Ouest de Riyad",
     phone: "+966 11 456 7890",
-    weekdays_en: "Sat – Thu: 7 AM – 10 PM",
-    weekdays_ar: "السبت – الخميس: ٧ص – ١٠م",
-    weekdays_fr: "Sam – Jeu : 7h – 22h",
-    weekends_en: "Fri: 1 PM – 11 PM",
-    weekends_ar: "الجمعة: ١م – ١١م",
-    weekends_fr: "Ven : 13h – 23h",
+    weekdays_en: "Sat – Thu  ·  7:00 AM – 10:00 PM",
+    weekdays_ar: "السبت – الخميس  ·  ٧:٠٠ص – ١٠:٠٠م",
+    weekdays_fr: "Sam – Jeu  ·  7h00 – 22h00",
+    weekends_en: "Friday  ·  1:00 PM – 11:00 PM",
+    weekends_ar: "الجمعة  ·  ١:٠٠م – ١١:٠٠م",
+    weekends_fr: "Vendredi  ·  13h00 – 23h00",
   },
 ];
 
-const fadeUp = {
-  hidden:  { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] } },
-};
-const stagger = {
-  hidden: {},
-  visible: { transition: { staggerChildren: 0.12 } },
-};
-
-/* ── Interactive Leaflet Map (lazy component) ────────────────────────── */
+/* ── Map component ──────────────────────────────────────────────────────── */
 function BranchMap({ active, onSelect }: { active: number; onSelect: (id: number) => void }) {
   const mapRef    = useRef<HTMLDivElement>(null);
-  const leafRef   = useRef<any>(null);  // L instance
+  const leafRef   = useRef<any>(null);
   const mapInst   = useRef<any>(null);
   const markersRef = useRef<any[]>([]);
 
-  /* Caramel colour for selected pin, sage for inactive */
-  const PIN_ACTIVE   = "#C68B59";
-  const PIN_INACTIVE = "#A3B18A";
-  const BROWN        = "#5C3A21";
+  const CARAMEL  = "#C68B59";
+  const BROWN    = "#5C3A21";
+  const SAGE     = "#8FA87A";
+  const WHITE    = "#FFFFFF";
 
-  function pinHtml(color: string, num: number) {
+  function makePinSvg(active: boolean, num: number) {
+    const fill   = active ? CARAMEL : WHITE;
+    const stroke = active ? BROWN   : SAGE;
+    const text   = active ? WHITE   : BROWN;
+    const shadow = active ? "0 4px 14px rgba(92,58,33,0.35)" : "0 2px 8px rgba(0,0,0,0.18)";
     return `
       <div style="
-        width:36px;height:42px;
-        display:flex;flex-direction:column;align-items:center;
-        filter:drop-shadow(0 3px 6px rgba(0,0,0,0.28));
+        position:relative;
+        width:40px;height:48px;
+        filter:drop-shadow(0 4px 10px rgba(0,0,0,0.22));
       ">
-        <div style="
-          width:36px;height:36px;
-          background:${color};
-          border:3px solid ${BROWN};
-          border-radius:50% 50% 50% 0;
-          transform:rotate(-45deg);
-          display:flex;align-items:center;justify-content:center;
-        ">
-          <span style="
-            transform:rotate(45deg);
-            color:white;
-            font-weight:700;
-            font-size:13px;
-            font-family:'DM Sans',sans-serif;
-            line-height:1;
-          ">${num}</span>
-        </div>
+        <svg width="40" height="48" viewBox="0 0 40 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 2C10.059 2 2 10.059 2 20C2 31.5 20 46 20 46C20 46 38 31.5 38 20C38 10.059 29.941 2 20 2Z"
+            fill="${fill}" stroke="${stroke}" stroke-width="${active ? 2.5 : 1.8}"/>
+          <text x="20" y="24" text-anchor="middle" dominant-baseline="middle"
+            font-family="'DM Sans',system-ui,sans-serif" font-size="14" font-weight="700"
+            fill="${text}">${num}</text>
+        </svg>
       </div>`;
   }
 
+  /* Initial map setup */
   useEffect(() => {
     if (!mapRef.current) return;
     let cancelled = false;
@@ -117,39 +103,40 @@ function BranchMap({ active, onSelect }: { active: number; onSelect: (id: number
 
       if (mapInst.current) { mapInst.current.remove(); mapInst.current = null; }
 
-      const center: [number, number] = [24.7220, 46.6756];
+      const center: [number, number] = [24.7150, 46.6750];
       const map = L.map(mapRef.current, {
         center,
         zoom: 11,
         zoomControl: false,
         attributionControl: false,
+        scrollWheelZoom: true,
       });
       mapInst.current = map;
 
       L.control.zoom({ position: "bottomright" }).addTo(map);
       L.control.attribution({ prefix: false })
-        .addAttribution('© <a href="https://www.openstreetmap.org/copyright">OSM</a>')
+        .addAttribution('© <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> · © <a href="https://carto.com" target="_blank">CARTO</a>')
         .addTo(map);
 
-      /* Warm-tinted map tiles */
+      /* CartoDB Positron — clean, light, minimal */
       L.tileLayer(
-        "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
-        { maxZoom: 19 }
+        "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+        { maxZoom: 19, subdomains: "abcd" }
       ).addTo(map);
 
       /* Place markers */
       markersRef.current = branches.map((b, i) => {
+        const isActive = b.id === 1; // first branch active initially
         const icon = L.divIcon({
           className: "",
-          html: pinHtml(i + 1 === active ? PIN_ACTIVE : PIN_INACTIVE, i + 1),
-          iconSize:   [36, 42],
-          iconAnchor: [18, 42],
-          popupAnchor:[0, -46],
+          html: makePinSvg(isActive, i + 1),
+          iconSize:    [40, 48],
+          iconAnchor:  [20, 48],
+          popupAnchor: [0, -52],
         });
-        const m = L.marker([b.lat, b.lng], { icon })
+        return L.marker([b.lat, b.lng], { icon })
           .addTo(map)
           .on("click", () => onSelect(b.id));
-        return m;
       });
     });
 
@@ -160,44 +147,37 @@ function BranchMap({ active, onSelect }: { active: number; onSelect: (id: number
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  /* Update pins + fly when active branch changes */
+  /* Update pins + fly when active changes */
   useEffect(() => {
-    const L = leafRef.current;
+    const L   = leafRef.current;
     const map = mapInst.current;
     if (!L || !map) return;
 
     markersRef.current.forEach((m, i) => {
-      const b   = branches[i];
-      const col = b.id === active ? PIN_ACTIVE : PIN_INACTIVE;
-      m.setIcon(
-        L.divIcon({
-          className: "",
-          html: pinHtml(col, i + 1),
-          iconSize:   [36, 42],
-          iconAnchor: [18, 42],
-          popupAnchor:[0, -46],
-        })
-      );
+      const isActive = branches[i].id === active;
+      m.setIcon(L.divIcon({
+        className: "",
+        html: makePinSvg(isActive, i + 1),
+        iconSize:    [40, 48],
+        iconAnchor:  [20, 48],
+        popupAnchor: [0, -52],
+      }));
     });
 
     const branch = branches.find(b => b.id === active);
-    if (branch) map.flyTo([branch.lat, branch.lng], 14, { duration: 0.9 });
+    if (branch) map.flyTo([branch.lat, branch.lng], 14, { animate: true, duration: 0.8 });
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [active]);
 
-  return (
-    <div
-      ref={mapRef}
-      className="w-full h-full rounded-3xl overflow-hidden"
-      style={{ minHeight: 340 }}
-    />
-  );
+  return <div ref={mapRef} className="w-full h-full" />;
 }
 
-/* ── Main page ───────────────────────────────────────────────────────── */
+/* ── Main page ──────────────────────────────────────────────────────────── */
 export default function Locations() {
   const { t, lang } = useLanguage();
   const [active, setActive] = useState(1);
+
+  const activeBranch = branches.find(b => b.id === active)!;
 
   const addr = (b: typeof branches[0]) =>
     lang === "ar" ? b.address_ar : lang === "fr" ? b.address_fr : b.address_en;
@@ -207,153 +187,180 @@ export default function Locations() {
     lang === "ar" ? b.weekends_ar : lang === "fr" ? b.weekends_fr : b.weekends_en;
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="flex flex-col" style={{ height: "calc(100vh - 64px)", minHeight: 600 }}>
 
-      {/* ── Hero ──────────────────────────────────────────────────── */}
-      <section className="bg-card border-b border-border/50 py-14 md:py-20">
-        <motion.div
-          className="container mx-auto px-4 md:px-6 text-center max-w-2xl"
-          variants={fadeUp}
-          initial="hidden"
-          animate="visible"
-        >
-          <div className="inline-flex items-center gap-2 bg-primary/10 text-primary rounded-full px-4 py-1.5 text-sm font-medium mb-5">
-            <MapPin className="h-4 w-4" />
+      {/* ── Mobile header strip ───────────────────────────────────── */}
+      <div className="md:hidden bg-card border-b border-border/50 px-4 py-4">
+        <div className="flex items-center gap-2 mb-1">
+          <MapPin className="h-4 w-4 text-primary shrink-0" />
+          <span className="text-xs font-medium text-primary uppercase tracking-widest">
             {t("locations_badge")}
+          </span>
+        </div>
+        <h1 className="font-serif text-2xl">{t("locations_title")}</h1>
+      </div>
+
+      {/* ── Main split layout ─────────────────────────────────────── */}
+      <div className="flex flex-col md:flex-row flex-1 overflow-hidden">
+
+        {/* LEFT — Sidebar ─────────────────────────────────────────── */}
+        <div
+          className="w-full md:w-[360px] lg:w-[400px] shrink-0 flex flex-col bg-background border-e border-border/50 overflow-y-auto"
+          style={{ maxHeight: "100%" }}
+        >
+          {/* Desktop header */}
+          <div className="hidden md:block px-6 pt-8 pb-6 border-b border-border/40">
+            <div className="flex items-center gap-2 mb-2">
+              <MapPin className="h-4 w-4 text-primary" />
+              <span className="text-xs font-medium text-primary uppercase tracking-widest">
+                {t("locations_badge")}
+              </span>
+            </div>
+            <h1 className="font-serif text-3xl mb-1">{t("locations_title")}</h1>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              {t("locations_subtitle")}
+            </p>
           </div>
-          <h1 className="font-serif text-4xl md:text-5xl mb-4">{t("locations_title")}</h1>
-          <p className="text-muted-foreground text-lg leading-relaxed">
-            {t("locations_subtitle")}
-          </p>
-        </motion.div>
-      </section>
 
-      {/* ── Map + Branch cards ─────────────────────────────────── */}
-      <section className="container mx-auto px-4 md:px-6 py-12 md:py-16">
-        <div className="flex flex-col lg:flex-row gap-8">
-
-          {/* Branch selector — left side */}
-          <motion.div
-            className="w-full lg:w-80 shrink-0 space-y-4"
-            variants={stagger}
-            initial="hidden"
-            animate="visible"
-          >
+          {/* Branch cards */}
+          <div className="flex-1 px-4 md:px-5 py-4 space-y-3">
             {branches.map((b, i) => {
               const isActive = b.id === active;
               return (
                 <motion.button
                   key={b.id}
-                  variants={fadeUp}
                   onClick={() => setActive(b.id)}
-                  className={`w-full text-start p-5 rounded-2xl border-2 transition-all duration-200 ${
+                  whileTap={{ scale: 0.98 }}
+                  className={`w-full text-start rounded-2xl border-2 transition-all duration-200 overflow-hidden ${
                     isActive
-                      ? "border-primary bg-primary/5 shadow-md"
-                      : "border-border/60 bg-card hover:border-primary/50 hover:bg-card"
+                      ? "border-primary shadow-md"
+                      : "border-border/50 bg-card hover:border-primary/40"
                   }`}
                 >
-                  <div className="flex items-center justify-between gap-3 mb-3">
-                    <div className="flex items-center gap-3">
-                      <span
-                        className="h-8 w-8 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
-                        style={{
-                          background: isActive ? "#C68B59" : "#A3B18A",
-                          color: "#fff",
-                        }}
-                      >
-                        {i + 1}
-                      </span>
-                      <h3 className="font-serif text-lg leading-tight">
-                        {t(`locations_branch_${b.id}_name`)}
-                      </h3>
-                    </div>
-                    <ChevronRight
-                      className={`h-5 w-5 shrink-0 transition-colors ${
-                        isActive ? "text-primary" : "text-muted-foreground"
-                      }`}
-                    />
-                  </div>
-
-                  <div className="space-y-2 text-sm text-muted-foreground">
-                    <div className="flex items-start gap-2">
-                      <MapPin className="h-4 w-4 shrink-0 mt-0.5 text-primary" />
-                      <span>{addr(b)}</span>
-                    </div>
-                    <div className="flex items-start gap-2">
-                      <Clock className="h-4 w-4 shrink-0 mt-0.5 text-primary" />
-                      <div>
-                        <p>{weekdays(b)}</p>
-                        <p>{weekends(b)}</p>
-                      </div>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <Phone className="h-4 w-4 shrink-0 text-primary" />
-                      <span dir="ltr">{b.phone}</span>
-                    </div>
-                  </div>
-
-                  {isActive && (
-                    <a
-                      href={b.mapsUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={(e) => e.stopPropagation()}
-                      className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
+                  {/* Card header */}
+                  <div
+                    className={`flex items-center gap-3 px-4 py-3 ${
+                      isActive ? "bg-primary/8" : "bg-card"
+                    }`}
+                  >
+                    <span
+                      className="h-8 w-8 rounded-full flex items-center justify-center text-sm font-bold shrink-0 transition-colors"
+                      style={{
+                        background: isActive ? "#C68B59" : "#fff",
+                        color: isActive ? "#fff" : "#5C3A21",
+                        border: isActive ? "none" : "1.5px solid #C68B59",
+                      }}
                     >
-                      <ExternalLink className="h-3.5 w-3.5" />
-                      {t("locations_get_directions")}
-                    </a>
+                      {i + 1}
+                    </span>
+                    <span className="font-serif text-base font-medium">
+                      {t(`locations_branch_${b.id}_name`)}
+                    </span>
+                    {isActive && (
+                      <span className="ms-auto text-[10px] font-medium text-primary uppercase tracking-wider">
+                        {lang === "ar" ? "مفتوح" : lang === "fr" ? "Actif" : "Selected"}
+                      </span>
+                    )}
+                  </div>
+
+                  {/* Expanded detail */}
+                  <AnimatePresence initial={false}>
+                    {isActive && (
+                      <motion.div
+                        key="detail"
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: "auto", opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.25, ease: [0.4, 0, 0.2, 1] }}
+                        className="overflow-hidden"
+                      >
+                        <div className="px-4 pb-4 pt-1 space-y-3 border-t border-border/30">
+                          <div className="flex items-start gap-2.5 pt-2">
+                            <MapPin className="h-4 w-4 text-primary shrink-0 mt-0.5" />
+                            <span className="text-sm text-muted-foreground">{addr(b)}</span>
+                          </div>
+                          <div className="flex items-start gap-2.5">
+                            <Clock className="h-4 w-4 text-primary shrink-0 mt-0.5" />
+                            <div className="text-sm text-muted-foreground space-y-0.5">
+                              <p>{weekdays(b)}</p>
+                              <p>{weekends(b)}</p>
+                            </div>
+                          </div>
+                          <div className="flex items-center gap-2.5">
+                            <Phone className="h-4 w-4 text-primary shrink-0" />
+                            <span className="text-sm text-muted-foreground" dir="ltr">{b.phone}</span>
+                          </div>
+
+                          <a
+                            href={b.mapsUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={e => e.stopPropagation()}
+                            className="mt-1 flex items-center gap-1.5 text-sm font-medium text-primary hover:text-primary/80 transition-colors w-fit"
+                          >
+                            <Navigation className="h-3.5 w-3.5" />
+                            {t("locations_get_directions")}
+                            <ExternalLink className="h-3 w-3 opacity-60" />
+                          </a>
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+
+                  {/* Collapsed preview */}
+                  {!isActive && (
+                    <div className="px-4 pb-3">
+                      <p className="text-xs text-muted-foreground truncate">{addr(b)}</p>
+                    </div>
                   )}
                 </motion.button>
               );
             })}
-          </motion.div>
+          </div>
 
-          {/* Map — right side */}
-          <motion.div
-            className="flex-1 rounded-3xl overflow-hidden border border-border/50 shadow-md"
-            style={{ height: "min(560px, 80vw)" }}
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-          >
-            <BranchMap active={active} onSelect={setActive} />
-          </motion.div>
-
+          {/* Footer note */}
+          <div className="px-5 py-4 border-t border-border/30">
+            <p className="text-xs text-muted-foreground text-center">
+              {lang === "ar"
+                ? "Riyadh, Saudi Arabia · الرياض"
+                : lang === "fr"
+                ? "Riyad, Arabie Saoudite"
+                : "Riyadh, Saudi Arabia"}
+            </p>
+          </div>
         </div>
-      </section>
 
-      {/* ── Bottom detail cards for mobile context ─────────────── */}
-      <section className="bg-card border-t border-border/50 py-12 md:py-16">
-        <div className="container mx-auto px-4 md:px-6">
-          <motion.div
-            className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto"
-            variants={stagger}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-          >
-            {branches.map((b, i) => (
+        {/* RIGHT — Map ─────────────────────────────────────────────── */}
+        <div className="flex-1 relative" style={{ minHeight: 320 }}>
+          <BranchMap active={active} onSelect={setActive} />
+
+          {/* Floating branch info pill — shows on map when a branch is selected */}
+          <div className="absolute bottom-6 start-1/2 -translate-x-1/2 z-[500] pointer-events-none hidden md:block">
+            <AnimatePresence mode="wait">
               <motion.div
-                key={b.id}
-                variants={fadeUp}
-                className="text-center p-6 rounded-2xl bg-background border border-border/50"
+                key={active}
+                initial={{ opacity: 0, y: 8, scale: 0.95 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, y: 8, scale: 0.95 }}
+                transition={{ duration: 0.25 }}
+                className="bg-background/95 backdrop-blur border border-border/60 rounded-2xl px-5 py-3 shadow-xl flex items-center gap-4 whitespace-nowrap"
               >
                 <span
-                  className="h-10 w-10 rounded-full mx-auto mb-4 flex items-center justify-center font-bold text-white text-sm"
+                  className="h-7 w-7 rounded-full flex items-center justify-center text-xs font-bold text-white shrink-0"
                   style={{ background: "#C68B59" }}
                 >
-                  {i + 1}
+                  {active}
                 </span>
-                <h3 className="font-serif text-lg mb-2">{t(`locations_branch_${b.id}_name`)}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-1">{addr(b)}</p>
-                <p className="text-muted-foreground text-sm">{b.phone}</p>
+                <div>
+                  <p className="text-sm font-medium">{t(`locations_branch_${active}_name`)}</p>
+                  <p className="text-xs text-muted-foreground">{addr(activeBranch)}</p>
+                </div>
               </motion.div>
-            ))}
-          </motion.div>
+            </AnimatePresence>
+          </div>
         </div>
-      </section>
 
+      </div>
     </div>
   );
 }
