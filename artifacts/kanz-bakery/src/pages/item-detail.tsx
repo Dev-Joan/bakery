@@ -10,6 +10,7 @@ import { z } from "zod";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
+import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useState } from "react";
@@ -228,7 +229,7 @@ export default function ItemDetail() {
                   </div>
 
                   <div className="space-y-2">
-                    <FormLabel className="text-foreground">Special Instructions (Optional)</FormLabel>
+                    <Label className="text-foreground">Special Instructions (Optional)</Label>
                     <Textarea 
                       placeholder="E.g., warm it up, extra butter on the side..."
                       className="resize-none bg-background rounded-xl border-border/50 focus-visible:ring-primary/50"
